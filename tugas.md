@@ -8,7 +8,7 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Ucok | Pengingat konten YouTube mingguan (2 video) | trig_017kApfdDU91BwMvHMB6h1WP | karyawan/ucok/naskah-mingguan.md |
 | Ucok | Balas komentar YouTube DrRoniPradana | trig_01DG3YToKx4F6y7r2c12AyBp | karyawan/ucok/balas-komentar-youtube.md |
 | Butet | Page Roni Pradanaa: YouTube Shorts berwajah 1x sehari | trig_01JCo7dBvUiMxhrL5kAQ1BNY | karyawan/butet/page-fb-shorts.md |
-| Rahmat | Konten harian nger.tihukum | trig_014jeNbcfaYRh67U9iwFU51w | karyawan/rahmat/konten-harian.md |
+| Rahmat | Konten harian nger.tihukum (bersuara) | trig_01CkBmjhFvqRMTd6tvRERebq | karyawan/rahmat/konten-harian.md |
 | Rahmat | TikTok Ngertihukum via Chrome | trig_012v3ZLRMp7oCPZ8RjKZv3hu | karyawan/rahmat/tiktok.md |
 | Rahmat | Carousel mingguan nger.tihukum | trig_01U6PmUj9w5TwoadyMezUHia | karyawan/rahmat/carousel-sabtu.md |
 | Sri | Konten harian senjahari66 | trig_01UBPn99aohViemBxxyHdC3B | karyawan/sri/konten-harian.md |
@@ -23,3 +23,5 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Mandor | Mandor: laporan pagi kantor AI | trig_016jCVHEBTUwjdnCy6kawVem | karyawan/mandor/laporan-pagi.md |
 
 Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube amerika"), Weekly SEO check dan Live vs main drift check (L-KAHPEE).
+
+Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian nger.tihukum, trig_014jeNbcfaYRh67U9iwFU51w.

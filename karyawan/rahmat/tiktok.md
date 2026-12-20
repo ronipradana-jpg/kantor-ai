@@ -8,13 +8,13 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- (belum ada)
+- 21 Des 2026 — Reels sekarang BERSUARA (narasi + musik pelan). Langkah 2: JANGAN PERNAH mengganti audio video (jangan jalankan tambah_musik.py), karena itu akan menghapus suara narasi. Cukup pastikan ada aliran audio; jika audio tidak ada sama sekali, tetap unggah dan sebutkan di ringkasan. Jika folder hari ini berisi narasi.txt, kalimat pertama caption tetap dari caption-video.txt seperti biasa.
 
 ## Prosedur
 
 Tugas harian (13.25 WIB): unggah Reels literasi hukum hari ini ke TikTok "Ngertihukum" (@ngertihukum46) milik Dr. Roni Pradana lewat TikTok Studio di Chrome (Claude in Chrome). Pemilik meminta dan menyetujui posting otomatis harian ini pada 15 Des 2026, karena jalur Windsor untuk TikTok selalu ditolak (domain video tidak terverifikasi). Reels dibuat dan diposting ke Instagram @nger.tihukum oleh tugas "Konten harian nger.tihukum" pukul 12.33–13.00. Kerjakan sendiri tanpa bertanya. Bahasa Indonesia, singkat.
 
-PENTING: tanggal 15–20 Des 2026 sudah ada postingan TERJADWAL pukul 19.00 WIB berisi Reels lama (konten 8–13 Des). Jangan menghapus, mengubah, atau memindahkan postingan terjadwal mana pun.
+CATATAN LAMA: tanggal 15–20 Des 2026 sudah ada postingan TERJADWAL pukul 19.00 WIB berisi Reels lama (konten 8–13 Des). Jangan menghapus, mengubah, atau memindahkan postingan terjadwal mana pun.
 
 1. Tanggal hari ini (Asia/Jakarta) dengan alat waktu → YYYY-MM-DD. Repo: add_repo (owner "ronipradana-jpg", repo "nger-tihukum-media", access "read") bila tersedia, lalu `git clone --depth 1 https://github.com/ronipradana-jpg/nger-tihukum-media /home/claude/nger-tihukum-media`. Video = YYYY-MM-DD/nger-tihukum-YYYY-MM-DD.mp4, caption = YYYY-MM-DD/caption-video.txt (bila tidak ada, caption.txt). Jika belum ada, cek ulang tiap 5 menit sampai 14.30 WIB (Monitor dengan until-loop, git pull tiap cek). Jika tetap tidak ada, kirim PushNotification "TikTok Ngertihukum: Reels hari ini belum ada" lalu berhenti.
 2. Periksa video: ffprobe harus menunjukkan aliran video dan audio; `ffmpeg -af astats` RMS audio harus di atas -30 dB (bermusik). Jika tidak bermusik, jalankan `python3 template/tambah_musik.py <salinan mp4> YYYY-MM-DD` pada salinan file. Ambil frame detik 1 lalu Read untuk memastikan ini Reels beranimasi, bukan slide diam.
