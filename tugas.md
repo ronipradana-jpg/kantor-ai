@@ -26,3 +26,4 @@ Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube ame
 
 Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian nger.tihukum, trig_014jeNbcfaYRh67U9iwFU51w.
 Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian senjahari66, trig_01UBPn99aohViemBxxyHdC3B.
+Nonaktif (21 Des 2026, dobel dengan trig_01DAm1qL1X9ruQJYNnA4h16P): Konten harian senjahari66 (bersuara), trig_013RDFSVbicJk44UW88z1AJz.
