@@ -11,7 +11,7 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Rahmat | Konten harian nger.tihukum (bersuara) | trig_01CkBmjhFvqRMTd6tvRERebq | karyawan/rahmat/konten-harian.md |
 | Rahmat | TikTok Ngertihukum via Chrome | trig_012v3ZLRMp7oCPZ8RjKZv3hu | karyawan/rahmat/tiktok.md |
 | Rahmat | Carousel mingguan nger.tihukum (NONAKTIF sejak 21 Des 2026) | trig_01U6PmUj9w5TwoadyMezUHia | karyawan/rahmat/carousel-sabtu.md |
-| Sri | Konten harian senjahari66 | trig_01UBPn99aohViemBxxyHdC3B | karyawan/sri/konten-harian.md |
+| Sri | Konten harian senjahari66 | trig_01DAm1qL1X9ruQJYNnA4h16P | karyawan/sri/konten-harian.md |
 | Sri | TikTok senjahari007 via Chrome (Mac) | trig_01GhRhKekr63LLA9kh439cwu | karyawan/sri/tiktok.md |
 | Sri | Balas komentar senjahari66 | trig_015tMfnFuvA8eejdQQFgE8pL | karyawan/sri/balas-komentar.md |
 | Ilham | Analisis mingguan senjahari66 | trig_01EYPwWjGMy1aWKRSe1PQiRv | karyawan/ilham/analisis-senjahari.md |
