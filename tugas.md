@@ -20,5 +20,6 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Nanda | Cek balasan editor Jurnal Konstitusi | trig_01U7xNstLGYBuVEA7qTDzWB9 | karyawan/nanda/jurnal-konstitusi.md |
 | Nanda | Pantau email jurnal Mimbar Hukum | trig_01KTXvMX4G4SE1SUpVt3zMV1 | karyawan/nanda/mimbar-hukum.md |
 | Nanda | Terbitkan bab KBM Bukan Atas Namamu | trig_0151L6WLUJYGZYAJPdanh9pq | karyawan/nanda/kbm-novel.md |
+| Mandor | Mandor: laporan pagi kantor AI | trig_016jCVHEBTUwjdnCy6kawVem | karyawan/mandor/laporan-pagi.md |
 
 Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube amerika"), Weekly SEO check dan Live vs main drift check (L-KAHPEE).

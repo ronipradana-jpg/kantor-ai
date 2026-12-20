@@ -61,6 +61,7 @@ Cara memberhentikan karyawan: bilang "Berhentikan <nama>" (atau satu tugasnya sa
 | Rahmat | nger.tihukum (IG + TikTok) | `karyawan/rahmat/konten-harian.md`, `karyawan/rahmat/tiktok.md`, `karyawan/rahmat/carousel-sabtu.md` |
 | Sri | senjahari66 (dakwah) | `karyawan/sri/konten-harian.md`, `karyawan/sri/tiktok.md`, `karyawan/sri/balas-komentar.md` |
 | Ilham | Analis performa | `karyawan/ilham/analisis-senjahari.md`, `karyawan/ilham/analisis-ngertihukum.md` |
+| Mandor | Laporan pagi semua karyawan (05.53 WIB) | `karyawan/mandor/laporan-pagi.md` |
 | Nanda | Sekretaris (jurnal & novel) | `karyawan/nanda/jurnal-legislasi.md`, `karyawan/nanda/jurnal-konstitusi.md`, `karyawan/nanda/mimbar-hukum.md`, `karyawan/nanda/kbm-novel.md` |
 
 Tidak diatur di repo ini (sudah berjalan dengan caranya sendiri):
