@@ -25,3 +25,4 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube amerika"), Weekly SEO check dan Live vs main drift check (L-KAHPEE).
 
 Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian nger.tihukum, trig_014jeNbcfaYRh67U9iwFU51w.
+Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian senjahari66, trig_01UBPn99aohViemBxxyHdC3B.

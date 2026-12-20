@@ -1,7 +1,7 @@
 # Sri — Konten harian senjahari66 (IG, Page FB, YouTube Shorts)
 
 - Jadwal: setiap hari 15.31 WIB (tayang 16.00)
-- Tugas terjadwal: "Konten harian senjahari66"
+- Tugas terjadwal: "Konten harian senjahari66 (bersuara)"
 
 ## Perbaikan dari Bos
 
