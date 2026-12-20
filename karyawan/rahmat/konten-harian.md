@@ -15,6 +15,8 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
   - Jika ElevenLabs gagal, kredit habis, atau narasi.mp3 tidak bisa diunduh (mis. galat 403 dari elevenlabsusercontent.com): JANGAN berhenti. Render video seperti dulu dengan tambah_musik.py (tanpa suara), posting seperti biasa, tulis "tanpa suara: <alasan>" di baris log, dan kirim PushNotification "Reels nger.tihukum hari ini tanpa suara: <alasan>". Jangan mencoba alat suara lain.
   - Kolom format di log: "Reels NN dtk + suara Kalandra + musik <lagu>". Caption-video.txt tetap sama aturannya.
   - Jadwal mulai dimajukan ke 12.13 WIB agar MP4 bersuara sudah ter-push sebelum 13.25 (tugas TikTok).
+  - Unduhan dari elevenlabsusercontent.com sudah diizinkan dan diuji berhasil pada 21 Des 2026.
+- 21 Des 2026 — CAROUSEL DIHENTIKAN. Semua konten nger.tihukum berupa video bersuara. Tugas "Carousel mingguan nger.tihukum" sudah dinonaktifkan. Langkah 5 tidak berlaku lagi: jangan membuat carousel atau JPEG slide, termasuk hari Sabtu. Penutup Reels hari Sabtu tidak lagi menyebut "carousel malam ini".
 
 ## Prosedur
 
