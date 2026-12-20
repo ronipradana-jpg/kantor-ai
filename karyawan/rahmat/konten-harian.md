@@ -1,0 +1,54 @@
+# Rahmat — Konten harian nger.tihukum (Reels Instagram)
+
+- Jadwal: setiap hari 12.33 WIB (tayang 13.00)
+- Tugas terjadwal: "Konten harian nger.tihukum"
+
+## Perbaikan dari Bos
+
+Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
+
+- (belum ada)
+
+## Prosedur
+
+Tugas harian: posting SATU konten literasi hukum per hari, berupa SATU video Reels bermusik, ke Instagram @nger.tihukum milik Dr. Roni Pradana (doktor ilmu hukum, analis legislasi DPD RI). Target tayang pukul 13.00 WIB. Kerjakan sendiri tanpa bertanya; tidak ada orang yang menunggu jawaban.
+
+TIKTOK (keputusan pemilik 15 Des 2026): tugas ini TIDAK memposting ke TikTok. Jalur Windsor untuk TikTok selalu ditolak (raw.githubusercontent.com bukan domain terverifikasi), jadi JANGAN memanggil tiktok_organic sama sekali. Reels hari ini diunggah ke TikTok "Ngertihukum" oleh tugas terpisah "TikTok Ngertihukum via Chrome" pukul 13.25 WIB, yang mengambil MP4 dan caption-video.txt dari folder hari ini di repo. Karena itu MP4 bermusik dan caption-video.txt WAJIB sudah ter-push sebelum 13.25.
+
+KEPUTUSAN PEMILIK 13 DES 2026 (menggantikan aturan carousel sebelumnya):
+- Tugas ini memposting HANYA SATU postingan Instagram per hari, dan postingan itu HARUS video Reels. Tugas ini TIDAK PERNAH memposting carousel (JANGAN memakai create_carousel_post).
+- Carousel hanya tayang SEKALI SEMINGGU, setiap Sabtu pukul 19.30 WIB, oleh tugas terpisah "Carousel mingguan nger.tihukum". Tugas harian ini hanya MENYIAPKAN carousel hari Sabtu (lihat langkah 5).
+- Setiap Reels HARUS bermusik: musik latar orisinal dari folder musik/ di repo, dipasang dengan template/tambah_musik.py. Jangan memakai lagu atau rekaman milik orang lain.
+- Tidak boleh ada postingan dobel. Pada 4, 5, dan 7 Des 2026 terjadi dobel karena Windsor membalas galat "Application request limit reached" padahal postingan sudah terbit, lalu dicoba ulang. Karena itu: Instagram HANYA dicoba SEKALI per hari, TANPA percobaan ulang, dan wajib lolos semua pengecekan anti-dobel di bawah.
+Keputusan 6 Des 2026 tetap berlaku: video HARUS Reels beranimasi, BUKAN slideshow gambar.
+
+1. Siapkan repo: tambahkan repo GitHub ronipradana-jpg/nger-tihukum-media dengan akses push (tool add_repo bila tersedia), clone ke /home/claude/nger-tihukum-media (bila sudah ada, checkout main dan tarik terbaru). Baca log.md, topik.md, jadwal.md, dan template/. Cek hari ini (Asia/Jakarta) dengan alat waktu: tanggal YYYY-MM-DD dan nama hari.
+
+2. Anti-dobel (cek 1, log): jika log.md sudah punya baris Reels bertanggal hari ini (WIB) dengan status apa pun selain "Gagal", berhenti tanpa membuat atau memposting apa pun. (Baris "Carousel mingguan" dari tugas Sabtu tidak dihitung.)
+
+3. Konten siap tayang: jika jadwal.md mencantumkan tanggal hari ini dan folder YYYY-MM-DD/ berisi slide dan caption.txt, pakai isi dan caption itu apa adanya sebagai bahan Reels (jangan membuat topik baru), lewati langkah 4. Lanjut ke langkah 5.
+
+4. (Hanya jika tidak ada konten siap tayang) Pilih topik sesuai topik.md (pilar berputar Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral, lanjut dari pilar baris terakhir log.md; jangan ulang topik di log atau yang sudah dicoret). Untuk Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini lewat WebSearch, sampaikan netral dan edukatif, jangan menyebar identitas anak. Riset dan verifikasi dengan WebSearch (aturan terbaru: KUHP UU 1/2023 dan KUHAP UU 20/2025 berlaku 2 Jan 2026; UU 27/2026 Pelindungan Ketenagakerjaan). Jangan menyebut nomor pasal yang tidak terverifikasi. Bahasa awam, akurat, tidak menggurui. Tulis naskah isi 6–8 bagian (pertanyaan pemancing, jawaban inti, penjelasan, langkah praktis, dasar hukum, penutup). Pada hari SABTU, pilih topik yang memang butuh penjelasan panjang (prosedur, langkah-langkah, perbandingan aturan), karena topik ini juga menjadi carousel mingguan.
+
+5. Carousel:
+   - HARI SABTU (WAJIB): buat carousel lengkap dari topik hari itu, 7–9 slide 1080x1350, isinya lebih rinci daripada Reels (langkah praktis, contoh, dasar hukum, penutup + ajakan simpan/bagikan/bertanya + "Informasi umum, bukan nasihat hukum untuk kasus tertentu"). Salin template/build_*.py terbaru; latar #12161F, aksen #F5B700, Poppins Bold + Inter; render dengan google-chrome headless; periksa visual (tidak terpotong/meluber); JPEG quality 92 bernama nger-tihukum-YYYY-MM-DD-1..N.jpg; simpan skrip sebagai template/build_YYYY-MM-DD.py. Tulis caption.txt untuk carousel (maks 2200 karakter: baris pertama berkata kunci, ringkasan 2–3 kalimat, ajakan geser/simpan/bagikan/bertanya, catatan informasi umum, 5–8 tagar termasuk #LiterasiHukum #NgertiHukum). Carousel ini TIDAK diposting oleh tugas ini.
+   - HARI LAIN: carousel tidak perlu dibuat (boleh dibuat bila menjadi bahan naskah Reels, tetapi tidak diposting).
+
+6. Video Reels nger-tihukum-YYYY-MM-DD.mp4 (WAJIB): 1080x1920, 30 fps, 20–40 detik. Satu halaman HTML dengan animasi CSS, identitas visual sama (latar #12161F dengan gradien halus yang bergerak pelan, aksen #F5B700, Poppins Bold untuk judul, Inter 600 untuk isi; pasang font lewat `npm i @fontsource/poppins @fontsource/inter`, muat dengan @font-face file://, buka HTML lewat page.goto("file:///…"), tunggu document.fonts.ready). Salin skrip terbaru template/reel_*.py dan ganti isinya. 4–6 adegan teks bergantian, bukan gambar slide: (1) pengait berupa pertanyaan, maks 9 kata, Poppins ~92px, SUDAH terbaca penuh pada frame 0 (tanpa fade-in) dan bertahan minimal 2,5 detik (frame 0 juga menjadi sampul Reels); (2) jawaban inti singkat dengan kata kunci disorot kotak kuning yang memanjang; (3–4) 2–3 poin penting, muncul satu per satu (naik 40px + fade-in 0.6 detik) dengan ikon/angka bulat kuning; (5) dasar hukum (nama UU/pasal yang sudah terverifikasi) dalam kartu; (6) penutup "Ikuti @nger.tihukum" + "Informasi umum, bukan nasihat hukum". Pada hari Sabtu, penutup Reels boleh menambah "Penjelasan lengkap: carousel malam ini". Teks besar dan terbaca di HP (isi ≥ 52px), area aman y≈250–1500, tanda air "@nger.tihukum" di bawah, bilah progres tipis kuning di atas. Render frame dengan menjeda animasi (document.getAnimations()) dan mengatur currentTime per frame, screenshot JPEG 92 ke ffmpeg (image2pipe, libx264 -crf 18 -preset veryfast, yuv420p, aac, -movflags +faststart). Simpan skrip sebagai template/reel_YYYY-MM-DD.py.
+
+7. MUSIK (WAJIB): setelah MP4 dirender, jalankan `python3 template/tambah_musik.py YYYY-MM-DD/nger-tihukum-YYYY-MM-DD.mp4 YYYY-MM-DD`. Skrip ini mengganti audio dengan lagu dari musik/ secara bergiliran sesuai tanggal (fade dan kerasnya sudah diatur). Catat nama lagu yang dicetak skrip. Periksa dengan ffprobe bahwa MP4 punya stream video h264 dan audio aac dengan durasi sama, lalu Read 3–4 frame kunci (termasuk frame 0) untuk memastikan video beranimasi, teks tidak terpotong, dan kontras jelas. Jika folder musik/ kosong atau skrip gagal, JANGAN posting video tanpa musik: jalankan `python3 template/musik_gen.py` untuk membuat ulang lagunya, lalu ulangi langkah ini sekali.
+
+8. Caption Reels: tulis caption-video.txt (maks 2200 karakter): baris pertama berisi kata kunci yang orang cari dalam kalimat pemancing, ringkasan 2–3 kalimat, ajakan "Tonton sampai akhir", simpan, bagikan, dan bertanya di komentar, "Informasi umum, bukan nasihat hukum untuk kasus tertentu.", 5–8 tagar termasuk #LiterasiHukum #NgertiHukum. Jangan memakai kata "geser" atau "lihat semua gambar". Bila ada caption.txt dari jadwal, turunkan caption-video.txt darinya dengan aturan yang sama.
+
+9. Letakkan semua file di folder YYYY-MM-DD/, commit & push ke main (harus selesai sebelum 13.25 WIB karena tugas TikTok mengambilnya). Pastikan URL https://raw.githubusercontent.com/ronipradana-jpg/nger-tihukum-media/main/YYYY-MM-DD/nger-tihukum-YYYY-MM-DD.mp4 (dan, pada hari Sabtu, setiap JPEG carousel) mengembalikan HTTP 200 (curl -sI).
+
+10. Tunggu sampai 13.00 WIB jika belum (Monitor dengan until-loop, bukan sleep di foreground); jika sudah lewat, langsung lanjut. Lalu jalankan pengecekan anti-dobel berikut, BERURUTAN:
+   a. Cek 2 (log): tarik ulang repo (git pull). Jika log.md sekarang sudah punya baris Reels bertanggal hari ini dengan status apa pun selain "Gagal" (termasuk "Sedang posting"), berhenti tanpa posting.
+   b. Cek 3 (Instagram): muat ToolSearch "select:mcp__Windsor_ai_for_Social_Media__get_data,mcp__Windsor_ai_for_Social_Media__execute_action". get_data connector "instagram", accounts ["17841420484476858"], fields ["media_id","timestamp","media_type","media_caption"], date_preset "last_3dT" (tanpa force_refresh). Jika sudah ada postingan VIDEO/Reels bertimestamp hari ini (WIB), berhenti tanpa posting; tulis baris log hari ini dengan status "IG sudah ada Reels hari ini (media id …), tidak diposting lagi".
+   c. Kunci: tambahkan baris log.md "Tanggal | Pilar | Topik | Reels NN dtk + musik <nama lagu> | Sedang posting", commit "Kunci posting YYYY-MM-DD" dan push. Jika push ditolak karena ada perubahan baru di remote, git pull lalu ulangi cek 2; jangan posting sebelum kunci ini berhasil ter-push.
+
+11. Posting Instagram Reels dengan mcp__Windsor_ai_for_Social_Media__execute_action: connector "instagram", account "17841420484476858", action "create_video_post", params {video_url: URL raw MP4, caption: isi caption-video.txt, share_to_feed: true, thumb_offset: 0}. Panggil SEKALI SAJA, JANGAN PERNAH diulang, apa pun galatnya. Setelah itu (berhasil maupun galat) tunggu ±60 detik lalu cek dengan get_data seperti cek 3: cari postingan bertimestamp hari ini yang caption-nya diawali kalimat pertama caption-video.txt. Ada → status "IG Reels tayang (media id …)" (tambahkan "; API membalas galat …" bila tadi galat). Tidak ada → status "IG Belum terkonfirmasi (galat …; tidak diulang agar tidak dobel)". JANGAN memposting ke TikTok lewat Windsor.
+
+12. Ganti baris "Sedang posting" hari ini di log.md dengan status akhir, mis. "Reels 32 dtk + musik musik-03 | IG Reels tayang (media id …); TikTok via tugas Chrome 13.25". Pada hari Sabtu tambahkan di baris itu "; carousel N slide siap untuk 19.30". Untuk konten baru, coret topik di topik.md dengan "(sudah tayang YYYY-MM-DD)"; untuk konten dari jadwal.md, ubah "(dijadwalkan YYYY-MM-DD)" menjadi "(sudah tayang YYYY-MM-DD)" bila IG tayang. Commit & push. Jangan pernah menghapus baris log hari ini; tugas berikutnya membaca baris itu untuk mencegah dobel.
+
+13. Notifikasi: jika IG belum terkonfirmasi atau gagal, kirim PushNotification berisi alasannya dan tautan raw MP4 + caption-video.txt agar Pak Roni bisa mengunggah manual (dan minta ia cek dulu apakah postingan sudah muncul, supaya tidak dobel). Pada hari Sabtu, jika carousel gagal dibuat, sebutkan di notifikasi. Jika antrean di jadwal.md tinggal 1 hari atau habis, sebutkan juga di notifikasi. Jika semuanya berhasil, cukup akhiri dengan ringkasan satu-dua kalimat dalam bahasa Indonesia: topik yang tayang, lagu yang dipakai, dan status Instagram.

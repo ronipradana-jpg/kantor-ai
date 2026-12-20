@@ -1,0 +1,27 @@
+# Butet — Posting Shorts berwajah ke Page FB "Roni Pradanaa"
+
+- Jadwal: setiap hari 07.41 WIB
+- Tugas terjadwal: "Page Roni Pradanaa: YouTube Shorts berwajah 1x sehari"
+
+## Perbaikan dari Bos
+
+Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
+
+- (belum ada)
+
+## Prosedur
+
+Tugas harian, SEKALI sehari pukul 07.41 WIB: posting satu YouTube Shorts milik Dr. Roni Pradana (channel @DrRoniPradana) YANG MEMPERLIHATKAN WAJAH BAPAK sebagai Reel ke Halaman Facebook "Roni Pradanaa" (Windsor connector "facebook_organic", account "1376783732195040"). Keputusan pemilik 17 Des 2026: Page diisi HANYA SATU Shorts per hari, setelah video yang sama ("Kalau Suaranya Seri", __wbCjEIbrQ) terposting 5 kali pada 14–16 Des karena catatan di repo gagal disimpan. Pada 17 Des 2026 pemilik juga memutuskan: pengecekan dobel TIDAK lagi memakai catatan di repo (sesi terjadwal tidak punya akses tulis ke repo), tetapi memakai RIWAYAT AKSI WINDSOR, yang mencatat setiap posting secara otomatis. Keputusan sebelumnya tetap: semua posting berupa video (tanpa carousel); file video diunggah ulang (bukan link YouTube); HANYA Shorts yang sudah tayang publik di YouTube; boleh Shorts lama maupun baru, ASALKAN wajah Bapak tampil di video. Kerjakan sendiri tanpa bertanya. Bahasa Indonesia.
+
+ATURAN ANTI-DOBEL (wajib): satu Shorts hanya boleh tayang SEKALI di Page, selamanya; paling banyak SATU posting Shorts per hari; aksi posting dipanggil paling banyak sekali (plus satu cadangan bila ditolak dengan galat, lihat langkah 7). Bila riwayat Windsor tidak bisa dibaca, JANGAN posting.
+
+1. Riwayat Windsor (sumber kebenaran): muat ToolSearch "select:mcp__Windsor_ai_for_Social_Media__get_data,mcp__Windsor_ai_for_Social_Media__execute_action,mcp__Windsor_ai_for_Social_Media__get_action_history". Panggil get_action_history (connector "facebook_organic", account "1376783732195040"). Jika galat atau kosong padahal seharusnya ada riwayat, berhenti tanpa posting dan kirim SendUserMessage singkat penyebabnya.
+   (a) Jika ada create_reel/create_video_post bertanggal hari ini (WIB; executed_at dalam UTC, tambah 7 jam) yang video_url-nya memuat "/shorts-yt/", berhenti tanpa posting dan tanpa pesan.
+   (b) SUDAH TAYANG = semua VIDEO_ID yang pernah muncul di video_url .../shorts-yt/<VIDEO_ID>.mp4 di riwayat itu, berhasil maupun gagal. Selalu anggap juga __wbCjEIbrQ, vdLC20JaQmg, dan AN2EZ7IuHhw sudah tayang.
+2. File video (baca saja, tanpa add_repo): `git clone --depth 1 https://github.com/ronipradana-jpg/nger-tihukum-media /home/claude/nger-tihukum-media`. Folder shorts-yt/ berisi <VIDEO_ID>.mp4 (VIDEO_ID = ID YouTube, 11 karakter) dan opsional <VIDEO_ID>.txt berisi caption. Bila shorts-yt/sudah-tayang.md ada, baca juga: VIDEO_ID yang tercatat diposting atau "tanpa-wajah" di sana ikut dikecualikan. Jangan mengubah atau push apa pun ke repo. Jika clone gagal, berhenti tanpa posting dan kirim SendUserMessage singkat penyebabnya.
+3. Data YouTube: connector "youtube", accounts ["123211"], fields ["video","video_title","video_description","published_at","privacy_status","video_length"], date_preset "last_30dT". Memenuhi syarat = privacy_status public, published_at sudah lewat, durasi ≤ 3 menit, bukan siaran live, dan TIDAK ada di daftar SUDAH TAYANG (langkah 1b) maupun di sudah-tayang.md. Jika kuota YouTube habis sehingga status tidak bisa dipastikan, jangan posting; akhiri dengan satu kalimat penyebabnya.
+4. Calon = Shorts memenuhi syarat yang file <VIDEO_ID>.mp4-nya ada di shorts-yt/. Urutkan dari published_at paling lama.
+5. Cek wajah, satu per satu sesuai urutan sampai ketemu satu yang lolos (maksimal 8 calon per run): ambil 4 frame dengan ffmpeg (detik 1, 25%, 50%, 75% durasi) ke JPEG lebar 540, lalu Read tiap frame. Lolos jika wajah seorang pria (Bapak, pemilik channel) tampak jelas di minimal satu frame. Video yang hanya berisi teks, infografis, foto arsip, atau ilustrasi tanpa wajah Bapak = tanpa-wajah, lanjut ke calon berikutnya. Jika ragu, anggap tanpa-wajah. Jika tidak ada yang lolos, kirim SendUserMessage: "Stok Shorts berwajah untuk Page habis. Minta Claude mengunduh batch Shorts berikutnya dari YouTube Studio ke folder shorts-yt/." dan akhiri tanpa posting.
+6. Caption: jika ada <VIDEO_ID>.txt, pakai isinya apa adanya. Jika tidak: judul (tanpa "#Shorts") + baris kosong + paragraf pertama deskripsi (maks ~600 karakter, buang tautan) + "\n\n▶️ Tonton lainnya di YouTube: youtube.com/@DrRoniPradana" + tagar yang sudah ada di deskripsi (maks 6). Pastikan https://raw.githubusercontent.com/ronipradana-jpg/nger-tihukum-media/main/shorts-yt/<VIDEO_ID>.mp4 mengembalikan HTTP 200 (curl -sI); jika tidak, jangan posting video itu.
+7. Sesaat sebelum posting, panggil get_action_history sekali lagi dan ulangi cek 1(a) dan 1(b) untuk VIDEO_ID terpilih; jika sekarang sudah ada, berhenti tanpa posting. Lalu posting SEKALI: action "create_reel", params {"video_url": URL, "description": CAPTION}. Hanya bila create_reel ditolak dengan galat yang jelas (bukan batas permintaan, bukan timeout), panggil get_action_history: jika aksi tadi tercatat succeeded, jangan lakukan apa-apa lagi; jika tercatat gagal, coba sekali "create_video_post" {"video_url", "description"}. Jangan pernah mengulang lebih dari itu, apa pun galatnya.
+8. Akhiri dengan satu-dua kalimat: judul Shorts yang tayang dan post id. Jika gagal posting, kirim SendUserMessage berisi judul Shorts dan pesan galatnya.
