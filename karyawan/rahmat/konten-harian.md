@@ -1,12 +1,23 @@
 # Rahmat — Konten harian nger.tihukum (Reels Instagram)
 
-- Jadwal: setiap hari 12.13 WIB (tayang 13.00)
+- Jadwal: setiap hari 11.13 WIB (tayang 13.00)
 - Tugas terjadwal: "Konten harian nger.tihukum (bersuara)"
 
 ## Perbaikan dari Bos
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 22 Des 2026 — FORMAT BARU: VIDEO ANIMASI 3D. Semua Reels nger.tihukum memakai template `template/3d/` di repo nger-tihukum-media (tokoh berpeci dan berjas biru, tanah terpotong, label kuning, teks menyala per kata). Format teks berlatar gelap atau berwarna (reel_*.py, reel_warna.py) tidak dipakai lagi, kecuali sebagai cadangan di bawah. Perintah ini mengalahkan langkah 6, langkah 7, dan butir 21 Des tentang cara merender. Aturan topik, verifikasi hukum, anti-dobel, kunci log, dan posting tetap berlaku.
+  - Baca `template/3d/README.md` dan `template/3d/episode.js` (contoh lengkap) sebelum mulai. Kerja di /home/claude/kerja, bukan di folder template.
+  - Naskah: 70–95 kata, 8–11 baris, satu baris = satu adegan = satu kejadian yang bisa dilihat. Bentuknya cerita "kamu": masalah → akibat → kenapa → langkah benar satu per satu → hasil → ajakan. Kalimat pertama langsung ke masalah. Baris terakhir: "Ikuti Ngerti Hukum untuk info hukum setiap hari." Simpan sebagai narasi.txt.
+  - Suara: creative_generate_speech SEKALI seperti butir 21 Des (suara Pak Roni). Setelah selesai, creative_transcribe_audio SEKALI dengan flow_id yang sama dan connect_from node suara itu, lalu creative_get_flow_run_status; unduh words_download_url menjadi words.json. Bila transkrip gagal, jalankan waktu.py tanpa words.json.
+  - Buat episode.js baru untuk topik hari itu: adegan, properti, label, dan kamera harus sesuai cerita. Jangan memakai ulang adegan contoh dengan teks yang diganti. Tokoh utama (`hero`) tetap sama setiap hari.
+  - WAJIB jalankan `python3 render.py --cek` dan Read cek.jpg sebelum render penuh. Perbaiki bila ada teks tertutup, tokoh atau benda terpotong, atau label menutupi wajah. Render penuh di background (±8 menit), paling lambat mulai 12.30.
+  - `gabung.py` menghasilkan DUA file di folder YYYY-MM-DD/: nger-tihukum-YYYY-MM-DD.mp4 (Instagram) dan nger-tihukum-YYYY-MM-DD-tiktok.mp4 (TikTok, di bawah 9,5 MB). Push keduanya sebelum 13.00, bersama narasi.txt, narasi.mp3, words.json, caption-video.txt, dan 3d/episode.js + 3d/efek.json. Jangan push node_modules. Jangan jalankan tambah_suara.py atau tambah_musik.py pada file ini.
+  - Periksa akhir: ffprobe (h264 + aac, durasi sama), volumedetect mean_volume di atas −20 dB, dan Read 3–4 frame dari MP4 jadi.
+  - Kolom format di log: "Reels 3D NN dtk + suara Pak Roni + musik <lagu>".
+  - CADANGAN: bila sampai 12.35 video 3D belum bisa dirender, buat Reels dengan cara 21 Des (narasi yang sama, tanpa membuat suara baru), posting seperti biasa, tulis "cadangan 2D: <alasan>" di log, dan kirim PushNotification berisi alasannya.
+  - Konten 23 Des 2026 (beli tanah cuma pakai kuitansi) sudah jadi di folder 2026-12-23/. Pakai apa adanya.
 - 21 Des 2026 — REELS WAJIB BERSUARA (narasi), untuk Instagram dan TikTok. Musik tetap ada, tapi pelan di belakang suara. Ubahan pada Prosedur:
   - Langkah 4/6, naskah narasi: tulis narasi lisan berbahasa Indonesia santai-sopan, 70–95 kata (±25–40 detik), satu kalimat atau lebih per adegan, urut sesuai adegan. Kalimat pertama = pertanyaan pengait yang sama dengan teks adegan 1. Tutup dengan "Ikuti nger.tihukum untuk info hukum setiap hari." Jangan membaca nomor pasal panjang atau singkatan sulit (tulis "Undang-Undang", bukan "UU"; "pasal tiga ratus enam", bukan "Ps. 306"). Teks di layar tetap ringkas; tidak harus sama kata per kata dengan narasi. Simpan sebagai YYYY-MM-DD/narasi.txt (satu baris per adegan).
   - Buat suara SEBELUM merender video: muat ToolSearch "select:mcp__Elevenlabs_MCP__creative_generate_speech,mcp__Elevenlabs_MCP__creative_get_generations". Panggil creative_generate_speech SEKALI dengan prompt = seluruh narasi (gabungan baris, dipisah spasi), model_id "eleven_v4", voice_id "FdzrOvXrNq0sNGzKvy5I" ("roni voices", suara Pak Roni sendiri; perintah Bos 21 Des 2026), generations_count 1. Jangan pernah memanggilnya dua kali (setiap panggilan memotong kredit). Tunggu ±30 detik (Monitor/until-loop), lalu creative_get_generations dengan flow_id dan generation_id dari hasilnya; ulangi creative_get_generations (gratis) tiap 20 detik sampai status "completed" (maks 5 menit). Unduh full_res_url dengan `curl -fsSL -o YYYY-MM-DD/narasi.mp3 "<url>"`.

@@ -8,6 +8,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 22 Des 2026 — Video sekarang 3D dan filenya lebih besar, sedangkan file_upload Chrome hanya menerima di bawah 10 MB. Langkah 1 dan 3: bila ada YYYY-MM-DD/nger-tihukum-YYYY-MM-DD-tiktok.mp4, unggah file ITU, bukan versi Instagram. Bila file itu tidak ada dan MP4 utama 10 MB atau lebih, buat salinan 720x1280 di bawah 9,5 MB dengan ffmpeg (audio tetap ikut), lalu unggah salinannya.
 - 21 Des 2026 — Reels sekarang BERSUARA (narasi + musik pelan). Langkah 2: JANGAN PERNAH mengganti audio video (jangan jalankan tambah_musik.py), karena itu akan menghapus suara narasi. Cukup pastikan ada aliran audio; jika audio tidak ada sama sekali, tetap unggah dan sebutkan di ringkasan. Jika folder hari ini berisi narasi.txt, kalimat pertama caption tetap dari caption-video.txt seperti biasa.
 
 ## Prosedur
