@@ -7,7 +7,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- 22 Des 2026 — Konten nger.tihukum sekarang satu video 3D per hari dengan bidang bergilir: Agraria, Pidana, Perdata, HTN, HAN, Sejarah Hukum. Saat menambah topik di topik.md, masukkan ke bidang yang sesuai, bukan pilar lama. Bandingkan kinerja per bidang.
+- 22 Des 2026 — Konten nger.tihukum sekarang satu video 3D per hari dengan sepuluh kelompok topik bergilir: Pidana, Hukum & Syariah, Perdata, Kupas Kasus Viral, HTN, Tanya Hukum, HAN, Pasal Hari Ini, Sejarah Hukum, Agraria. Saat menambah topik di topik.md, masukkan ke kelompok yang sesuai. Bandingkan kinerja per kelompok.
 
 ## Prosedur
 
