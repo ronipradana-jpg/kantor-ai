@@ -7,7 +7,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- (belum ada)
+- 22 Des 2026 — Mulai 24 Des 2026, video harian nger.tihukum juga tayang sebagai Shorts di channel ini setiap hari pukul 13.00 WIB. Jangan menjadwalkan Shorts lain pada pukul 13.00, dan jangan menyiapkan Shorts dengan topik yang sama.
 
 ## Prosedur
 

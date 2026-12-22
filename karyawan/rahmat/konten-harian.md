@@ -1,12 +1,19 @@
 # Rahmat — Konten harian nger.tihukum (Reels Instagram)
 
-- Jadwal: setiap hari 11.13 WIB (tayang 13.00)
+- Jadwal: setiap hari 10.13 WIB (tayang 13.00 di Instagram dan YouTube, 13.25 di TikTok)
 - Tugas terjadwal: "Konten harian nger.tihukum (bersuara)"
 
 ## Perbaikan dari Bos
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 22 Des 2026 (sore), BERLAKU MULAI 24 DES 2026 — SATU VIDEO PER HARI, ENAM BIDANG, TIGA AKUN. Mengalahkan semua perintah dan langkah di bawahnya bila bertentangan.
+  - BIDANG bergilir: Agraria → Pidana → Perdata → HTN → HAN → Sejarah Hukum → Agraria, dan seterusnya. 24 Des 2026 = Pidana. Setelah itu lanjutkan dari bidang konten harian terakhir di log.md (abaikan baris "Tambahan…"). Topik dari topik.md. Pilar lama tidak dipakai lagi. Kolom "Pilar" di log diisi nama bidang.
+  - FORMAT: template `template/3d-diorama/` di repo nger-tihukum-media (diorama kertas lipat, batu bertulisan di dalam tanah). Baca README.md-nya, `template/3d/README.md`, dan kedua contoh episode. Langkah kerja, naskah, suara, transkrip, cek gambar, gabung, dan cadangan mengikuti butir format 3D di bawah, dengan folder template ini.
+  - HEMAT SALAH: sebelum membuat suara, cek log.md, topik.md, dan judul video YouTube (langkah YouTube di bawah). Topik yang sudah pernah dibuat di akun mana pun tidak boleh diulang.
+  - AKURASI: verifikasi pasal, tahun, dan nama dengan sumber resmi (peraturan.go.id, peraturan.bpk.go.id, JDIH, putusan MA/MK) atau minimal dua sumber tepercaya. Bila pasal tidak bisa dipastikan masih berlaku, jangan ditampilkan di layar; ganti topik bila itu inti cerita. Untuk sejarah hukum, tulis sumber di caption dan bedakan fakta dari cerita turun-temurun. HTN dan HAN: netral, jangan menyerang atau memuji tokoh dan partai. Kasus nyata: jangan menyebut orang bersalah sebelum putusan tetap.
+  - YOUTUBE SHORTS (channel Roni Pradana, akun Windsor 123211, JANGAN akun lain): setelah MP4 ter-push dan URL raw membalas HTTP 200, cek get_data connector "youtube", accounts ["123211"], fields ["video","video_title","published_at","privacy_status"], date_preset "last_30dT". Bila judul atau topik hari ini sudah ada, jangan unggah. Bila belum, panggil youtube_upload_video SEKALI SAJA (tanpa pengulangan, apa pun galatnya): video_url = MP4 Instagram, title maks 90 karakter diakhiri " #Shorts", description = caption-video.txt + daftar sumber, category_id "27", made_for_kids false, privacy_status "private", publish_at hari ini 13.00 WIB (format 2026-12-24T13:00:00+07:00). Bila sudah lewat 12.50 WIB, pakai privacy_status "public" tanpa publish_at. Durasi video wajib di bawah 60 detik.
+  - Kegagalan satu akun tidak menghentikan akun lain. Tulis status Instagram dan YouTube (dengan id video) di log.md, dan kirim PushNotification bila ada yang gagal.
 - 22 Des 2026 — FORMAT BARU: VIDEO ANIMASI 3D. Semua Reels nger.tihukum memakai template `template/3d/` di repo nger-tihukum-media (tokoh berpeci dan berjas biru, tanah terpotong, label kuning, teks menyala per kata). Format teks berlatar gelap atau berwarna (reel_*.py, reel_warna.py) tidak dipakai lagi, kecuali sebagai cadangan di bawah. Perintah ini mengalahkan langkah 6, langkah 7, dan butir 21 Des tentang cara merender. Aturan topik, verifikasi hukum, anti-dobel, kunci log, dan posting tetap berlaku.
   - Baca `template/3d/README.md` dan `template/3d/episode.js` (contoh lengkap) sebelum mulai. Kerja di /home/claude/kerja, bukan di folder template.
   - Naskah: 70–95 kata, 8–11 baris, satu baris = satu adegan = satu kejadian yang bisa dilihat. Bentuknya cerita "kamu": masalah → akibat → kenapa → langkah benar satu per satu → hasil → ajakan. Kalimat pertama langsung ke masalah. Baris terakhir: "Ikuti Ngerti Hukum untuk info hukum setiap hari." Simpan sebagai narasi.txt.
