@@ -8,8 +8,8 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Ucok | Pengingat konten YouTube mingguan (2 video) | trig_017kApfdDU91BwMvHMB6h1WP | karyawan/ucok/naskah-mingguan.md |
 | Ucok | Balas komentar YouTube DrRoniPradana | trig_01DG3YToKx4F6y7r2c12AyBp | karyawan/ucok/balas-komentar-youtube.md |
 | Butet | Page Roni Pradanaa: YouTube Shorts berwajah 1x sehari | trig_01JCo7dBvUiMxhrL5kAQ1BNY | karyawan/butet/page-fb-shorts.md |
-| Butet | Page Roni Pradanaa: balas komentar harian (19.37) | trig_017zzrdB9wMp71wKZabNPFpR | (instruksi masih di tugas terjadwal, belum ada SOP) |
-| Butet | Page Roni Pradanaa: komentari video akun yang diikuti (Chrome, 20.13) | trig_01GjGFqxVRLG6ef4LKL4xCEU | (instruksi masih di tugas terjadwal, belum ada SOP) |
+| Butet | Page Roni Pradanaa: balas komentar harian (19.37) | trig_017zzrdB9wMp71wKZabNPFpR | karyawan/butet/balas-komentar-page.md |
+| Butet | Page Roni Pradanaa: komentari video akun yang diikuti (Chrome, 20.13) | trig_01GjGFqxVRLG6ef4LKL4xCEU | karyawan/butet/komentari-akun-diikuti.md |
 | Rahmat | Konten harian nger.tihukum (bersuara) | trig_01CkBmjhFvqRMTd6tvRERebq | karyawan/rahmat/konten-harian.md |
 | Rahmat | TikTok Ngertihukum via Chrome | trig_012v3ZLRMp7oCPZ8RjKZv3hu | karyawan/rahmat/tiktok.md |
 | Rahmat | Carousel mingguan nger.tihukum (NONAKTIF sejak 21 Des 2026) | trig_01U6PmUj9w5TwoadyMezUHia | karyawan/rahmat/carousel-sabtu.md |

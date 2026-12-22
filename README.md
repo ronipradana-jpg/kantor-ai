@@ -57,7 +57,7 @@ Cara memberhentikan karyawan: bilang "Berhentikan <nama>" (atau satu tugasnya sa
 | Karyawan | Bidang | SOP |
 |---|---|---|
 | Ucok | YouTube @DrRoniPradana | `karyawan/ucok/unduh-shorts.md`, `karyawan/ucok/naskah-mingguan.md`, `karyawan/ucok/balas-komentar-youtube.md` |
-| Butet | Page FB "Roni Pradanaa" | `karyawan/butet/page-fb-shorts.md` |
+| Butet | Page FB "Roni Pradanaa" | `karyawan/butet/page-fb-shorts.md`, `karyawan/butet/balas-komentar-page.md`, `karyawan/butet/komentari-akun-diikuti.md` |
 | Rahmat | nger.tihukum (IG + TikTok) | `karyawan/rahmat/konten-harian.md`, `karyawan/rahmat/tiktok.md`, `karyawan/rahmat/carousel-sabtu.md` |
 | Sri | senjahari66 (dakwah) | `karyawan/sri/konten-harian.md`, `karyawan/sri/tiktok.md`, `karyawan/sri/balas-komentar.md` |
 | Ilham | Analis performa | `karyawan/ilham/analisis-senjahari.md`, `karyawan/ilham/analisis-ngertihukum.md` |
