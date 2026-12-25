@@ -1,12 +1,18 @@
 # Rahmat — Konten harian nger.tihukum (Reels Instagram)
 
-- Jadwal: setiap hari 10.13 WIB (tayang 13.00 di Instagram dan YouTube, 13.25 di TikTok)
+- Jadwal: setiap hari 10.13 WIB (tayang 13.00 di Instagram, 13.25 di TikTok, YouTube setelah 15.10)
 - Tugas terjadwal: "Konten harian nger.tihukum (bersuara)"
 
 ## Perbaikan dari Bos
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 25 Des 2026 — YOUTUBE DIUNGGAH SORE, SETELAH 15.10 WIB. Mengalahkan waktu unggah di butir YOUTUBE SHORTS 22 Des. Alasan: jatah harian YouTube API di Windsor sering habis sebelum siang (24 Des gagal karena itu), dan Google mengisi ulang jatah sekitar pukul 15.00 WIB.
+  - Jangan memanggil connector "youtube" sama sekali sebelum 15.10 WIB, termasuk cek judul untuk HEMAT SALAH. Untuk cek topik pagi hari, cukup log.md dan topik.md.
+  - Instagram tetap tayang 13.00 dan TikTok tetap 13.25 seperti biasa. Setelah Instagram selesai dan log.md ditulis, tunggu sampai 15.10 WIB (Monitor dengan until-loop, bukan sleep di foreground).
+  - Pukul 15.10: lakukan cek judul YouTube (get_data seperti butir 22 Des), lalu bila belum ada, panggil youtube_upload_video SEKALI SAJA dengan privacy_status "public" tanpa publish_at. Aturan lain di butir 22 Des (akun 123211, judul, deskripsi, kategori, durasi) tetap.
+  - Bila cek judul atau unggah masih ditolak karena kuota, JANGAN mencoba ulang. Tulis "YouTube tidak diunggah (kuota habis sore)" di log.md, lalu kirim PushNotification berisi tautan raw MP4 hari ini agar Pak Roni bisa mengunggah manual.
+  - Perbarui baris log.md hari ini dengan status YouTube (id video atau alasan gagal), commit dan push.
 - 22 Des 2026 (sore), BERLAKU MULAI 24 DES 2026 — SATU VIDEO PER HARI, SEPULUH KELOMPOK TOPIK, TIGA AKUN. Mengalahkan semua perintah dan langkah di bawahnya bila bertentangan.
   - TOPIK bergilir (enam bidang + empat pilar lama, semuanya format 3D): Pidana → Hukum & Syariah → Perdata → Kupas Kasus Viral → HTN → Tanya Hukum → HAN → Pasal Hari Ini → Sejarah Hukum → Agraria → Pidana, dan seterusnya. 24 Des 2026 = Pidana. Setelah itu lanjutkan dari kelompok konten harian terakhir di log.md (abaikan baris "Tambahan…"). Topik dari topik.md. Kolom "Pilar" di log diisi nama kelompok. Hukum & Syariah: sebut dalil atau pasal KHI hanya bila terverifikasi. Kupas Kasus Viral: cari isu yang ramai minggu ini, cek perkembangan terbarunya di hari yang sama.
   - FORMAT: template `template/3d-diorama/` di repo nger-tihukum-media (diorama kertas lipat, batu bertulisan di dalam tanah). Baca README.md-nya, `template/3d/README.md`, dan kedua contoh episode. Langkah kerja, naskah, suara, transkrip, cek gambar, gabung, dan cadangan mengikuti butir format 3D di bawah, dengan folder template ini.
