@@ -16,6 +16,19 @@ Perintah Pak Roni 27 Des 2026: SEMUA pekerjaan yang dulu lewat Windsor sekarang 
 
 **YouTube Shorts:** https://studio.youtube.com/channel/<ID>/videos/short?d=ud → tunggu 5 detik → file_upload → tunggu ±9 detik → klik kotak judul, cmd+a, ketik judul + spasi → klik kotak deskripsi, cmd+a, ketik deskripsi + spasi di akhir tagar → "Tidak dibuat untuk anak-anak" → "Tampilkan setelan lanjutan" → Penggunaan AI "Ya" bila suara atau gambar dibuat dengan AI → Berikutnya 3x → Publik → Publikasikan. Cara ini sudah diuji 27 Des 2026.
 
-**Page Facebook (unggah Reel):** facebook.com, beralih ke profil Page yang benar, buka https://www.facebook.com/reels/create → file_upload → Next → isi deskripsi → Publish. Bila halaman itu tidak tersedia, pakai business.facebook.com → Create reel dan pilih Page yang benar.
+**Page Facebook (unggah Reel):** pakai Meta Business Suite, bukan facebook.com (27 Des 2026 facebook.com tidak bisa dibuka di laptop, sedangkan business.facebook.com bisa).
+- Daftar postingan (cek dobel): https://business.facebook.com/latest/posts/published_posts?asset_id=<ID PAGE>. Tutup pop-up dengan "Dismiss". Daftar ini mencampur postingan Facebook dan Instagram; lihat ikonnya.
+- Unggah: https://business.facebook.com/latest/reels_composer?asset_id=<ID PAGE>
+- WAJIB: buka "Post to" dan hilangkan centang Instagram, sehingga hanya Page yang terpilih. Bawaannya memilih Page Roni Pradana DAN Instagram nger.tihukum sekaligus. Bila pilihan Instagram tidak bisa dilepas, JANGAN menerbitkan.
+- Lalu file_upload ke file-input video → isi Text → Next → Next → Share. Periksa "Post to" sekali lagi sebelum Share. Jangan klik Boost atau iklan apa pun.
+- ID Page: Roni Pradana (dulu tampil "Roni Pradanaa", Page yang sama) = 1376783732195040; Senjahari66 = 1468744609656468. Cocokkan ID di alamat, bukan hanya namanya.
 
-**Komentar:** YouTube Studio → Komunitas → Komentar (saring "belum dibalas"); Instagram dan Facebook lewat halaman notifikasi dan postingan masing-masing. Buka semua balasan di bawah komentar dulu; bila akun kita sudah membalas, lewati.
+**Komentar:** YouTube Studio → Komunitas → Komentar (saring "belum dibalas"); Instagram lewat halaman notifikasi dan postingan; Page Facebook lewat Meta Business Suite → Inbox → komentar Facebook (https://business.facebook.com/latest/inbox?asset_id=<ID PAGE>). Di Inbox hanya balas komentar Facebook milik Page itu, bukan pesan pribadi. Buka semua balasan di bawah komentar dulu; bila akun kita sudah membalas, lewati.
+
+## Akun yang sudah login di Chrome (dicek 27 Des 2026, 11.50 WIB)
+
+- Instagram: nger.tihukum (aktif), senjahari66. Ganti lewat More → Switch accounts. Jangan memakai pra_danax9 atau djalinpikiran.
+- YouTube: ronipradana@gmail.com (channel "Roni Pradana" dan "Spice & Empire") dan senjahari440@gmail.com (channel "Senjahari"). Ganti lewat foto profil → Ganti akun, lalu buka YouTube Studio dan pastikan nama channel sebelum mengunggah.
+- Meta Business Suite: Page Roni Pradana dan Senjahari66.
+
+Bila halaman gagal dibuka dengan galat jaringan (ERR_NAME_NOT_RESOLVED), tunggu 1 menit lalu coba lagi, paling banyak 3 kali.
