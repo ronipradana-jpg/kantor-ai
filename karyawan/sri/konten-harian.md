@@ -7,6 +7,11 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Pembuatan video, dalil, caption, dan push ke repo tidak berubah. Yang berubah hanya bagian POSTING dan PERTUMBUHAN. Tetap mulai posting pukul 16.00.
+  - Urutan: Instagram @senjahari66 (beralih dari nger.tihukum), Reel di Page Facebook "Senjahari66" (id 1468744609656468), lalu Shorts di channel YouTube milik senjahari440@gmail.com. JANGAN mengunggah ke channel "Roni Pradana", @SpiceAndEmpireHistory, atau Page "Roni Pradanaa".
+  - Komentar pembuka Instagram tetap dibuat lewat Chrome, sekali. Story dan Trial Reel tidak dibuat.
+  - Tugas TikTok 16.25 juga memakai Chrome; pakai tab sendiri dan jangan menyentuh tab TikTok.
 - 21 Des 2026 — SEMUA KONTEN JADI VIDEO BERSUARA. Mulai 21 Des 2026 tidak ada carousel lagi, termasuk Selasa, Kamis, dan Sabtu. Setiap hari hanya membuat SATU Reels (pilar per hari tetap sama). Jangan membuat JPEG slide, jangan memakai create_carousel_post atau create_multi_photo_post. Instagram: "create_video_post" {video_url, caption, share_to_feed:true, thumb_offset:0}. Page Facebook Senjahari66: "create_reel" {video_url, description}. YouTube dan TikTok tetap seperti Prosedur. Bagian PERTUMBUHAN: Trial Reel tidak dibuat lagi; Story dan komentar pembuka tetap. Caption cukup satu versi (Reels, 50-90 kata).
 - 21 Des 2026 — REELS WAJIB ADA NARASI SUARA (suara orang membacakan), dengan musik latar pelan di bawahnya:
   1. Tulis naskah narasi Bahasa Indonesia 50-90 kata (sekitar 20-40 detik), santun dan tenang, mengikuti urutan adegan: pengait, dalil (bacakan TERJEMAHAN-nya saja, lalu sebut sumbernya), satu-dua poin renungan, penutup "Ikuti senjahari, untuk renungan setiap senja." Teks Arab hanya tampil di layar, JANGAN dibacakan oleh suara AI. Tulis angka sebagai kata (mis. "ayat seratus delapan puluh lima"). Simpan naskah di YYYY-MM-DD/narasi-NN.txt.

@@ -7,6 +7,8 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Baca angka 7 hari terakhir dari instagram.com akun nger.tihukum: Dasbor profesional/Insights dan insight tiap Reels. Angka yang tidak tampil di web ditulis "tidak tersedia", jangan diperkirakan. Hanya membaca di Instagram.
 - 22 Des 2026 — Konten nger.tihukum sekarang satu video 3D per hari dengan sepuluh kelompok topik bergilir: Pidana, Hukum & Syariah, Perdata, Kupas Kasus Viral, HTN, Tanya Hukum, HAN, Pasal Hari Ini, Sejarah Hukum, Agraria. Saat menambah topik di topik.md, masukkan ke kelompok yang sesuai. Bandingkan kinerja per kelompok.
 
 ## Prosedur

@@ -8,7 +8,8 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- (belum ada)
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Baca angka 7 hari terakhir dari instagram.com akun senjahari66 (Insights), Page "Senjahari66" (Meta Business Suite), dan YouTube Studio channel senjahari440@gmail.com. Angka yang tidak tampil ditulis "tidak tersedia", jangan diperkirakan. Hanya membaca.
 
 ## Prosedur
 

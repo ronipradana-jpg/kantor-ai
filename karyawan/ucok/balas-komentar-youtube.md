@@ -7,7 +7,8 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- (belum ada)
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - YouTube Studio channel "Roni Pradana" (id UCQV779PNnGTavXJwKLiCcnA) → Komunitas → Komentar, saring yang belum dibalas. Balas hanya komentar ±2 hari terakhir. Batas 10 balasan dan aturan isi tetap.
 
 ## Prosedur
 

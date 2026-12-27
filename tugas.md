@@ -11,6 +11,7 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Butet | Page Roni Pradanaa: balas komentar harian (19.37) | trig_017zzrdB9wMp71wKZabNPFpR | karyawan/butet/balas-komentar-page.md |
 | Butet | Page Roni Pradanaa: komentari video akun yang diikuti (Chrome, 20.13) | trig_01GjGFqxVRLG6ef4LKL4xCEU | karyawan/butet/komentari-akun-diikuti.md |
 | Rahmat | Konten harian nger.tihukum (bersuara) | trig_01CkBmjhFvqRMTd6tvRERebq | karyawan/rahmat/konten-harian.md |
+| Rahmat | Instagram dan YouTube Ngertihukum via Chrome (13.07) | trig_01HGE2d6MbQe4GPEgTs9xdAW | aturan ada di tugasnya + aturan-chrome.md |
 | Rahmat | TikTok Ngertihukum via Chrome | trig_012v3ZLRMp7oCPZ8RjKZv3hu | karyawan/rahmat/tiktok.md |
 | Rahmat | Carousel mingguan nger.tihukum (NONAKTIF sejak 21 Des 2026) | trig_01U6PmUj9w5TwoadyMezUHia | karyawan/rahmat/carousel-sabtu.md |
 | Sri | Konten harian senjahari66 | trig_01DAm1qL1X9ruQJYNnA4h16P | karyawan/sri/konten-harian.md |
@@ -29,3 +30,5 @@ Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube ame
 Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian nger.tihukum, trig_014jeNbcfaYRh67U9iwFU51w.
 Nonaktif (21 Des 2026, diganti versi bersuara): Konten harian senjahari66, trig_01UBPn99aohViemBxxyHdC3B.
 Nonaktif (21 Des 2026, dobel dengan trig_01DAm1qL1X9ruQJYNnA4h16P): Konten harian senjahari66 (bersuara), trig_013RDFSVbicJk44UW88z1AJz.
+
+Sejak 27 Des 2026 semua karyawan memakai Chrome, bukan Windsor. Aturan bersama: aturan-chrome.md. Laptop Pak Roni harus menyala pada jam tugas.

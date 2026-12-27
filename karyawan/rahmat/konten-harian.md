@@ -7,6 +7,9 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Tugas ini hanya membuat video dan mem-push-nya sebelum 13.00, termasuk versi -tiktok.mp4 di bawah 9,5 MB dan judul-youtube.txt (maks 90 karakter, diakhiri " #Shorts"). Tidak mengunggah ke mana pun dan tidak menunggu 13.00 atau 15.10. Cek topik cukup dari log.md dan topik.md. Status log: "Video siap; IG, YouTube, dan TikTok lewat tugas Chrome".
+  - Instagram dan YouTube diunggah tugas "Instagram dan YouTube Ngertihukum via Chrome" pukul 13.07; TikTok pukul 13.25.
 - 25 Des 2026 — YOUTUBE DIUNGGAH SORE, SETELAH 15.10 WIB. Mengalahkan waktu unggah di butir YOUTUBE SHORTS 22 Des. Alasan: jatah harian YouTube API di Windsor sering habis sebelum siang (24 Des gagal karena itu), dan Google mengisi ulang jatah sekitar pukul 15.00 WIB.
   - Jangan memanggil connector "youtube" sama sekali sebelum 15.10 WIB, termasuk cek judul untuk HEMAT SALAH. Untuk cek topik pagi hari, cukup log.md dan topik.md.
   - Instagram tetap tayang 13.00 dan TikTok tetap 13.25 seperti biasa. Setelah Instagram selesai dan log.md ditulis, tunggu sampai 15.10 WIB (Monitor dengan until-loop, bukan sleep di foreground).

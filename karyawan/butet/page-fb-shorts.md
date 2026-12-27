@@ -7,7 +7,10 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
-- (belum ada)
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Pengganti riwayat Windsor (langkah 1 dan 7): SUDAH TAYANG = kZBhE5f81fs, AN2EZ7IuHhw, vdLC20JaQmg, __wbCjEIbrQ, ecIkoAMikXQ, -4EUC4_jkI8, 18xK0ZcJqLI, fwkLyDn8Tk0, J5J9bAsffu4, NVO3NBgDst8, t2oV33ynuO0, LVYbuRh6Eh0 (disalin dari riwayat Windsor 27 Des 2026), ditambah semua yang terlihat di Page. Buka Page "Roni Pradanaa" (id 1376783732195040) → Reels, gulir sampai postingan 22 Des 2026, dan cocokkan kalimat pertama deskripsi dengan judul Shorts. Bila sudah ada Reel hari ini, berhenti. Bila daftar tidak bisa dibaca sampai 22 Des, JANGAN posting. Ulangi cek ini sesaat sebelum menerbitkan.
+  - Pengganti langkah 3: judul, deskripsi, tanggal, dan status publik dibaca dari YouTube Studio channel "Roni Pradana" (id UCQV779PNnGTavXJwKLiCcnA) → Konten → Shorts. Jangan mengubah apa pun di sana. Shorts animasi Ngertihukum tidak berwajah, jadi tidak dipakai.
+  - Pengganti posting: unggah berkas shorts-yt/<VIDEO_ID>.mp4 sebagai Reel lewat Chrome, sekali, tanpa cara cadangan. Pastikan sedang bertindak sebagai "Roni Pradanaa".
 
 ## Prosedur
 

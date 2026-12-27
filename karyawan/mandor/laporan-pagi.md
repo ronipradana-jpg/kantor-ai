@@ -8,6 +8,9 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
+  - Pengganti langkah 4: lihat profil Instagram nger.tihukum dan senjahari66 lewat Chrome, hanya membaca. Khusus Mandor: bila Chrome tidak tersambung, JANGAN menunggu atau berhenti; lewati langkah 4, tetap kirim laporan, dan tulis "Laptop belum menyala, hasil tayang tidak dicek".
+  - Tugas yang memakai Chrome bisa berstatus SUCCEEDED walau unggahannya dilewati. Tandai "Jalan tapi belum terbukti tayang" bila postingannya tidak terlihat.
 - (22 Des 2026) Setelah mengirim laporan, SIMPAN teks laporan yang sama persis ke repo ini sebagai `laporan/YYYY-MM-DD.md` (tanggal WIB), supaya Pak Roni bisa minta dibacakan dari chat mana pun. Caranya: add_repo (owner "ronipradana-jpg", repo "kantor-ai", access "push"), `git clone --depth 1 https://github.com/ronipradana-jpg/kantor-ai /home/claude/kantor-ai-tulis`, tulis file itu, commit "Laporan Mandor YYYY-MM-DD", lalu `git -c push.negotiate=true push origin HEAD:main` (bila ditolak: `git pull --rebase` lalu push sekali lagi). Jangan mengubah file lain. Bila penyimpanan gagal, tetap kirim laporan dan tambahkan satu baris "Laporan tidak tersimpan ke repo: <penyebab>".
 - (22 Des 2026) Tugas yang di kolom SOP `tugas.md` tertulis "belum ada SOP" tetap ikut dinilai seperti tugas lain.
 
