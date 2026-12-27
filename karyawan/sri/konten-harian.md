@@ -1,6 +1,6 @@
 # Sri — Konten harian senjahari66 (IG, Page FB, YouTube Shorts)
 
-- Jadwal: setiap hari 15.31 WIB (tayang 16.00)
+- Jadwal: setiap hari 15.31 WIB (tayang begitu video selesai)
 - Tugas terjadwal: "Konten harian senjahari66"
 
 ## Perbaikan dari Bos
@@ -8,7 +8,7 @@
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
 - 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
-  - Pembuatan video, dalil, caption, dan push ke repo tidak berubah. Yang berubah hanya bagian POSTING dan PERTUMBUHAN. Tetap mulai posting pukul 16.00.
+  - Pembuatan video, dalil, caption, dan push ke repo tidak berubah. Yang berubah hanya bagian POSTING dan PERTUMBUHAN. LANGSUNG posting begitu video selesai dan sudah ter-push, JANGAN menunggu pukul 16.00 (perintah Pak Roni 27 Des 2026 malam; menggantikan aturan tunggu di Prosedur). Tugas belum selesai sebelum Instagram, Page Facebook, dan YouTube masing-masing sudah dicek terbit atau dilaporkan gagal.
   - Urutan: Instagram @senjahari66 (beralih dari nger.tihukum), Reel di Page Facebook "Senjahari66" (id 1468744609656468), lalu Shorts di channel YouTube milik senjahari440@gmail.com. JANGAN mengunggah ke channel "Roni Pradana", @SpiceAndEmpireHistory, atau Page "Roni Pradanaa".
   - Komentar pembuka Instagram tetap dibuat lewat Chrome, sekali. Story dan Trial Reel tidak dibuat.
   - Tugas TikTok 16.25 juga memakai Chrome; pakai tab sendiri dan jangan menyentuh tab TikTok.
