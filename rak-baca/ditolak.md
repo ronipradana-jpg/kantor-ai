@@ -16,3 +16,4 @@ Satu baris per calon: ID | judul | sebab.
 - introductoryske00unkngoog | Papers on Malay Subjects: Law (Wilkinson, 1908) | dijilid dengan bagian 2, penulis bagian itu belum diperiksa
 - maktaradjardjao00marrgoog | Makôta Radja-Râdja (terj. Aristide Marre, 1878) | tahun wafat penulis asli, Bukhari dari Johor, tidak diketahui
 - biostor-176311 | Hikayat Sri Rama (Shellabear, 1917) | isinya hanya pengantar berbahasa Inggris, bukan teks hikayatnya
+- lestroisphasesdu00voll | Les trois phases du droit des gens (Van Vollenhoven, 1919) | terjemahan, nama penerjemahnya tidak disebut

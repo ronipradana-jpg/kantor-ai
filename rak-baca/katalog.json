@@ -1,5 +1,93 @@
 [
  {
+  "id": "clifford-studies-in-brown-humanity",
+  "judul": "Studies in Brown Humanity",
+  "penulis": "Hugh Clifford",
+  "tahun": 1898,
+  "bahasa": "Inggris",
+  "ket": "Cerita dan sketsa kehidupan di Semenanjung Melayu akhir abad ke-19, ditulis dari sudut pandang pejabat kolonial Inggris.",
+  "sumber": "https://archive.org/details/studiesinbrownhu00clifrich",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/studiesinbrownhu00clifrich/studiesinbrownhu00clifrich.pdf",
+  "mb": 14.5
+ },
+ {
+  "id": "clifford-sally",
+  "judul": "Sally: A Study, and Other Tales of the Outskirts",
+  "penulis": "Hugh Clifford",
+  "tahun": 1904,
+  "bahasa": "Inggris",
+  "ket": "Kumpulan cerita berlatar Semenanjung Melayu, sebagian besar tentang pertemuan orang Eropa dan orang Melayu pada masa kolonial.",
+  "sumber": "https://archive.org/details/cu31924023556503",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/cu31924023556503/cu31924023556503.pdf",
+  "mb": 6.2
+ },
+ {
+  "id": "wilken-matriarchaat-arabieren",
+  "judul": "Het matriarchaat bij de oude Arabieren",
+  "penulis": "G.A. Wilken",
+  "tahun": 1884,
+  "bahasa": "Belanda",
+  "ket": "Kajian pendek tentang dugaan adanya garis keturunan ibu dan bentuk perkawinan pada bangsa Arab sebelum Islam.",
+  "sumber": "https://archive.org/details/hetmatriarchaat00wilkgoog",
+  "hak": [
+   {
+    "nama": "G.A. Wilken",
+    "peran": "penulis",
+    "wafat": 1891,
+    "bukti": "https://archive.org/details/deverbreidingva00wilkgoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/hetmatriarchaat00wilkgoog/hetmatriarchaat00wilkgoog.pdf",
+  "mb": 1.5
+ },
+ {
+  "id": "snouck-mekkaansche-feest",
+  "judul": "Het Mekkaansche feest",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1880,
+  "bahasa": "Belanda",
+  "ket": "Disertasi tentang asal-usul dan perkembangan ibadah haji, dari masa sebelum Islam sampai aturan para ahli fikih. Pandangan orientalis abad ke-19.",
+  "sumber": "https://archive.org/details/hetmekkaanschefe00hurguoft",
+  "hak": [
+   {
+    "nama": "C. Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://en.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/hetmekkaanschefe00hurguoft/hetmekkaanschefe00hurguoft.pdf",
+  "mb": 9.0
+ },
+ {
   "id": "snouck-mekkanische-sprichworter",
   "judul": "Mekkanische Sprichwörter und Redensarten",
   "penulis": "C. Snouck Hurgronje",
