@@ -8,6 +8,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 28 Des 2026 — Slot 17.00 WIB sampai 10 Januari 2027 SUDAH TERISI. Videonya diunggah bertahap lewat vidIQ (3 per hari), jadi mungkin belum terlihat di YouTube Studio. Jangan membuat atau mengunggah potongan untuk tanggal sebelum 11 Januari 2027. Selesai dengan satu kalimat.
 - 28 Des 2026 — Yang sudah pernah dibuat JANGAN dibuat lagi. Sebelum memotong, cocokkan topik dan isi ucapannya (bukan hanya judul) dengan semua Shorts di channel, termasuk yang terjadwal dan pribadi, dan dengan daftar "Sudah dipotong" di bawah. Bila ragu, anggap sudah pernah. Setelah terjadwal, tambahkan barisnya ke daftar itu (commit dan push bila bisa).
 - 28 Des 2026 — Shorts di YouTube Roni Pradana 2 kali sehari: satu animasi dan satu potongan video panjang.
 
