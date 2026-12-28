@@ -8,6 +8,8 @@
 data.json: {"id","judul","penulis","tahun","bahasa","ket","sumber",
             "hak": [{"nama","peran","wafat","bukti"}, ...]}
 "hak" memuat SEMUA pencipta (penulis, penerjemah, penyunting, ilustrator).
+Bila buku itu tidak menyebut nama penciptanya, atau isinya peraturan pemerintah:
+            "hak": [{"nama","peran","dasar": "anonim" atau "peraturan","terbit": tahun,"bukti"}]
 buku.json: [{"t": judul bab, "p": [paragraf, ...]}, ...]
 Tidak ada yang ditulis bila satu pemeriksaan gagal.
 """
@@ -46,6 +48,14 @@ def periksa_data(d, katalog):
     for h in d["hak"]:
         if not (h.get("nama") and h.get("peran") and str(h.get("bukti", "")).startswith("https://")):
             gagal("setiap pencipta perlu nama, peran, dan tautan bukti tahun wafat")
+        if h.get("dasar"):
+            # Anonim/nama samaran: 50 tahun sejak terbit (UU 28/2014 Pasal 39 ayat 2 dan Pasal 60 ayat 3).
+            # Peraturan perundang-undangan: tanpa hak cipta (Pasal 42). Di sini sengaja lebih ketat: 120 tahun.
+            if h["dasar"] not in ("anonim", "peraturan") or "wafat" in h:
+                gagal("dasar hanya 'anonim' atau 'peraturan', tanpa tahun wafat")
+            if not isinstance(h.get("terbit"), int) or date.today().year - h["terbit"] <= 120:
+                gagal("buku tanpa nama pencipta hanya boleh bila terbit lebih dari 120 tahun lalu")
+            continue
         # UU 28/2014 Pasal 58: seumur hidup + 70 tahun, dihitung mulai 1 Januari tahun berikutnya.
         if not isinstance(h.get("wafat"), int) or date.today().year - h["wafat"] <= 70:
             gagal(f"hak cipta {h['nama']} belum pasti habis (wafat: {h.get('wafat')})")

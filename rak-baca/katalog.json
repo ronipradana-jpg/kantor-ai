@@ -1,5 +1,284 @@
 [
  {
+  "id": "pacht-apioen-1890",
+  "judul": "Peratoeran Baroe dari Pacht Apioen di Tanah Djawa dan Madoera (1890)",
+  "penulis": "Pemerintah Hindia Belanda",
+  "tahun": 1890,
+  "bahasa": "Melayu",
+  "ket": "Peraturan Hindia Belanda tentang izin penjualan candu di Jawa dan Madura, Staatsblad 1890 No. 149, dalam bahasa Melayu.",
+  "sumber": "https://archive.org/details/Peratoranbaroe",
+  "hak": [
+   {
+    "nama": "Pemerintah Hindia Belanda",
+    "peran": "pembuat peraturan",
+    "dasar": "peraturan",
+    "terbit": 1890,
+    "bukti": "https://archive.org/details/Peratoranbaroe"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Peratoranbaroe/Peratoranbaroe.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "bea-zegel-1885",
+  "judul": "Peratoeran Baroe Pri Hal Bea Zegel (1885)",
+  "penulis": "Pemerintah Hindia Belanda",
+  "tahun": 1885,
+  "bahasa": "Melayu",
+  "ket": "Ordonansi bea meterai Hindia Belanda, Staatsblad 1885 No. 131, 132, dan 136, dalam bahasa Melayu.",
+  "sumber": "https://archive.org/details/Peratoeranbaroediatasprihalbeazegelzegel-ordonnansiebaroe",
+  "hak": [
+   {
+    "nama": "Pemerintah Hindia Belanda",
+    "peran": "pembuat peraturan",
+    "dasar": "peraturan",
+    "terbit": 1885,
+    "bukti": "https://archive.org/details/Peratoeranbaroediatasprihalbeazegelzegel-ordonnansiebaroe"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Peratoeranbaroediatasprihalbeazegelzegel-ordonnansiebaroe/Peratoeranbaroediatasprihalbeazegelzegel-ordonnansiebaroe.pdf",
+  "mb": 2.0
+ },
+ {
+  "id": "njai-dasima",
+  "judul": "Tjerita Njai Dasima",
+  "penulis": "G. Francis",
+  "tahun": 1896,
+  "bahasa": "Melayu",
+  "ket": "Kisah Nyai Dasima di Betawi, berlatar tahun 1813: seorang nyai dibujuk meninggalkan tuannya lalu bernasib tragis. Memuat pandangan kolonial.",
+  "sumber": "https://archive.org/details/TjeritaNjaiDasimasoewatoekorbandaripadapemboedjoek",
+  "hak": [
+   {
+    "nama": "G. Francis",
+    "peran": "penerbit di halaman judul; dianggap penulis, kemungkinan nama samaran",
+    "dasar": "anonim",
+    "terbit": 1896,
+    "bukti": "https://en.wikipedia.org/wiki/Tjerita_Njai_Dasima"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/TjeritaNjaiDasimasoewatoekorbandaripadapemboedjoek/TjeritaNjaiDasimasoewatoekorbandaripadapemboedjoek.pdf",
+  "mb": 2.7
+ },
+ {
+  "id": "elmoe-kapandajan-airopa",
+  "judul": "Kitab Djinis-djinis Elmoe Kapandajan Orang Airopa",
+  "penulis": "Tanpa nama",
+  "tahun": 1864,
+  "bahasa": "Melayu",
+  "ket": "Pengetahuan Eropa untuk pembaca Hindia: lampu gas, percetakan, udara, dan lainnya. Dicetak percetakan negara di Batavia.",
+  "sumber": "https://archive.org/details/Bahwainikita",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1864,
+    "bukti": "https://archive.org/details/Bahwainikita"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Bahwainikita/Bahwainikita.pdf",
+  "mb": 2.5
+ },
+ {
+  "id": "elmoe-peladjaran",
+  "judul": "Boekoe Elmoe Peladjaran",
+  "penulis": "Tanpa nama",
+  "tahun": 1888,
+  "bahasa": "Melayu",
+  "ket": "Syair nasihat rumah tangga dan budi pekerti, disalin dari kitab Tionghoa. Pandangannya mengikuti zamannya, termasuk soal perempuan.",
+  "sumber": "https://archive.org/details/Boekoeelmoepeladjaran",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1888,
+    "bukti": "https://archive.org/details/Boekoeelmoepeladjaran"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Boekoeelmoepeladjaran/Boekoeelmoepeladjaran.pdf",
+  "mb": 0.8
+ },
+ {
+  "id": "tjerita-tanah-djawa-1",
+  "judul": "Boekoe Tjerita-an Tanah Djawa, bagian 1",
+  "penulis": "Tanpa nama",
+  "tahun": 1890,
+  "bahasa": "Melayu",
+  "ket": "Riwayat kerajaan-kerajaan Jawa dari masuknya Islam sampai wafatnya Sultan Mataram pada 1677. Ditulis dalam bahasa Melayu.",
+  "sumber": "https://archive.org/details/Boekoe",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1890,
+    "bukti": "https://archive.org/details/Boekoe"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Boekoe/Boekoe.pdf",
+  "mb": 4.5
+ },
+ {
+  "id": "tiga-tjarita",
+  "judul": "Tiga Tjarita: Karameijan jang Terganggoe, Njai Tassiem, Sahirah",
+  "penulis": "Tanpa nama",
+  "tahun": 1897,
+  "bahasa": "Melayu",
+  "ket": "Tiga cerita berlatar Hindia Belanda yang disebut penerbitnya sungguh terjadi: keramaian yang terganggu, Nyai Tasiem, dan Sahirah.",
+  "sumber": "https://archive.org/details/Tigatjarita",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1897,
+    "bukti": "https://archive.org/details/Tigatjarita"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Tigatjarita/Tigatjarita.pdf",
+  "mb": 2.3
+ },
+ {
+  "id": "ban-hoa-lauw-1",
+  "judul": "Boekoe Tjerita Ban Hoa Lauw, nomor 1",
+  "penulis": "Tanpa nama",
+  "tahun": 1890,
+  "bahasa": "Melayu",
+  "ket": "Cerita kerajaan Tiongkok pada zaman Kaisar Song Tjin Tjong, disalin dari buku Tionghoa ke bahasa Melayu. Bagian pertama.",
+  "sumber": "https://archive.org/details/Tjeritadarikeradjaan",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1890,
+    "bukti": "https://archive.org/details/Tjeritadarikeradjaan"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Tjeritadarikeradjaan/Tjeritadarikeradjaan.pdf",
+  "mb": 3.3
+ },
+ {
+  "id": "kim-ko-ki-koan",
+  "judul": "Boekoe Tjerita Kim Ko Ki Koan",
+  "penulis": "Tanpa nama",
+  "tahun": 1894,
+  "bahasa": "Melayu",
+  "ket": "Dua belas dongeng Tiongkok tentang siluman, setan, dan jodoh, disalin ke bahasa Melayu. Cetakan kedua, terbitan Yap Goan Ho di Batavia.",
+  "sumber": "https://archive.org/details/Kimkouwkikoan",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis atau penerjemah",
+    "dasar": "anonim",
+    "terbit": 1894,
+    "bukti": "https://archive.org/details/Kimkouwkikoan"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Kimkouwkikoan/Kimkouwkikoan.pdf",
+  "mb": 3.0
+ },
+ {
+  "id": "kamus-melayu-belanda-1",
+  "judul": "Maleisch-Nederlandsch Woordenboek, jilid 1",
+  "penulis": "H. von de Wall, H.N. van der Tuuk",
+  "tahun": 1877,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Belanda susunan Von de Wall, diterbitkan dengan tambahan Van der Tuuk. Kata Melayu ditulis dalam huruf Arab dan Latin.",
+  "sumber": "https://archive.org/details/afh0364.0001.001.umich.edu",
+  "hak": [
+   {
+    "nama": "Hermann von de Wall",
+    "peran": "penyusun",
+    "wafat": 1873,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Wall%2c%20Hermann%20Theodor%20Friedrich%20Karl%20Emil%20Wilhelm%20August%20Casimir%20von%20de%2c%201807%2d1873"
+   },
+   {
+    "nama": "Herman Neubronner van der Tuuk",
+    "peran": "penyunting",
+    "wafat": 1894,
+    "bukti": "https://en.wikipedia.org/wiki/Herman_Neubronner_van_der_Tuuk"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/afh0364.0001.001.umich.edu/afh0364.0001.001.umich.edu.pdf",
+  "mb": 37.6
+ },
+ {
+  "id": "tjonto-soerat-melajoe",
+  "judul": "Kitap Tjonto Soerat-soerat Melajoe",
+  "penulis": "A.A. Fokker",
+  "tahun": 1919,
+  "bahasa": "Melayu",
+  "ket": "Contoh surat dagang dan surat pribadi berbahasa Melayu, dengan daftar kata Belanda-Melayu. Cetakan keempat; penjelasannya berbahasa Belanda.",
+  "sumber": "https://archive.org/details/KitaptjontosoeratsoeratMelajoe",
+  "hak": [
+   {
+    "nama": "Abraham Anthony Fokker",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Fokker%2c%20Abraham%20Anthony%2c%201862%2d1927"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/KitaptjontosoeratsoeratMelajoe/KitaptjontosoeratsoeratMelajoe.pdf",
+  "mb": 4.1
+ },
+ {
+  "id": "orang-prampoewan",
+  "judul": "Orang Prampoewan",
+  "penulis": "Lie Kim Hok",
+  "tahun": 1889,
+  "bahasa": "Melayu",
+  "ket": "Syair pendek tentang martabat dan peran perempuan, petikan dari Sair-sairan karangan Lie Kim Hok. Ejaan lama, 4 halaman.",
+  "sumber": "https://archive.org/details/Orangprampoewan",
+  "hak": [
+   {
+    "nama": "Lie Kim Hok",
+    "peran": "penulis",
+    "wafat": 1912,
+    "bukti": "https://en.wikipedia.org/wiki/Lie_Kim_Hok"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Orangprampoewan/Orangprampoewan.pdf",
+  "mb": 0.5
+ },
+ {
   "id": "clifford-studies-in-brown-humanity",
   "judul": "Studies in Brown Humanity",
   "penulis": "Hugh Clifford",

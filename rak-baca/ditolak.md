@@ -17,3 +17,15 @@ Satu baris per calon: ID | judul | sebab.
 - maktaradjardjao00marrgoog | Makôta Radja-Râdja (terj. Aristide Marre, 1878) | tahun wafat penulis asli, Bukhari dari Johor, tidak diketahui
 - biostor-176311 | Hikayat Sri Rama (Shellabear, 1917) | isinya hanya pengantar berbahasa Inggris, bukan teks hikayatnya
 - lestroisphasesdu00voll | Les trois phases du droit des gens (Van Vollenhoven, 1919) | terjemahan, nama penerjemahnya tidak disebut
+- HikajatSinbad, HikajatAladdin, Boengarampai | A.F. von de Wall dkk. | tahun wafat A.F. von de Wall belum terbukti (jangan tertukar dengan ayahnya, Hermann, w. 1873)
+- Saratoestjeritera | J.R.P.F. Gonggrijp (1869) | tahun wafat belum terbukti
+- Kitab_sariboe_pantoen | Dja Endar Moeda (1900) | tahun wafat belum terbukti
+- Roekoen, Boekoewet, AtoeranhakpoesakaorangTjinadanhalmengangkatanak, PeratoeranhoekoemanPolicie, Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie | Collard, D.E. van den Berg, J.W. Young, L.Th. Mayer | buku hukum bagus, tetapi tahun wafat penulisnya belum terbukti
+- KesahpelajaranAbdoellah, Kitabpengadjaranjangbergoena, kitabpembatjaanb00tiem | Brons Middel, Harmsen, Tiemersma/Albers | tahun wafat belum terbukti
+- Hikajat_1001_malam_ja-itoe_tjeritera-tjeritera_Arab, BarangrahsiadariastanaKonstantinopel | terjemahan (1899, 1892) | penerjemah tidak disebut dan hanya sebagian jilid
+- BoekoetjeritaGraafdeMonteChristo, massa-actie-tan-malaka, menudju-republik-indonesia-edisi-1962, siti-novaliani-ocr, boedi-oetomo, afh0364.0002.001.umich.edu | - | lebih dari 40 MB
+- parlemen-atau-soviet, semangat-muda, gerpolek, rencana-ekonomi-berjuang (Tan Malaka) | edisi baru | memuat pengantar dan susunan penerbit modern
+- madilog_202602, nasrani-jahudi-dalam-madilog_202602, rentjana-ekonomi-tan-malaka_202602, sitoeasi-politik-loer-dan-dalam-negeri | Tan Malaka (w. 1949) | hak cipta habis, tetapi berisi ajaran Marxisme; TUNGGU keputusan Pak Roni
+- pbnu-keputusan-muktamar-nu-* | PBNU | diambil dari buku terbitan 2010-an, masih dilindungi
+- chairil-anwar-biar-malam | Chairil Anwar | hanya satu halaman majalah 1950 beserta foto
+- soerat12 | Pacht Apioen (Albrecht, 1890) | isinya hampir sama dengan pacht-apioen-1890
