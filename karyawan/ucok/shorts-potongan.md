@@ -61,5 +61,9 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 - 7HeWfmpn8lI (UU Perampasan Aset) | 0:21-0:29, 1:01-1:09, 1:19-1:30 | pelaku kabur, asetnya yang diadili
 - 7HeWfmpn8lI (UU Perampasan Aset) | 5:00-5:34 | beli rumah dari koruptor, pembeli beriktikad baik
 - 7HeWfmpn8lI (UU Perampasan Aset) | 2:22-2:49 | korban travel umroh, investasi, judi online
+- 7HeWfmpn8lI (UU Perampasan Aset) | 2:53-3:22 | harta sah pelaku sebagai pengganti
+- 7HeWfmpn8lI (UU Perampasan Aset) | 3:30-3:38, 3:45-3:59 | aset di luar negeri, tempat ibadah tetap berfungsi
+- DtB7G6tDA3Y (OTT Tapi Bukan KPK) | 3:15-3:48 | beda KPK dan jaksa
+- DtB7G6tDA3Y (OTT Tapi Bukan KPK) | 4:04-4:29 | tiga hak orang yang ditangkap
 
 Potongan sebelum 28 Des 2026 tidak tercatat di sini; lihat daftar Shorts di channel.
