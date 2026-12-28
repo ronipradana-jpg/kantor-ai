@@ -1,5 +1,315 @@
 [
  {
+  "id": "crawfurd-indian-archipelago-2",
+  "judul": "History of the Indian Archipelago, Vol. 2",
+  "penulis": "John Crawfurd",
+  "tahun": 1820,
+  "bahasa": "Inggris",
+  "ket": "Bahasa, sastra, agama, dan sejarah Nusantara. Jilid 2 dari 3.",
+  "sumber": "https://archive.org/details/dli.bengal.10689.15751",
+  "hak": [
+   {
+    "nama": "John Crawfurd",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://en.wikipedia.org/wiki/John_Crawfurd"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/dli.bengal.10689.15751/10689.15751.pdf",
+  "mb": 30.7
+ },
+ {
+  "id": "abdullah-munsyi-autobiography",
+  "judul": "The Autobiography of Munshi Abdullah",
+  "penulis": "Abdullah bin Abdul Kadir Munsyi",
+  "tahun": 1918,
+  "bahasa": "Inggris",
+  "ket": "Kisah hidup Munsyi Abdullah di Melaka dan Singapura pada masa Raffles. Terjemahan Inggris oleh W.G. Shellabear.",
+  "sumber": "https://archive.org/details/autobiographyofm00abdu",
+  "hak": [
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "peran": "penulis",
+    "wafat": 1854,
+    "bukti": "https://en.wikipedia.org/wiki/Abdullah_bin_Abdul_Kadir"
+   },
+   {
+    "nama": "W.G. Shellabear",
+    "peran": "penerjemah",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/autobiographyofm00abdu/autobiographyofm00abdu.pdf",
+  "mb": 9.4
+ },
+ {
+  "id": "nawawi-minhaj-at-talibin-3",
+  "judul": "Minhâdj aṭ-Ṭâlibîn, jilid 3",
+  "penulis": "Imam an-Nawawi",
+  "tahun": 1884,
+  "bahasa": "Arab",
+  "ket": "Kitab fikih mazhab Syafi’i. Teks Arab dengan terjemahan Prancis oleh L.W.C. van den Berg. Jilid 3 dari 3.",
+  "sumber": "https://archive.org/details/minhdjalib03yayiuoft",
+  "hak": [
+   {
+    "nama": "Imam an-Nawawi",
+    "peran": "penulis",
+    "wafat": 1277,
+    "bukti": "https://en.wikipedia.org/wiki/Al-Nawawi"
+   },
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penerjemah dan penyunting",
+    "wafat": 1927,
+    "bukti": "https://en.wikipedia.org/wiki/L._W._C._van_den_Berg"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/minhdjalib03yayiuoft/minhdjalib03yayiuoft.pdf",
+  "mb": 26.3
+ },
+ {
+  "id": "nawawi-minhaj-at-talibin-2",
+  "judul": "Minhâdj aṭ-Ṭâlibîn, jilid 2",
+  "penulis": "Imam an-Nawawi",
+  "tahun": 1883,
+  "bahasa": "Arab",
+  "ket": "Kitab fikih mazhab Syafi’i. Teks Arab dengan terjemahan Prancis oleh L.W.C. van den Berg. Jilid 2 dari 3, antara lain muamalah dan nikah.",
+  "sumber": "https://archive.org/details/minhdjalib02yayiuoft",
+  "hak": [
+   {
+    "nama": "Imam an-Nawawi",
+    "peran": "penulis",
+    "wafat": 1277,
+    "bukti": "https://en.wikipedia.org/wiki/Al-Nawawi"
+   },
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penerjemah dan penyunting",
+    "wafat": 1927,
+    "bukti": "https://en.wikipedia.org/wiki/L._W._C._van_den_Berg"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/minhdjalib02yayiuoft/minhdjalib02yayiuoft.pdf",
+  "mb": 23.4
+ },
+ {
+  "id": "nawawi-minhaj-at-talibin-1",
+  "judul": "Minhâdj aṭ-Ṭâlibîn, jilid 1",
+  "penulis": "Imam an-Nawawi",
+  "tahun": 1882,
+  "bahasa": "Arab",
+  "ket": "Kitab fikih mazhab Syafi’i. Teks Arab dengan terjemahan Prancis oleh L.W.C. van den Berg, terbitan Batavia. Jilid 1 dari 3.",
+  "sumber": "https://archive.org/details/minhdjattlib01yahyuoft",
+  "hak": [
+   {
+    "nama": "Imam an-Nawawi",
+    "peran": "penulis",
+    "wafat": 1277,
+    "bukti": "https://en.wikipedia.org/wiki/Al-Nawawi"
+   },
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penerjemah dan penyunting",
+    "wafat": 1927,
+    "bukti": "https://en.wikipedia.org/wiki/L._W._C._van_den_Berg"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/minhdjattlib01yahyuoft/minhdjattlib01yahyuoft.pdf",
+  "mb": 22.1
+ },
+ {
+  "id": "berg-beginselen-mohammedaansche-recht",
+  "judul": "De beginselen van het Mohammedaansche recht",
+  "penulis": "L.W.C. van den Berg",
+  "tahun": 1878,
+  "bahasa": "Belanda",
+  "ket": "Pokok-pokok hukum Islam menurut mazhab Hanafi dan Syafi’i, ditulis di Batavia. Edisi kedua.",
+  "sumber": "https://archive.org/details/debeginselenvan00berggoog",
+  "hak": [
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://en.wikipedia.org/wiki/L._W._C._van_den_Berg"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/debeginselenvan00berggoog/debeginselenvan00berggoog.pdf",
+  "mb": 9.6
+ },
+ {
+  "id": "snouck-nederland-en-de-islam",
+  "judul": "Nederland en de Islâm",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1911,
+  "bahasa": "Belanda",
+  "ket": "Empat ceramah tentang Islam dan kebijakan pemerintah Hindia Belanda terhadap umat Islam.",
+  "sumber": "https://archive.org/details/nederlandendeis00bestgoog",
+  "hak": [
+   {
+    "nama": "C. Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://en.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/nederlandendeis00bestgoog/nederlandendeis00bestgoog.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "snouck-gajoland",
+  "judul": "Het Gajōland en zijne bewoners",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1903,
+  "bahasa": "Belanda",
+  "ket": "Tanah Gayo di Aceh: wilayah, suku, adat, dan mata pencaharian penduduknya.",
+  "sumber": "https://archive.org/details/hetgajlandenzij00hurggoog",
+  "hak": [
+   {
+    "nama": "C. Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://en.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/hetgajlandenzij00hurggoog/hetgajlandenzij00hurggoog.pdf",
+  "mb": 11.1
+ },
+ {
+  "id": "wilken-matriarchaat-sumatra",
+  "judul": "De verbreiding van het matriarchaat op Sumatra",
+  "penulis": "G.A. Wilken",
+  "tahun": 1888,
+  "bahasa": "Belanda",
+  "ket": "Kajian singkat tentang persebaran adat garis ibu di Sumatra.",
+  "sumber": "https://archive.org/details/deverbreidingva00wilkgoog",
+  "hak": [
+   {
+    "nama": "G.A. Wilken",
+    "peran": "penulis",
+    "wafat": 1891,
+    "bukti": "https://archive.org/details/deverspreidegesc01wilkuoft"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/deverbreidingva00wilkgoog/deverbreidingva00wilkgoog.pdf",
+  "mb": 3.0
+ },
+ {
+  "id": "raffles-history-of-java-2",
+  "judul": "The History of Java, Vol. 2",
+  "penulis": "Thomas Stamford Raffles",
+  "tahun": 1830,
+  "bahasa": "Inggris",
+  "ket": "Agama, candi, dan sejarah kerajaan Jawa. Edisi kedua, jilid 2 dari 2.",
+  "sumber": "https://archive.org/details/historyofjava02raff",
+  "hak": [
+   {
+    "nama": "T.S. Raffles",
+    "peran": "penulis",
+    "wafat": 1826,
+    "bukti": "https://en.wikipedia.org/wiki/Stamford_Raffles"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/historyofjava02raff/historyofjava02raff.pdf",
+  "mb": 22.2
+ },
+ {
+  "id": "raffles-history-of-java-1",
+  "judul": "The History of Java, Vol. 1",
+  "penulis": "Thomas Stamford Raffles",
+  "tahun": 1830,
+  "bahasa": "Inggris",
+  "ket": "Alam, penduduk, pertanian, dan adat Jawa pada masa pemerintahan Inggris. Edisi kedua, jilid 1 dari 2.",
+  "sumber": "https://archive.org/details/historyofjava01raff",
+  "hak": [
+   {
+    "nama": "T.S. Raffles",
+    "peran": "penulis",
+    "wafat": 1826,
+    "bukti": "https://en.wikipedia.org/wiki/Stamford_Raffles"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/historyofjava01raff/historyofjava01raff.pdf",
+  "mb": 27.1
+ },
+ {
+  "id": "crawfurd-indian-archipelago-3",
+  "judul": "History of the Indian Archipelago, Vol. 3",
+  "penulis": "John Crawfurd",
+  "tahun": 1820,
+  "bahasa": "Inggris",
+  "ket": "Pemerintahan, pajak, hukum, dan perdagangan di Nusantara. Jilid 3 dari 3.",
+  "sumber": "https://archive.org/details/historyofindiana03craw",
+  "hak": [
+   {
+    "nama": "John Crawfurd",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://en.wikipedia.org/wiki/John_Crawfurd"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/historyofindiana03craw/historyofindiana03craw.pdf",
+  "mb": 26.1
+ },
+ {
+  "id": "crawfurd-indian-archipelago-1",
+  "judul": "History of the Indian Archipelago, Vol. 1",
+  "penulis": "John Crawfurd",
+  "tahun": 1820,
+  "bahasa": "Inggris",
+  "ket": "Adat, seni, dan kehidupan penduduk Nusantara menurut mantan residen Inggris di Yogyakarta. Jilid 1 dari 3.",
+  "sumber": "https://archive.org/details/historyindianar05crawgoog",
+  "hak": [
+   {
+    "nama": "John Crawfurd",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://en.wikipedia.org/wiki/John_Crawfurd"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/historyindianar05crawgoog/historyindianar05crawgoog.pdf",
+  "mb": 18.7
+ },
+ {
   "id": "snouck-de-atjehers-2",
   "judul": "De Atjèhers, jilid 2",
   "penulis": "C. Snouck Hurgronje",
