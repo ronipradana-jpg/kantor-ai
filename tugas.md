@@ -5,6 +5,7 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Karyawan | Tugas terjadwal | ID | SOP |
 |---|---|---|---|
 | Ucok | Unduh Shorts baru DrRoniPradana ke repo | trig_01YKVWWHmu3AJaUmvZLwUuhR | karyawan/ucok/unduh-shorts.md |
+| Ucok | Shorts potongan video panjang Roni Pradana (10.43, tayang 17.00) | trig_01EMRQSoqqSLGHCEq7QULAyL | karyawan/ucok/shorts-potongan.md |
 | Ucok | Pengingat konten YouTube mingguan (2 video) | trig_017kApfdDU91BwMvHMB6h1WP | karyawan/ucok/naskah-mingguan.md |
 | Ucok | Balas komentar YouTube DrRoniPradana | trig_01DG3YToKx4F6y7r2c12AyBp | karyawan/ucok/balas-komentar-youtube.md |
 | Butet | Page Roni Pradanaa: YouTube Shorts berwajah 1x sehari | trig_01JCo7dBvUiMxhrL5kAQ1BNY | karyawan/butet/page-fb-shorts.md |
