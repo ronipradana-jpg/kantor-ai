@@ -65,5 +65,7 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 - 7HeWfmpn8lI (UU Perampasan Aset) | 3:30-3:38, 3:45-3:59 | aset di luar negeri, tempat ibadah tetap berfungsi
 - DtB7G6tDA3Y (OTT Tapi Bukan KPK) | 3:15-3:48 | beda KPK dan jaksa
 - DtB7G6tDA3Y (OTT Tapi Bukan KPK) | 4:04-4:29 | tiga hak orang yang ditangkap
+- Video "Setahun KUHP Baru" (tayang 31 Des): zina dan kumpul kebo (6 Jan), penghinaan presiden (8 Jan), penjara penuh (10 Jan)
+- Video "Galian C" (tayang 4 Jan): sopir truk pasir (5 Jan), denda tambang (7 Jan), tiga izin tambang (9 Jan)
 
 Potongan sebelum 28 Des 2026 tidak tercatat di sini; lihat daftar Shorts di channel.
