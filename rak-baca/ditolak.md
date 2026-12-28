@@ -28,3 +28,11 @@ Satu baris per calon: ID | judul | sebab.
 - pbnu-keputusan-muktamar-nu-* | PBNU | diambil dari buku terbitan 2010-an, masih dilindungi
 - chairil-anwar-biar-malam | Chairil Anwar | hanya satu halaman majalah 1950 beserta foto
 - soerat12 | Pacht Apioen (Albrecht, 1890) | isinya hampir sama dengan pacht-apioen-1890
+- bloemlezinguitm01niemgoog | Bloemlezing uit Maleische geschriften (Niemann, 1878) | memuat tulisan Syekh Jalaluddin Ahmad Koto Tuo, tahun wafatnya belum terbukti
+- testabcdeanmol, TestWassanAnmol1 | Dari hal Djinis-djinis Elmoe Kepandajan (1866) | cetakan ulang dari buku yang sudah ada (elmoe-kapandajan-airopa)
+- eratoeranhoekoemanPoliciejangoemoematasorangb | Peratoeran Hoekoeman Policie (1872) | ada keterangan oleh L.Th.M. (Mayer), tahun wafat belum terbukti
+- reglement-dari-perhimpoenan-berlomba-koeda-di-soemedang | Reglement Berlomba Koeda (1891) | halaman 3 hilang
+- sair-ikan-disalinken-dari-hoeroep-arab-tan-tjhan-hie-1897 | Sair Ikan (1897) | tahun wafat Mohamad Hasan dan Tan Tjhan Hie belum terbukti
+- sjairkntamboeha00mustgoog | Sjair Ken Tamboehan (1856) | kata pengantar menyebut nama penulis, tahun wafatnya belum terbukti
+- kasakit-pest-di-poelo-djawa | Kasakit Pest di Poelo Djawa (1915) | tahun wafat Dr. De Raadt belum terbukti
+- apf8192.0001.001.umich.edu | Nog-eens: Vrye-Arbeid (Multatuli, 1870) | pindaian terpotong di halaman 110
