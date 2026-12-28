@@ -7,6 +7,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 28 Des 2026 — Shorts channel ini 2 kali sehari: animasi Ngertihukum (sekitar 13.07 WIB) dan potongan video panjang (17.00 WIB, dikerjakan `shorts-potongan.md`). Mengalahkan aturan "1 kali sehari pukul 12.00". Tugas mingguan ini tidak menjadwalkan Shorts sendiri.
 - 22 Des 2026 — Mulai 24 Des 2026, video harian nger.tihukum juga tayang sebagai Shorts di channel ini setiap hari pukul 13.00 WIB. Jangan menjadwalkan Shorts lain pada pukul 13.00, dan jangan menyiapkan Shorts dengan topik yang sama.
 
 ## Prosedur
