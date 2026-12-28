@@ -8,6 +8,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 28 Des 2026 — Yang sudah pernah dibuat JANGAN dibuat lagi. Sebelum memotong, cocokkan topik dan isi ucapannya (bukan hanya judul) dengan semua Shorts di channel, termasuk yang terjadwal dan pribadi, dan dengan daftar "Sudah dipotong" di bawah. Bila ragu, anggap sudah pernah. Setelah terjadwal, tambahkan barisnya ke daftar itu (commit dan push bila bisa).
 - 28 Des 2026 — Shorts di YouTube Roni Pradana 2 kali sehari: satu animasi dan satu potongan video panjang.
 
 ## Pembagian 2 Shorts per hari
@@ -54,3 +55,11 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
    - Bila pemeriksaan YouTube menemukan masalah hak cipta, simpan sebagai Pribadi dan laporkan.
 8. Buka lagi daftar Shorts. Pastikan tiap unggahan berstatus Dijadwalkan dengan tanggal dan jam yang benar.
 9. LAPORAN singkat: judul, tanggal tayang, dan video sumbernya, lalu sampai tanggal berapa stok terisi. Bila gagal (Chrome tidak tersambung, unduhan tertahan, folder Downloads belum diizinkan), kirim PushNotification berisi sebabnya, dan sebutkan tanggal 17.00 terdekat yang masih kosong.
+
+## Sudah dipotong (video sumber | menit:detik | isi)
+
+- 7HeWfmpn8lI (UU Perampasan Aset) | 0:21-0:29, 1:01-1:09, 1:19-1:30 | pelaku kabur, asetnya yang diadili
+- 7HeWfmpn8lI (UU Perampasan Aset) | 5:00-5:34 | beli rumah dari koruptor, pembeli beriktikad baik
+- 7HeWfmpn8lI (UU Perampasan Aset) | 2:22-2:49 | korban travel umroh, investasi, judi online
+
+Potongan sebelum 28 Des 2026 tidak tercatat di sini; lihat daftar Shorts di channel.
