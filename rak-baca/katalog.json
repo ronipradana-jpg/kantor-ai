@@ -1,5 +1,252 @@
 [
  {
+  "id": "sadjarah-malajoe-1884",
+  "judul": "Sadjarah Malajoe (Sulalatus Salatin)",
+  "penulis": "Tun Sri Lanang; Abdullah Munsyi dan H.C. Klinkert (penyunting)",
+  "tahun": 1884,
+  "bahasa": "Melayu",
+  "ket": "Kisah raja-raja Melayu dari asal-usulnya sampai Kesultanan Malaka, dalam huruf Jawi. Cetakan Leiden menurut terbitan Abdullah Munsyi.",
+  "sumber": "https://archive.org/details/ldpd_in00033929952_000",
+  "hak": [
+   {
+    "nama": "Tun Sri Lanang",
+    "peran": "penyusun",
+    "wafat": 1659,
+    "bukti": "https://en.wikipedia.org/wiki/Tun_Sri_Lanang"
+   },
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "wafat": 1854,
+    "bukti": "https://en.wikipedia.org/wiki/Abdullah_Abdul_Kadir",
+    "peran": "penyunting dan penulis pengantar"
+   },
+   {
+    "nama": "H.C. Klinkert",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert",
+    "peran": "penyunting"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/ldpd_in00033929952_000/ldpd_in00033929952_000.pdf",
+  "mb": 33.2
+ },
+ {
+  "id": "abdullah-kesah-pelayaran-1838",
+  "judul": "Kesah Pelayaran Abdullah dari Singapura ke Kalantan",
+  "penulis": "Abdullah bin Abdul Kadir Munsyi",
+  "tahun": 1838,
+  "bahasa": "Melayu",
+  "ket": "Catatan perjalanan Abdullah ke pantai timur Semenanjung, dalam huruf Jawi dan Latin. Pindaiannya terbalik: mulailah dari halaman terakhir PDF, lalu baca mundur.",
+  "sumber": "https://archive.org/details/bahwainikesahpu00abdugoog",
+  "hak": [
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "wafat": 1854,
+    "bukti": "https://en.wikipedia.org/wiki/Abdullah_Abdul_Kadir",
+    "peran": "penulis"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/bahwainikesahpu00abdugoog/bahwainikesahpu00abdugoog.pdf",
+  "mb": 7.2
+ },
+ {
+  "id": "kamus-melayu-belanda-2",
+  "judul": "Maleisch-Nederlandsch Woordenboek, jilid 2",
+  "penulis": "H. von de Wall, H.N. van der Tuuk",
+  "tahun": 1880,
+  "bahasa": "Melayu",
+  "ket": "Jilid kedua kamus Melayu-Belanda susunan Von de Wall yang disunting Van der Tuuk. Kata Melayu ditulis dalam huruf Arab dan Latin.",
+  "sumber": "https://archive.org/details/maleischnederla01tuukgoog",
+  "hak": [
+   {
+    "nama": "Hermann von de Wall",
+    "peran": "penyusun",
+    "wafat": 1873,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Wall%2c%20Hermann%20Theodor%20Friedrich%20Karl%20Emil%20Wilhelm%20August%20Casimir%20von%20de%2c%201807%2d1873"
+   },
+   {
+    "nama": "Herman Neubronner van der Tuuk",
+    "peran": "penyunting",
+    "wafat": 1894,
+    "bukti": "https://en.wikipedia.org/wiki/Herman_Neubronner_van_der_Tuuk"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/maleischnederla01tuukgoog/maleischnederla01tuukgoog.pdf",
+  "mb": 34.5
+ },
+ {
+  "id": "boekoe-adjaran-tiga-hoeroef",
+  "judul": "Boekoe Adjaran boewat Anak-anak: Hoeroef Wolanda, Malajoe dan Djawa",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1885,
+  "bahasa": "Melayu",
+  "ket": "Buku belajar membaca untuk anak-anak dengan huruf Latin, Arab-Melayu, dan Jawa. Berisi latihan mengeja, cerita pendek, nama bulan, berhitung, dan syair.",
+  "sumber": "https://archive.org/details/Boekoeadjaranbergoenapadaanak-anakjanginginmengenaltigaroepahoeroefsepertiWolandaMelajoedanDjawa",
+  "hak": [
+   {
+    "nama": "Penulis tidak disebut",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1885,
+    "bukti": "https://archive.org/details/Boekoeadjaranbergoenapadaanak-anakjanginginmengenaltigaroepahoeroefsepertiWolandaMelajoedanDjawa"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/Boekoeadjaranbergoenapadaanak-anakjanginginmengenaltigaroepahoeroefsepertiWolandaMelajoedanDjawa/Boekoeadjaranbergoenapadaanak-anakjanginginmengenaltigaroepahoeroefsepertiWolandaMelajoedanDjawa.pdf",
+  "mb": 2.3
+ },
+ {
+  "id": "sjart-pak-apioen-1891",
+  "judul": "Sjart bagi Pak-Apioen di Tanah Djawa dan Madoera (1891)",
+  "penulis": "Pemerintah Hindia Belanda",
+  "tahun": 1891,
+  "bahasa": "Melayu",
+  "ket": "Terjemahan resmi aturan pak candu di Jawa dan Madura (Staatsblad 1890 No. 149), disertai keterangan pasal demi pasal dari Kantor Directeur Financie.",
+  "sumber": "https://archive.org/details/shggeytregdf43",
+  "hak": [
+   {
+    "nama": "Pemerintah Hindia Belanda",
+    "peran": "pembuat peraturan",
+    "dasar": "peraturan",
+    "terbit": 1891,
+    "bukti": "https://archive.org/details/shggeytregdf43"
+   },
+   {
+    "nama": "Penyusun keterangan (tidak disebut)",
+    "peran": "penyusun keterangan",
+    "dasar": "anonim",
+    "terbit": 1891,
+    "bukti": "https://archive.org/details/shggeytregdf43"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/shggeytregdf43/shggeytregdf43.pdf",
+  "mb": 2.9
+ },
+ {
+  "id": "klinkert-zakwoordenboek-1910",
+  "judul": "Nieuw Maleisch-Nederlandsch Zakwoordenboek",
+  "penulis": "H.C. Klinkert",
+  "tahun": 1910,
+  "bahasa": "Melayu",
+  "ket": "Kamus saku Melayu-Belanda dengan kata Melayu dalam huruf Latin, disusun menurut abjad. Cetakan yang diperbaiki dan ditambah.",
+  "sumber": "https://archive.org/details/afu7946.0001.001.umich.edu",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert",
+    "peran": "penyusun"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/afu7946.0001.001.umich.edu/afu7946.0001.001.umich.edu.pdf",
+  "mb": 34.1
+ },
+ {
+  "id": "snouck-mohammedanism",
+  "judul": "Mohammedanism",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1916,
+  "bahasa": "Inggris",
+  "ket": "Kuliah di Amerika tentang asal-usul Islam, perkembangan agama dan politiknya, serta keadaannya pada awal abad ke-20, dari sudut pandang orientalis Belanda.",
+  "sumber": "https://archive.org/details/mohammedanismlec00hurg",
+  "hak": [
+   {
+    "nama": "Christiaan Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://en.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/mohammedanismlec00hurg/mohammedanismlec00hurg.pdf",
+  "mb": 7.8
+ },
+ {
+  "id": "swettenham-malay-sketches",
+  "judul": "Malay Sketches",
+  "penulis": "Frank Swettenham",
+  "tahun": 1903,
+  "bahasa": "Inggris",
+  "ket": "Kumpulan sketsa tentang alam, adat, dan orang Melayu di Semenanjung, ditulis pejabat Inggris yang lama bertugas di Perak. Cetakan ketiga.",
+  "sumber": "https://archive.org/details/malaysketches02swetgoog",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2014-05-16_133845.html"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/malaysketches02swetgoog/malaysketches02swetgoog.pdf",
+  "mb": 3.8
+ },
+ {
+  "id": "juynboll-mohammedaansche-wet",
+  "judul": "Handleiding tot de kennis van de Mohammedaansche wet",
+  "penulis": "Th.W. Juynboll",
+  "tahun": 1903,
+  "bahasa": "Belanda",
+  "ket": "Buku pengantar hukum Islam menurut mazhab Syafi'i, dari ibadah sampai perkawinan, waris, dan peradilan.",
+  "sumber": "https://archive.org/details/handleidingtotd00juyngoog",
+  "hak": [
+   {
+    "nama": "Theodoor Willem Juynboll",
+    "peran": "penulis",
+    "wafat": 1948,
+    "bukti": "https://islamansiklopedisi.org.tr/juynboll-theodorus-willem"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/handleidingtotd00juyngoog/handleidingtotd00juyngoog.pdf",
+  "mb": 9.1
+ },
+ {
+  "id": "favre-grammaire-malaise",
+  "judul": "Grammaire de la langue malaise",
+  "penulis": "P. Favre",
+  "tahun": 1876,
+  "bahasa": "Prancis",
+  "ket": "Tata bahasa Melayu untuk pembaca Prancis: ejaan, jenis kata, susunan kalimat, dan lampiran tentang puisi Melayu. Contohnya ditulis dalam huruf Jawi dan Latin.",
+  "sumber": "https://archive.org/details/grammairedelala00favrgoog",
+  "hak": [
+   {
+    "nama": "Pierre-Étienne-Lazare Favre",
+    "peran": "penulis",
+    "wafat": 1887,
+    "bukti": "https://whowaswho-indology.info/1905/favre-pierre-etienne-lazare/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/grammairedelala00favrgoog/grammairedelala00favrgoog.pdf",
+  "mb": 7.9
+ },
+ {
   "id": "boekoe-peladjaran-letter-olanda",
   "judul": "Boekoe Peladjaran boewat Anak-anak",
   "penulis": "Tidak disebut di buku",

@@ -36,3 +36,14 @@ Satu baris per calon: ID | judul | sebab.
 - sjairkntamboeha00mustgoog | Sjair Ken Tamboehan (1856) | kata pengantar menyebut nama penulis, tahun wafatnya belum terbukti
 - kasakit-pest-di-poelo-djawa | Kasakit Pest di Poelo Djawa (1915) | tahun wafat Dr. De Raadt belum terbukti
 - apf8192.0001.001.umich.edu | Nog-eens: Vrye-Arbeid (Multatuli, 1870) | pindaian terpotong di halaman 110
+- afh0364.0003.001.umich.edu | Maleisch-Nederlandsch Woordenboek jilid 3 | dijilid bersama Aanhangsel 1897 karya A.F. von de Wall, tahun wafatnya belum terbukti
+- maleischnederla00tuukgoog, maleischnederla02tuukgoog | Maleisch-Nederlandsch Woordenboek jilid 1 | sudah ada di rak (kamus-melayu-belanda-1)
+- sjairsicmidahtj00biragoog | Sja'ir Midah Tjoemboewan (1890) | tahun wafat penyunting Alex Regensburg belum diperiksa/terbukti
+- pengadjaranagam00herrgoog | Pengadjaran Agama Mesehhij (K.T. Herrmann, 1848) | tahun wafat belum terbukti
+- kitab-hidayah-al-salikin-karangan-al-fal-1 | Kitab Hidayah al-Salikin | isinya artikel jurnal tahun 2014, masih dilindungi
+- Pachtapioenatoeranbaroe | Pacht Apioen Atoeran Baroe (1890) | aturan yang sama (Staatsblad 1890 No. 149) sudah ada di rak
+- biostor-176261 | Shaer Burong Punggok (peny. H. Overbeck, 1914) | penyair tidak disebut, tetapi terbitan ini belum 120 tahun
+- biostor-176436 | A New Collection of Malay Proverbs (Clifford, 1891) | pindaiannya memuat awal tulisan C. Davies Sherborn yang terpotong dan belum diperiksa haknya
+- handboekvoorhetm00keyz | Handboek voor het Mohammedaansch Regt (Keijzer, 1853) | tahun wafat belum terbukti dari halaman yang dibuka
+- hetheidendombij00wilkgoog | Het Heidendom (1906) | bukan karya Wilken seperti di katalog; penulisnya tidak disebut dan terbit belum lebih dari 120 tahun
+- Kawroehilmoealamsawatara | Kawroeh Ilmoe Alam Sawatara (1883) | beraksara Jawa; nama di halaman judul belum terbaca pasti
