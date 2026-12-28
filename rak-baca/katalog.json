@@ -1,5 +1,245 @@
 [
  {
+  "id": "malay-reader-1904",
+  "judul": "A Malay Reader (Romanized), Standard 2",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1904,
+  "bahasa": "Melayu",
+  "ket": "Buku bacaan bahasa Melayu huruf Latin untuk kelas dua sekolah di Negeri-negeri Selat, berisi latihan mengeja dan peribahasa.",
+  "sumber": "https://archive.org/details/malayreaderroman00strarich",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku (dicetak untuk Education Office)",
+    "peran": "penyusun",
+    "dasar": "anonim",
+    "terbit": 1904,
+    "bukti": "https://archive.org/details/malayreaderroman00strarich"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/malayreaderroman00strarich/malayreaderroman00strarich.pdf",
+  "mb": 1.4
+ },
+ {
+  "id": "vocabulary-inggris-bugis-melayu-1833",
+  "judul": "A Vocabulary of the English, Bugis, and Malay Languages",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1833,
+  "bahasa": "Melayu",
+  "ket": "Daftar sekitar 2.000 kata Inggris, Bugis, dan Melayu yang disusun menurut pokok bahasan, dengan aksara Lontara. Dicetak di Singapura.",
+  "sumber": "https://archive.org/details/vocabularyofengl00sing",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penyusun",
+    "dasar": "anonim",
+    "terbit": 1833,
+    "bukti": "https://archive.org/details/vocabularyofengl00sing"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/vocabularyofengl00sing/vocabularyofengl00sing.pdf",
+  "mb": 4.6
+ },
+ {
+  "id": "swettenham-vocabulary-1",
+  "judul": "Vocabulary of the English and Malay Languages, jilid 1: Inggris-Melayu",
+  "penulis": "Frank Swettenham",
+  "tahun": 1889,
+  "bahasa": "Melayu",
+  "ket": "Jilid pertama kamus Swettenham, dari bahasa Inggris ke bahasa Melayu, dalam huruf Latin dan Jawi.",
+  "sumber": "https://archive.org/details/anr0813.0001.001.umich.edu",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/anr0813.0001.001.umich.edu/anr0813.0001.001.umich.edu.pdf",
+  "mb": 14.5
+ },
+ {
+  "id": "swettenham-vocabulary-2",
+  "judul": "Vocabulary of the English and Malay Languages, jilid 2: Melayu-Inggris",
+  "penulis": "Frank Swettenham",
+  "tahun": 1887,
+  "bahasa": "Melayu",
+  "ket": "Jilid kedua kamus Swettenham, dari bahasa Melayu ke bahasa Inggris, dalam huruf Latin dan Jawi.",
+  "sumber": "https://archive.org/details/anr0813.0002.001.umich.edu",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/anr0813.0002.001.umich.edu/anr0813.0002.001.umich.edu.pdf",
+  "mb": 11.0
+ },
+ {
+  "id": "shellabear-malay-english-vocabulary",
+  "judul": "Malay-English Vocabulary",
+  "penulis": "W.G. Shellabear",
+  "tahun": 1912,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Inggris berisi lebih dari 7.000 kata dan ungkapan, dengan lampiran istilah rumah tangga, pelayaran, dan kesehatan.",
+  "sumber": "https://archive.org/details/cu31924081220968",
+  "hak": [
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penulis",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/cu31924081220968/cu31924081220968.pdf",
+  "mb": 6.8
+ },
+ {
+  "id": "pijnappel-maleisch-hollandsch",
+  "judul": "Maleisch-Hollandsch Woordenboek",
+  "penulis": "J. Pijnappel",
+  "tahun": 1875,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Belanda, cetakan kedua. Kata Melayu ditulis dengan huruf Jawi dan Latin.",
+  "sumber": "https://archive.org/details/ahy2565.0001.001.umich.edu",
+  "hak": [
+   {
+    "nama": "Jan Pijnappel",
+    "peran": "penulis",
+    "wafat": 1901,
+    "bukti": "https://albumacademicum.uva.nl/en/id/id1614084717086"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/ahy2565.0001.001.umich.edu/ahy2565.0001.001.umich.edu.pdf",
+  "mb": 26.8
+ },
+ {
+  "id": "thomson-hakayit-abdulla",
+  "judul": "Translations from the Hakayit Abdulla",
+  "penulis": "Abdullah bin Abdul Kadir Munsyi; J.T. Thomson (penerjemah)",
+  "tahun": 1874,
+  "bahasa": "Inggris",
+  "ket": "Terjemahan Inggris sebagian Hikayat Abdullah, kisah hidup Munsyi Abdullah di Malaka dan Singapura, disertai komentar penerjemahnya.",
+  "sumber": "https://archive.org/details/translationsfrom00abdu",
+  "hak": [
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "peran": "penulis",
+    "wafat": 1854,
+    "bukti": "https://en.wikipedia.org/wiki/Abdullah_bin_Abdul_Kadir"
+   },
+   {
+    "nama": "John Turnbull Thomson",
+    "peran": "penerjemah dan pemberi komentar",
+    "wafat": 1884,
+    "bukti": "https://en.wikipedia.org/wiki/John_Turnbull_Thomson"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/translationsfrom00abdu/translationsfrom00abdu.pdf",
+  "mb": 19.7
+ },
+ {
+  "id": "skeat-malay-magic",
+  "judul": "Malay Magic",
+  "penulis": "Walter William Skeat",
+  "tahun": 1900,
+  "bahasa": "Inggris",
+  "ket": "Catatan tentang kepercayaan rakyat, mantra, dan upacara orang Melayu di Semenanjung Melayu pada akhir abad ke-19.",
+  "sumber": "https://archive.org/details/malaymagicbeing00blaggoog",
+  "hak": [
+   {
+    "nama": "Walter William Skeat",
+    "peran": "penulis",
+    "wafat": 1953,
+    "bukti": "https://en.wikipedia.org/wiki/Walter_William_Skeat_(anthropologist)"
+   },
+   {
+    "nama": "Charles Otto Blagden",
+    "peran": "penulis kata pengantar",
+    "wafat": 1949,
+    "bukti": "https://en.wikipedia.org/wiki/Charles_Otto_Blagden"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/malaymagicbeing00blaggoog/malaymagicbeing00blaggoog.pdf",
+  "mb": 17.7
+ },
+ {
+  "id": "skeat-fables-eastern-forest",
+  "judul": "Fables and Folk-Tales from an Eastern Forest",
+  "penulis": "Walter Skeat (pengumpul dan penerjemah)",
+  "tahun": 1901,
+  "bahasa": "Inggris",
+  "ket": "Fabel dan cerita rakyat dari Semenanjung Melayu yang dikumpulkan dan diterjemahkan ke bahasa Inggris, dengan gambar.",
+  "sumber": "https://archive.org/details/fablesandfolktal00skeauoft",
+  "hak": [
+   {
+    "nama": "Walter William Skeat",
+    "peran": "pengumpul dan penerjemah",
+    "wafat": 1953,
+    "bukti": "https://en.wikipedia.org/wiki/Walter_William_Skeat_(anthropologist)"
+   },
+   {
+    "nama": "F.H. Townsend",
+    "peran": "ilustrator",
+    "wafat": 1920,
+    "bukti": "https://en.wikipedia.org/wiki/F._H._Townsend"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/fablesandfolktal00skeauoft/fablesandfolktal00skeauoft.pdf",
+  "mb": 5.2
+ },
+ {
+  "id": "swettenham-the-real-malay",
+  "judul": "The Real Malay: Pen Pictures",
+  "penulis": "Frank Swettenham",
+  "tahun": 1900,
+  "bahasa": "Inggris",
+  "ket": "Kumpulan tulisan pejabat kolonial Inggris tentang orang dan kehidupan di Semenanjung Melayu pada akhir abad ke-19.",
+  "sumber": "https://archive.org/details/realmalaypenpic00swetgoog",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/realmalaypenpic00swetgoog/realmalaypenpic00swetgoog.pdf",
+  "mb": 3.9
+ },
+ {
   "id": "sadjarah-malajoe-1884",
   "judul": "Sadjarah Malajoe (Sulalatus Salatin)",
   "penulis": "Tun Sri Lanang; Abdullah Munsyi dan H.C. Klinkert (penyunting)",

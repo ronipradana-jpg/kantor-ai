@@ -2,6 +2,7 @@
 
 Terbaru di atas. Pengganti pemberitahuan ke Pak Roni.
 
+- 28 Des 2026 19.53 WIB | +10 buku (6 Melayu) | total katalog 68 | A Malay Reader 1904, Vocabulary Inggris-Bugis-Melayu 1833, Vocabulary Swettenham 1 dan 2, Malay-English Vocabulary Shellabear, Maleisch-Hollandsch Woordenboek Pijnappel, Translations from the Hakayit Abdulla, Malay Magic (pembuat gambar tidak diperiksa), Fables and Folk-Tales, The Real Malay
 - 28 Des 2026 13.54 WIB | +10 buku (6 Melayu) | total katalog 58 | Sadjarah Malajoe 1884, Kesah Pelayaran Abdullah 1838, Kamus Melayu-Belanda 2, Boekoe Adjaran Tiga Hoeroef, Sjart Pak-Apioen 1891, Zakwoordenboek Klinkert, Mohammedanism, Malay Sketches (pembuat gambar sampul tidak disebut), Handleiding Juynboll, Grammaire Favre
 - 28 Des 2026 12.05 WIB | +8 buku | total katalog 48 | Letter Olanda, Atoeran Kapal Slam 1885, Pelandoek Djinaka, Tjarita Erman, Soendaneesch Leesboek, Kitab Toehpah, Malay Annals, Minnebrieven
 - 28 Des 2026 | +4 buku Tan Malaka berbahasa Indonesia, atas izin Pak Roni | total katalog 40

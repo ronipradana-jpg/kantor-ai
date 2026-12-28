@@ -47,3 +47,6 @@ Satu baris per calon: ID | judul | sebab.
 - handboekvoorhetm00keyz | Handboek voor het Mohammedaansch Regt (Keijzer, 1853) | tahun wafat belum terbukti dari halaman yang dibuka
 - hetheidendombij00wilkgoog | Het Heidendom (1906) | bukan karya Wilken seperti di katalog; penulisnya tidak disebut dan terbit belum lebih dari 120 tahun
 - Kawroehilmoealamsawatara | Kawroeh Ilmoe Alam Sawatara (1883) | beraksara Jawa; nama di halaman judul belum terbaca pasti
+- aeq4245.0001.001.umich.edu | Kamus Almahmudiah (Syed Mahmud bin Abdul Kadir Alhindi, 1893) | tahun wafat penulis belum terbukti
+- afu7959.0001.001.umich.edu | The Singapore Triglot Vocabulary (Shellabear, 1891) | bagian Tionghoa oleh B.F. West, tahun wafatnya belum terbukti
+- Daftarbesar | Daftar Besar Toko Boekoe Albrecht (1898) | katalog dagang, dan tepi kanan sebagian halaman terpotong
