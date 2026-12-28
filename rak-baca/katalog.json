@@ -1,5 +1,115 @@
 [
  {
+  "id": "snouck-mekkanische-sprichworter",
+  "judul": "Mekkanische Sprichwörter und Redensarten",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1886,
+  "bahasa": "Jerman",
+  "ket": "Kumpulan peribahasa dan ungkapan orang Mekkah dalam bahasa Arab, dengan terjemahan dan penjelasan tentang adat setempat.",
+  "sumber": "https://archive.org/details/mekkanischespri00hurggoog",
+  "hak": [
+   {
+    "nama": "C. Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://en.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/mekkanischespri00hurggoog/mekkanischespri00hurggoog.pdf",
+  "mb": 6.9
+ },
+ {
+  "id": "clifford-in-court-and-kampong",
+  "judul": "In Court and Kampong",
+  "penulis": "Hugh Clifford",
+  "tahun": 1897,
+  "bahasa": "Inggris",
+  "ket": "Sembilan belas cerita dan sketsa tentang kehidupan istana dan kampung di Semenanjung Melayu, ditulis pejabat kolonial Inggris di Pahang.",
+  "sumber": "https://archive.org/details/incourtkampongbe00clif",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/incourtkampongbe00clif/incourtkampongbe00clif.pdf",
+  "mb": 12.6
+ },
+ {
+  "id": "wit-orpheus-in-de-dessa",
+  "judul": "Orpheus in de dessa",
+  "penulis": "Augusta de Wit",
+  "tahun": 1903,
+  "bahasa": "Belanda",
+  "ket": "Kisah pegawai muda pabrik gula di Jawa yang terpikat permainan suling Si-Bengkok. Pindaian cetakan keempat; bukunya pertama terbit tahun 1903.",
+  "sumber": "https://archive.org/details/orpheusindedessa00wita",
+  "hak": [
+   {
+    "nama": "Augusta de Wit",
+    "peran": "penulis",
+    "wafat": 1939,
+    "bukti": "https://en.wikipedia.org/wiki/Augusta_de_Wit"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/orpheusindedessa00wita/orpheusindedessa00wita.pdf",
+  "mb": 5.5
+ },
+ {
+  "id": "vollenhoven-geen-juristenrecht",
+  "judul": "Geen juristenrecht voor den inlander",
+  "penulis": "C. van Vollenhoven",
+  "tahun": 1905,
+  "bahasa": "Belanda",
+  "ket": "Tulisan pendek yang menolak rencana mengganti hukum adat dengan hukum Eropa bagi penduduk Hindia Belanda.",
+  "sumber": "https://archive.org/details/geenjuristenrech00voll",
+  "hak": [
+   {
+    "nama": "C. van Vollenhoven",
+    "peran": "penulis",
+    "wafat": 1933,
+    "bukti": "https://en.wikipedia.org/wiki/Cornelis_van_Vollenhoven"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/geenjuristenrech00voll/geenjuristenrech00voll.pdf",
+  "mb": 4.4
+ },
+ {
+  "id": "marsden-history-of-sumatra",
+  "judul": "The History of Sumatra",
+  "penulis": "William Marsden",
+  "tahun": 1811,
+  "bahasa": "Inggris",
+  "ket": "Uraian tentang alam, pemerintahan, hukum, dan adat penduduk Sumatra, ditulis bekas pegawai Inggris di Bengkulu. Cetakan ketiga, tanpa jilid gambar yang terpisah.",
+  "sumber": "https://archive.org/details/historyofsumatra00mars",
+  "hak": [
+   {
+    "nama": "William Marsden",
+    "peran": "penulis",
+    "wafat": 1836,
+    "bukti": "https://en.wikipedia.org/wiki/William_Marsden_(orientalist)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/historyofsumatra00mars/historyofsumatra00mars.pdf",
+  "mb": 27.7
+ },
+ {
   "id": "crawfurd-indian-archipelago-2",
   "judul": "History of the Indian Archipelago, Vol. 2",
   "penulis": "John Crawfurd",

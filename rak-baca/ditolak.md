@@ -10,3 +10,9 @@ Satu baris per calon: ID | judul | sebab.
 - atchinenzijnebe00vethgoog | Atchin en zijne betrekkingen tot Nederland (P.J. Veth, 1873) | tahun wafat pembuat peta W.F. Versteeg belum terbukti
 - in.ernet.dli.2015.532549 | History of the Indian Archipelago Vol. 2 | cetak ulang 1985; sudah dipakai pindaian asli 1820
 - handleidingvoord00wilk, mekka01snou, b29350839_0001 | PDF di atas 40 MB
+- kewadjiban-dan-hak-hadji-a-salim | Kewadjiban dan Hak (1917) | Agus Salim wafat 1954, tetapi penulis kedua 'Abdoe'llah gelar Soetan Indera belum terbukti tahun wafatnya
+- akj9492.0001.001.umich.edu | Kamus Kecil (Sayid Usman, 1890) | pengantarnya menyebut nama lain untuk bagian bahasa Sunda, tahun wafatnya belum terbukti
+- hikayatsimiskin00unkngoog | Hikayat Si-Miskin (1897) | tahun wafat penyunting J.S.A. van Dissel belum terbukti
+- introductoryske00unkngoog | Papers on Malay Subjects: Law (Wilkinson, 1908) | dijilid dengan bagian 2, penulis bagian itu belum diperiksa
+- maktaradjardjao00marrgoog | Makôta Radja-Râdja (terj. Aristide Marre, 1878) | tahun wafat penulis asli, Bukhari dari Johor, tidak diketahui
+- biostor-176311 | Hikayat Sri Rama (Shellabear, 1917) | isinya hanya pengantar berbahasa Inggris, bukan teks hikayatnya
