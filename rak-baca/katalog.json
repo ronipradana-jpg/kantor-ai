@@ -1,5 +1,93 @@
 [
  {
+  "id": "tan-malaka-madilog",
+  "judul": "Madilog: Materialisme, Dialektika, Logika",
+  "penulis": "Tan Malaka",
+  "tahun": 1951,
+  "bahasa": "Indonesia",
+  "ket": "Karya filsafat Tan Malaka tentang cara berpikir ilmiah, ditulis 1942-1943 saat bersembunyi dari Jepang. Bahan bacaan sejarah pemikiran.",
+  "sumber": "https://archive.org/details/madilog_202602",
+  "hak": [
+   {
+    "nama": "Tan Malaka",
+    "peran": "penulis",
+    "wafat": 1949,
+    "bukti": "https://en.wikipedia.org/wiki/Tan_Malaka"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/madilog_202602/Madilog_removed.pdf",
+  "mb": 13.5
+ },
+ {
+  "id": "tan-malaka-nasrani-jahudi",
+  "judul": "Nasrani-Jahudi dalam Madilog",
+  "penulis": "Tan Malaka",
+  "tahun": 1948,
+  "bahasa": "Indonesia",
+  "ket": "Petikan bab Madilog tentang sejarah agama Nasrani dan Yahudi menurut pandangan Tan Malaka. Cetakan kedua, Bukittinggi; tahun menurut katalog.",
+  "sumber": "https://archive.org/details/nasrani-jahudi-dalam-madilog_202602",
+  "hak": [
+   {
+    "nama": "Tan Malaka",
+    "peran": "penulis",
+    "wafat": 1949,
+    "bukti": "https://en.wikipedia.org/wiki/Tan_Malaka"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/nasrani-jahudi-dalam-madilog_202602/Nasrani-Jahudi%20dalam%20Madilog.pdf",
+  "mb": 3.0
+ },
+ {
+  "id": "tan-malaka-rentjana-ekonomi",
+  "judul": "Rentjana-Ekonomi",
+  "penulis": "Tan Malaka",
+  "tahun": 1945,
+  "bahasa": "Indonesia",
+  "ket": "Percakapan beberapa tokoh rekaan tentang kapitalisme, ajaran Marx, dan rencana ekonomi untuk Indonesia. Ditulis di Surabaya, November 1945.",
+  "sumber": "https://archive.org/details/rentjana-ekonomi-tan-malaka_202602",
+  "hak": [
+   {
+    "nama": "Tan Malaka",
+    "peran": "penulis",
+    "wafat": 1949,
+    "bukti": "https://en.wikipedia.org/wiki/Tan_Malaka"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/rentjana-ekonomi-tan-malaka_202602/Rentjana%20Ekonomi%20Tan%20Malaka.pdf",
+  "mb": 10.5
+ },
+ {
+  "id": "tan-malaka-sitoeasi-politik",
+  "judul": "Sitoeasi Politik Loear dan Dalam Negeri",
+  "penulis": "Tan Malaka",
+  "tahun": 1946,
+  "bahasa": "Indonesia",
+  "ket": "Uraian Tan Malaka tentang krisis ekonomi dunia, penyebab perang, dan kedudukan Indonesia pada awal kemerdekaan.",
+  "sumber": "https://archive.org/details/sitoeasi-politik-loer-dan-dalam-negeri",
+  "hak": [
+   {
+    "nama": "Tan Malaka",
+    "peran": "penulis",
+    "wafat": 1949,
+    "bukti": "https://en.wikipedia.org/wiki/Tan_Malaka"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/sitoeasi-politik-loer-dan-dalam-negeri/Sitoeasi%20Politik%20Loer%20dan%20Dalam%20Negeri.pdf",
+  "mb": 6.2
+ },
+ {
   "id": "pacht-apioen-1890",
   "judul": "Peratoeran Baroe dari Pacht Apioen di Tanah Djawa dan Madoera (1890)",
   "penulis": "Pemerintah Hindia Belanda",

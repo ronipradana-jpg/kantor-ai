@@ -25,7 +25,6 @@ Satu baris per calon: ID | judul | sebab.
 - Hikajat_1001_malam_ja-itoe_tjeritera-tjeritera_Arab, BarangrahsiadariastanaKonstantinopel | terjemahan (1899, 1892) | penerjemah tidak disebut dan hanya sebagian jilid
 - BoekoetjeritaGraafdeMonteChristo, massa-actie-tan-malaka, menudju-republik-indonesia-edisi-1962, siti-novaliani-ocr, boedi-oetomo, afh0364.0002.001.umich.edu | - | lebih dari 40 MB
 - parlemen-atau-soviet, semangat-muda, gerpolek, rencana-ekonomi-berjuang (Tan Malaka) | edisi baru | memuat pengantar dan susunan penerbit modern
-- madilog_202602, nasrani-jahudi-dalam-madilog_202602, rentjana-ekonomi-tan-malaka_202602, sitoeasi-politik-loer-dan-dalam-negeri | Tan Malaka (w. 1949) | hak cipta habis, tetapi berisi ajaran Marxisme; TUNGGU keputusan Pak Roni
 - pbnu-keputusan-muktamar-nu-* | PBNU | diambil dari buku terbitan 2010-an, masih dilindungi
 - chairil-anwar-biar-malam | Chairil Anwar | hanya satu halaman majalah 1950 beserta foto
 - soerat12 | Pacht Apioen (Albrecht, 1890) | isinya hampir sama dengan pacht-apioen-1890
