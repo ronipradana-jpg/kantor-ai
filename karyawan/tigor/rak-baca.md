@@ -9,6 +9,7 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan. BATAS WAJIB tetap berlaku.
 
+- (28 Des 2026) Buku lama yang teksnya sudah terbukti bebas hak cipta boleh langsung dimasukkan, walau tahun wafat pembuat gambarnya belum terbukti. Lihat pengecualian di BATAS WAJIB 2.
 - (28 Des 2026, terbaru) Kerjakan TANPA memberi tahu Pak Roni: jangan kirim PushNotification, email, atau pesan, baik berhasil maupun gagal. Catat hasilnya di `rak-baca/log.md` saja, dan tutup dengan satu kalimat pendek.
 - (28 Des 2026, terbaru) Carikan juga buku berbahasa Indonesia. Tiap jalan, cari buku Indonesia/Melayu LEBIH DULU, dan usahakan minimal separuh tambahan berbahasa itu. Baru sesudahnya bahasa lain.
 - (28 Des 2026) Tambah SEBANYAK MUNGKIN per hari, seperti CekPasal menambah UU. Sekali jalan targetnya 10 buku, jadi sampai 30 buku sehari. Target boleh tidak tercapai; pemeriksaan hak cipta tidak boleh dilonggarkan demi target.
@@ -17,7 +18,7 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan. BATAS WA
 ## BATAS WAJIB
 
 1. Paling banyak 10 buku per jalan. Lebih baik kurang dari target daripada menambah buku yang haknya meragukan.
-2. Hak cipta harus sudah habis: SEMUA pencipta (penulis, penerjemah, penyunting yang menulis isi, ilustrator) sudah wafat lebih dari 70 tahun (UU 28/2014 Pasal 58). Tahun wafat harus dibaca dari sumber yang dibuka saat itu juga (Wikipedia, DBNL, katalog perpustakaan), bukan dari ingatan. Tidak ketemu = jangan dipakai.
+2. Hak cipta harus sudah habis: SEMUA pencipta (penulis, penerjemah, penyunting yang menulis isi, ilustrator) sudah wafat lebih dari 70 tahun (UU 28/2014 Pasal 58). Tahun wafat harus dibaca dari sumber yang dibuka saat itu juga (Wikipedia, DBNL, katalog perpustakaan), bukan dari ingatan. Tidak ketemu = jangan dipakai. Pengecualian (izin Pak Roni, 28 Des 2026): untuk buku lama, pembuat gambar yang tahun wafatnya tidak ketemu tidak menghalangi buku. Jangan mengarang tahun wafatnya: jangan masukkan dia ke `hak`, dan sebutkan bukunya di laporan. Penulis, penerjemah, dan penyunting tetap wajib terbukti. Bila pembuat gambar diketahui wafat kurang dari 70 tahun lalu, buku tetap ditolak.
    Dua pengecualian, keduanya hanya untuk buku yang terbit lebih dari 120 tahun lalu (lihat awal `tambah.py`): (a) `"dasar":"anonim"` bila halaman judul, sampul, dan kata pengantar tidak menyebut nama penulis atau penerjemah (Pasal 39 ayat 2 dan Pasal 60: 50 tahun sejak terbit); (b) `"dasar":"peraturan"` untuk naskah peraturan pemerintah tanpa ulasan orang bernama (Pasal 42). Nama yang tertulis di buku TIDAK BOLEH disebut anonim hanya karena tahun wafatnya tidak ketemu.
 3. "Gratis diunduh", label Public Domain Mark dari pengunggah, atau tahun terbit yang tua BUKAN bukti. Terjemahan Indonesia baru dari buku lama tetap dilindungi.
 4. Sumber hanya Internet Archive (archive.org) dan Project Gutenberg. Jangan memakai situs lain.
