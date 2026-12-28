@@ -1,0 +1,52 @@
+[
+ {
+  "id": "snouck-de-atjehers-1",
+  "judul": "De Atjehers, jilid 1",
+  "penulis": "C. Snouck Hurgronje",
+  "tahun": 1893,
+  "bahasa": "Belanda",
+  "ket": "Kajian tentang masyarakat, adat, dan hukum di Aceh akhir abad ke-19. Pindaian buku asli bahasa Belanda.",
+  "sumber": "https://archive.org/details/deatjehersuitgop01hurg",
+  "hak": [
+   {
+    "nama": "C. Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://archive.org/details/achehnese01hurg"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-28",
+  "berkas": "https://archive.org/cors/deatjehersuitgop01hurg/deatjehersuitgop01hurg.pdf",
+  "mb": 25.1
+ },
+ {
+  "id": "kartini-door-duisternis",
+  "judul": "Door Duisternis tot Licht",
+  "penulis": "R.A. Kartini",
+  "tahun": 1911,
+  "bahasa": "Belanda",
+  "ket": "Surat-surat Kartini tahun 1899–1904, teks asli bahasa Belanda. Dikenal di Indonesia sebagai Habis Gelap Terbitlah Terang.",
+  "sumber": "https://www.gutenberg.org/ebooks/35220",
+  "hak": [
+   {
+    "nama": "R.A. Kartini",
+    "peran": "penulis",
+    "wafat": 1904,
+    "bukti": "https://en.wikipedia.org/wiki/Kartini"
+   },
+   {
+    "nama": "J.H. Abendanon",
+    "peran": "penyunting",
+    "wafat": 1925,
+    "bukti": "https://dbnl.org/tekst/_jaa003192601_01/_jaa003192601_01_0016.php"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-28",
+  "kata": 133318,
+  "bab": 11
+ }
+]
