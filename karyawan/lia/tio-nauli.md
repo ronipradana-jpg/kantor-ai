@@ -44,13 +44,13 @@ Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan, kecuali 
    - Empat klip dengan creative_generate_video dari tiap gambar: veo-3.1-lite-generate-001, duration_secs 6, resolution 720p, aspect_ratio 9:16, generate_audio false. Tulis gerakan sederhana dan "Nobody speaks."
    - Buat lembar frame tiap klip dan periksa: tidak ada tangan aneh, tokoh tambahan, atau adegan yang melanggar BATAS WAJIB.
 6. SUSUN. Musik: pakai berkas di tio-nauli/bahan/musik-*.mp3 bergantian; buat musik baru (eleven_music_v2_5, instrumental, 26 detik) paling banyak sekali sebulan. Tulis spec seperti tio-nauli/episode/ep01.json, jalankan `python3 tio-nauli/susun.py <spec> /mnt/user-data/outputs/tio-nauli/epNN.mp4`. Lihat 6 frame: teks cocok dengan ucapan dan tidak menutupi wajah atau benda penting. Push spec ke tio-nauli/episode/ dan video ke tio-nauli/siap/epNN.mp4, dan tulis baris log "video siap, belum terunggah".
-7. UNGGAH lewat Chrome di laptop. Pastikan channel aktif "Tio & Nauli" (youtube.com/channel_switcher), lalu buka https://studio.youtube.com/channel/UCEkMHu1LaJXA3629GwmcEkQ/videos/short dan pastikan judul itu belum ada. Buka alamat yang sama dengan ?d=ud, cari file-input dengan find, lalu file_upload.
+7. UNGGAH lewat Chrome di laptop. Pilih "Tio & Nauli" di youtube.com/channel_switcher, buka https://studio.youtube.com/ dan pastikan Dasbor menampilkan "Tio & Nauli", lalu buka https://studio.youtube.com/channel/UCEkMHu1LaJXA3629GwmcEkQ/videos/short dan pastikan judul itu belum ada. Buka alamat yang sama dengan ?d=ud, cari file-input dengan find, lalu file_upload.
    - Judul: maks 70 karakter, bahasa Inggris, diakhiri " | Tio & Nauli".
    - Deskripsi: 2–3 kalimat isi cerita, lalu "Animation and voice made with AI tools.", lalu #Shorts #KidsStories dan satu tagar sesuai isi.
    - "Ya, video ini Dibuat untuk Anak-Anak". Setelan lanjutan: promosi berbayar "Tidak", Penggunaan AI "Ya", kategori "Film & Animasi".
    - Berikutnya sampai Visibilitas. Bila pemeriksaan menemukan masalah, simpan Pribadi dan laporkan.
    - JADWALKAN: besok pukul 05.00 WIB. Periksa tanggal, jam, dan zona waktu dengan screenshot sebelum mengklik Jadwalkan.
    - Buka daftar Shorts dan pastikan statusnya Dijadwalkan.
-   - Kembalikan channel aktif ke "Roni Pradana" dan tutup tab.
+   - WAJIB kembalikan channel aktif ke "Roni Pradana": pilih di youtube.com/channel_switcher, lalu buka https://studio.youtube.com/ (alamat depan, supaya Studio ikut berpindah) dan pastikan Dasbor menampilkan "Roni Pradana". Bila tidak, tugas karyawan lain gagal. Setelah itu tutup tab.
 8. CATAT. Ubah baris log.md, coret ide yang dipakai, hapus video dari tio-nauli/siap/ di repo setelah terunggah, commit dan push. Bila ide yang belum dipakai kurang dari 5, tambah 5 ide baru yang benar-benar berbeda.
 9. LAPORAN dua kalimat: judul, jadwal tayang, tautan, dan sisa kredit. Bila Chrome tidak tersambung atau gagal, kirim PushNotification berisi sebabnya; video tetap tersimpan di tio-nauli/siap/ untuk run berikutnya.
