@@ -1,0 +1,25 @@
+{
+  "judul": "Where Is Little Duck?",
+  "klip": [
+    {"file": "v1.mp4", "dari": 0, "sampai": 4.92},
+    {"file": "v2.mp4", "dari": 0.6, "sampai": 4.65},
+    {"file": "v3.mp4", "dari": 0, "sampai": 2.4, "pelan": 1.4},
+    {"file": "v3.mp4", "dari": 2.4, "sampai": 4.1},
+    {"file": "v4.mp4", "dari": 0, "sampai": 7.4}
+  ],
+  "narasi": "vo.mp3",
+  "musik": "music.mp3",
+  "teks": [
+    [0.05, 0.95, "Uh-oh!"],
+    [1.0, 3.4, "Tio and Nauli can't\nfind Little Duck."],
+    [3.45, 4.85, "Where could he be?"],
+    [5.0, 6.3, "Is he in the canoe?"],
+    [6.85, 8.9, "No... only bananas!"],
+    [9.0, 11.3, "Is he behind\nthe big green leaf?"],
+    [11.5, 13.25, "No... just a frog!"],
+    [13.3, 14.0, "Ribbit!"],
+    [14.8, 15.95, "Look up, Tio!"],
+    [16.0, 17.9, "Little Duck is\non your HAT!"],
+    [17.95, 20.6, "He was with you\nall along."]
+  ]
+}

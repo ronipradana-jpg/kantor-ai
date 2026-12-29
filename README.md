@@ -62,6 +62,7 @@ Cara memberhentikan karyawan: bilang "Berhentikan <nama>" (atau satu tugasnya sa
 | Sri | senjahari66 (dakwah) | `karyawan/sri/konten-harian.md`, `karyawan/sri/tiktok.md`, `karyawan/sri/balas-komentar.md` |
 | Ilham | Analis performa | `karyawan/ilham/analisis-senjahari.md`, `karyawan/ilham/analisis-ngertihukum.md` |
 | Tigor | Rak Baca lkahpee.com/baca (tambah buku) | `karyawan/tigor/rak-baca.md` |
+| Lia | Channel anak YouTube "Tio & Nauli" (2 episode per minggu) | `karyawan/lia/tio-nauli.md` |
 | Mandor | Laporan pagi semua karyawan (05.53 WIB) | `karyawan/mandor/laporan-pagi.md` |
 | Nanda | Sekretaris (jurnal & novel) | `karyawan/nanda/jurnal-legislasi.md`, `karyawan/nanda/jurnal-konstitusi.md`, `karyawan/nanda/mimbar-hukum.md`, `karyawan/nanda/kbm-novel.md` |
 

@@ -25,6 +25,7 @@ Dipakai Claude untuk mencari SOP yang tepat saat Pak Roni memberi perintah.
 | Nanda | Pantau email jurnal Mimbar Hukum | trig_01KTXvMX4G4SE1SUpVt3zMV1 | karyawan/nanda/mimbar-hukum.md |
 | Nanda | Terbitkan bab KBM Bukan Atas Namamu | trig_0151L6WLUJYGZYAJPdanh9pq | karyawan/nanda/kbm-novel.md |
 | Tigor | Rak Baca: tambah buku (setiap hari 08.41, 13.41, 19.41, tanpa laptop) | trig_01UaefkJYoZ3uzp1cywRfPG7 | karyawan/tigor/rak-baca.md |
+| Lia | Tio & Nauli: episode baru (Senin dan Kamis 14.27, butuh laptop) | trig_01Wh77TxD98Dtu8LqhwjEMtE | karyawan/lia/tio-nauli.md |
 | Mandor | Mandor: laporan pagi kantor AI | trig_016jCVHEBTUwjdnCy6kawVem | karyawan/mandor/laporan-pagi.md |
 
 Tidak memakai repo ini: Spice & Empire Ep6 dan Ep7 (dokumen Project "youtube amerika"), Weekly SEO check dan Live vs main drift check (L-KAHPEE).

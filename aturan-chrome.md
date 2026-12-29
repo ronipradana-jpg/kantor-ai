@@ -29,7 +29,7 @@ Perintah Pak Roni 27 Des 2026: SEMUA pekerjaan yang dulu lewat Windsor sekarang 
 ## Akun yang sudah login di Chrome (dicek 27 Des 2026, 11.50 WIB)
 
 - Instagram: nger.tihukum (aktif), senjahari66. Ganti lewat More → Switch accounts. Jangan memakai pra_danax9 atau djalinpikiran.
-- YouTube: ronipradana@gmail.com (channel "Roni Pradana" dan "Spice & Empire") dan senjahari440@gmail.com (channel "Senjahari"). Ganti lewat foto profil → Ganti akun, lalu buka YouTube Studio dan pastikan nama channel sebelum mengunggah.
+- YouTube: ronipradana@gmail.com (channel "Roni Pradana", "Spice & Empire", dan "Tio & Nauli") dan senjahari440@gmail.com (channel "Senjahari"). Ganti lewat foto profil → Ganti akun, lalu buka YouTube Studio dan pastikan nama channel sebelum mengunggah.
 - Meta Business Suite: Page Roni Pradana dan Senjahari66.
 
 Bila halaman gagal dibuka dengan galat jaringan (ERR_NAME_NOT_RESOLVED), tunggu 1 menit lalu coba lagi, paling banyak 3 kali.
