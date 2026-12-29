@@ -63,3 +63,12 @@ Satu baris per calon: ID | judul | sebab.
 - WasijatJangBaroe | Wasijat Jang Baroe (1896) | penerjemah tidak disebut di halaman judul dan belum dipastikan
 - jawi1857, aba9802.0001.001.umich.edu | Book of Common Prayer Jawi (1857), Perjanjian Baru Sunda (Coolsma, 1877) | PDF di atas 40 MB
 - Tjerminmata | Tjermin Mata (1866) | tidak ada PDF di Internet Archive
+- nederduitschenm00eysigoog | Nederduitsch en Maleisch Woordenboek (Roorda van Eysinga, 1824) | pindaian terpotong, lampirannya berhenti di kata Vorm
+- vocabularyofengl00keas | Vocabulary of the English and Malay Languages (Keasberry, 1837) | halaman judul tidak ada di pindaian
+- DjoeroeBahasaMelajoeOlanda | Djoeroe Bahasa Melajoe-Olanda (R. Brons Middel, 1891) | tahun wafat penulis belum terbukti
+- ikyatsulnibrhmib00lent | Geschiedenis van Sulthan Ibrahiem (peny. D. Lenting, 1846) | tahun wafat penyunting tidak ketemu
+- legendesettradi00dulagoog | Légendes et traditions historiques (terj. L. Marcel Devic, 1878) | halaman V pengantar hilang; tahun wafat Devic belum diperiksa
+- handleidingbijd00coolgoog | Handleiding Soendaneesche taal (Coolsma, 1873) | halaman 1-2 hilang
+- cu31924023430691 | English-Malay Dictionary (Song Chong Sin, 1921) | tahun wafat penulis belum terbukti
+- roordaspandjive00roorgoog | Roorda's Pandji-verhalen (peny. J.G.H. Gunning, 1896) | tahun wafat Gunning belum diperiksa
+- soendaneesche-spraakkunst-1904, afu8504.0001.001.umich.edu, aeg2034.0001.001.umich.edu, dictionaryofmala00marsrich, hetnieuwetestame04klin | Coolsma, Wilkinson, Marsden, Klinkert | PDF di atas 40 MB

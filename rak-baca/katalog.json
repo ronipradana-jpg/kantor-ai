@@ -1,5 +1,250 @@
 [
  {
+  "id": "fokker-gesprekken",
+  "judul": "Maleisch-Nederlandsche Gesprekken",
+  "penulis": "A.A. Fokker",
+  "tahun": 1899,
+  "bahasa": "Melayu",
+  "ket": "28 percakapan sehari-hari berbahasa Melayu dengan terjemahan Belanda: di pasar, di sungai, di hotel, dengan tukang, dokter, dan hakim.",
+  "sumber": "https://www.gutenberg.org/ebooks/65698",
+  "hak": [
+   {
+    "nama": "Abraham Anthony Fokker",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://shewrote.rich.ru.nl/persons/9c8ac038-917b-4e3a-ac36-ba3ca63bb3f4"
+   },
+   {
+    "nama": "Frank Swettenham",
+    "peran": "penulis sebagian percakapan asal",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "kata": 25040,
+  "bab": 30
+ },
+ {
+  "id": "klinkert-spreekwoorden",
+  "judul": "Eenige Maleische Spreekwoorden en Spreekwijzen",
+  "penulis": "H.C. Klinkert",
+  "tahun": 1866,
+  "bahasa": "Melayu",
+  "ket": "Kumpulan 182 peribahasa dan ungkapan Melayu dalam huruf Jawi dan Latin, dengan arti dan penjelasan berbahasa Belanda.",
+  "sumber": "https://archive.org/details/jstor-25735830",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert",
+    "peran": "penghimpun dan penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/jstor-25735830/25735830.pdf",
+  "mb": 2.9
+ },
+ {
+  "id": "klinkert-spreekwoorden-raadsels",
+  "judul": "Vervolg op de Maleische Spreekwoorden, benevens Eenige Maleische Raadsels en Kinderspelen",
+  "penulis": "H.C. Klinkert",
+  "tahun": 1869,
+  "bahasa": "Melayu",
+  "ket": "Peribahasa, teka-teki, dan permainan anak Melayu dalam huruf Jawi dan Latin, dengan arti dan penjelasan berbahasa Belanda.",
+  "sumber": "https://archive.org/details/jstor-25735938",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert",
+    "peran": "penghimpun dan penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/jstor-25735938/25735938.pdf",
+  "mb": 2.5
+ },
+ {
+  "id": "zaboor-masmoor-1846",
+  "judul": "Zaboor, ija itoe Segala Masmoor",
+  "penulis": "P.J. Veth (penerjemah)",
+  "tahun": 1846,
+  "bahasa": "Melayu",
+  "ket": "Kitab Mazmur dalam bahasa Melayu berhuruf Latin, disalin dari bahasa Belanda.",
+  "sumber": "https://archive.org/details/zaboorijaitoeseg00veth",
+  "hak": [
+   {
+    "nama": "Pieter Johannes Veth",
+    "peran": "penerjemah",
+    "wafat": 1895,
+    "bukti": "https://nl.wikipedia.org/wiki/Pieter_Johannes_Veth"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/zaboorijaitoeseg00veth/zaboorijaitoeseg00veth.pdf",
+  "mb": 9.6
+ },
+ {
+  "id": "klinkert-indjil-loekas",
+  "judul": "Kitab Indjil Soetji jang Tertoelis olih Loekas",
+  "penulis": "H.C. Klinkert (penerjemah)",
+  "tahun": 1892,
+  "bahasa": "Melayu",
+  "ket": "Injil Lukas dalam bahasa Melayu sehari-hari yang dipakai di Jawa pada akhir abad ke-19.",
+  "sumber": "https://archive.org/details/kitabindjilsoetj00klin",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert",
+    "peran": "penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/kitabindjilsoetj00klin/kitabindjilsoetj00klin.pdf",
+  "mb": 5.3
+ },
+ {
+  "id": "toorn-minangkabausche-spraakkunst",
+  "judul": "Minangkabausche Spraakkunst",
+  "penulis": "J.L. van der Toorn",
+  "tahun": 1899,
+  "bahasa": "Belanda",
+  "ket": "Tata bahasa Minangkabau dalam bahasa Belanda, dengan banyak contoh kalimat dari percakapan sehari-hari dan cerita rakyat.",
+  "sumber": "https://archive.org/details/minangkabausche00taalgoog",
+  "hak": [
+   {
+    "nama": "Johannes Ludovicus van der Toorn",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://archive.org/details/minangkabauschm00toorgoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/minangkabausche00taalgoog/minangkabausche00taalgoog.pdf",
+  "mb": 7.6
+ },
+ {
+  "id": "groneman-wajang-orang-pregiwa",
+  "judul": "De Wajang Orang Prĕgiwå in den Kraton te Jogjåkartå, in Juni 1899",
+  "penulis": "J. Groneman; K. Cephas (foto)",
+  "tahun": 1899,
+  "bahasa": "Belanda",
+  "ket": "Uraian pertunjukan wayang orang lakon Pregiwa di Keraton Yogyakarta pada Juni 1899: asal cerita, jalannya lakon, dan foto para pemainnya.",
+  "sumber": "https://archive.org/details/dewajangorangpr00buwogoog",
+  "hak": [
+   {
+    "nama": "Isaäc Groneman",
+    "peran": "penulis",
+    "wafat": 1912,
+    "bukti": "https://nl.wikipedia.org/wiki/Isa%C3%A4c_Groneman"
+   },
+   {
+    "nama": "Kassian Cephas",
+    "peran": "pembuat foto",
+    "wafat": 1912,
+    "bukti": "https://en.wikipedia.org/wiki/Kassian_Cephas"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/dewajangorangpr00buwogoog/dewajangorangpr00buwogoog.pdf",
+  "mb": 3.7
+ },
+ {
+  "id": "marre-raja-raja-pasai",
+  "judul": "Sumatra: Histoire des rois de Pasey",
+  "penulis": "Aristide Marre (penerjemah)",
+  "tahun": 1874,
+  "bahasa": "Prancis",
+  "ket": "Terjemahan Prancis dari hikayat raja-raja Pasai, kerajaan Islam di Aceh, dari naskah berbahasa Melayu, dengan catatan penerjemah.",
+  "sumber": "https://archive.org/details/sumatrahistoired00marr",
+  "hak": [
+   {
+    "nama": "Aristide Marre",
+    "peran": "penerjemah",
+    "wafat": 1918,
+    "bukti": "https://fr.wikipedia.org/wiki/Aristide_Marre"
+   },
+   {
+    "nama": "Penulis hikayat asli (tidak disebut di buku)",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1874,
+    "bukti": "https://archive.org/details/sumatrahistoired00marr"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/sumatrahistoired00marr/sumatrahistoired00marr.pdf",
+  "mb": 4.8
+ },
+ {
+  "id": "freese-malay-manual",
+  "judul": "A Malay Manual",
+  "penulis": "J.H. Freese; A. Seidel (buku asal)",
+  "tahun": 1914,
+  "bahasa": "Inggris",
+  "ket": "Buku belajar bahasa Melayu untuk pemula: tata bahasa ringkas, latihan, percakapan, bacaan beraksara Jawi, dan daftar kata Melayu-Inggris serta Inggris-Melayu.",
+  "sumber": "https://archive.org/details/malaymanualwithg00freerich",
+  "hak": [
+   {
+    "nama": "John Henry Freese",
+    "peran": "penulis",
+    "wafat": 1930,
+    "bukti": "https://archive.org/details/malaymanualwithg00freerich"
+   },
+   {
+    "nama": "August Seidel",
+    "peran": "penulis buku asal",
+    "wafat": 1916,
+    "bukti": "https://de.wikipedia.org/wiki/August_Seidel"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/malaymanualwithg00freerich/malaymanualwithg00freerich.pdf",
+  "mb": 10.0
+ },
+ {
+  "id": "tuuk-tobasche-spraakkunst",
+  "judul": "Tobasche Spraakkunst",
+  "penulis": "H.N. van der Tuuk",
+  "tahun": 1867,
+  "bahasa": "Belanda",
+  "ket": "Tata bahasa Batak Toba dalam bahasa Belanda. Satu berkas berisi bagian pertama tentang bunyi bahasa dan bagian kedua tentang kata (1864 dan 1867).",
+  "sumber": "https://archive.org/details/tobaschespraakk00bijbgoog",
+  "hak": [
+   {
+    "nama": "Herman Neubronner van der Tuuk",
+    "peran": "penulis",
+    "wafat": 1894,
+    "bukti": "https://en.wikipedia.org/wiki/Herman_Neubronner_van_der_Tuuk"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/tobaschespraakk00bijbgoog/tobaschespraakk00bijbgoog.pdf",
+  "mb": 20.7
+ },
+ {
   "id": "bunyan-orang-chari-slamat",
   "judul": "Chrita Orang yang Chari Slamat",
   "penulis": "John Bunyan; W.G. Shellabear (penerjemah)",
