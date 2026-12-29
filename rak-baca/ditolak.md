@@ -50,3 +50,9 @@ Satu baris per calon: ID | judul | sebab.
 - aeq4245.0001.001.umich.edu | Kamus Almahmudiah (Syed Mahmud bin Abdul Kadir Alhindi, 1893) | tahun wafat penulis belum terbukti
 - afu7959.0001.001.umich.edu | The Singapore Triglot Vocabulary (Shellabear, 1891) | bagian Tionghoa oleh B.F. West, tahun wafatnya belum terbukti
 - Daftarbesar | Daftar Besar Toko Boekoe Albrecht (1898) | katalog dagang, dan tepi kanan sebagian halaman terpotong
+- goenoeng-djati-1922 | Goenoeng Djati (Boerhan, 1922) | tahun wafat penulis belum terbukti, dan pindaiannya sulit dibaca
+- desoendaneesche00grasgoog | De Soendaneesche Tolk (Grashuis, 1897) | memuat cerita Panghulu Garut dan surat dari Brievenboek Holle; tahun wafat keduanya belum diperiksa
+- spraakleer-der-maleische-taal | Spraakleer der Maleische Taal (Gerth van Wijk, 1890) | tahun wafat penulis tidak ketemu
+- dictionnairefra00favrgoog, afu7933.0001.001.umich.edu, afu7933.0002.001.umich.edu, afu7941.0001.001.umich.edu, aab3248.0001.001.umich.edu | kamus Favre Prancis-Melayu, Klinkert 1916, Shellabear 1916 | PDF utama di atas 40 MB
+- risalah-pada-menjatakan-berkeboun-teh-di-keboen-orang-boemi-poetra | Risalah Berkeboun Teh (1913) | tahun wafat A.H.W. de Kock belum terbukti
+- memoirsamalayan00marsgoog | Memoirs of a Malayan Family (terj. Marsden, 1830) | tahun wafat penulis asli, La-uddin, tidak diketahui

@@ -1,5 +1,245 @@
 [
  {
+  "id": "favre-malais-francais-1",
+  "judul": "Dictionnaire malais-français, jilid 1",
+  "penulis": "P. Favre",
+  "tahun": 1875,
+  "bahasa": "Melayu",
+  "ket": "Jilid pertama kamus Melayu-Prancis, dengan asal kata, contoh kalimat, dan padanan dalam bahasa lain di Nusantara.",
+  "sumber": "https://archive.org/details/dictionnairemal00favrgoog",
+  "hak": [
+   {
+    "nama": "Pierre-Étienne-Lazare Favre",
+    "peran": "penulis",
+    "wafat": 1887,
+    "bukti": "https://whowaswho-indology.info/1905/favre-pierre-etienne-lazare/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/dictionnairemal00favrgoog/dictionnairemal00favrgoog.pdf",
+  "mb": 29.9
+ },
+ {
+  "id": "favre-malais-francais-2",
+  "judul": "Dictionnaire malais-français, jilid 2",
+  "penulis": "P. Favre",
+  "tahun": 1875,
+  "bahasa": "Melayu",
+  "ket": "Jilid kedua kamus Melayu-Prancis karya Favre, dengan kata Melayu dalam huruf Arab dan Latin serta contoh kalimat dari naskah lama.",
+  "sumber": "https://archive.org/details/dictionnairemal01favrgoog",
+  "hak": [
+   {
+    "nama": "Pierre-Étienne-Lazare Favre",
+    "peran": "penulis",
+    "wafat": 1887,
+    "bukti": "https://whowaswho-indology.info/1905/favre-pierre-etienne-lazare/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/dictionnairemal01favrgoog/dictionnairemal01favrgoog.pdf",
+  "mb": 30.0
+ },
+ {
+  "id": "wilkinson-abridged-dictionary",
+  "judul": "An Abridged Malay-English Dictionary (Romanised)",
+  "penulis": "R.J. Wilkinson",
+  "tahun": 1908,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Inggris dalam huruf Latin, ringkasan dari kamus besar Wilkinson.",
+  "sumber": "https://archive.org/details/anabridgedmalay01wilkgoog",
+  "hak": [
+   {
+    "nama": "Richard James Wilkinson",
+    "peran": "penyusun",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Richard_James_Wilkinson"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/anabridgedmalay01wilkgoog/anabridgedmalay01wilkgoog.pdf",
+  "mb": 23.6
+ },
+ {
+  "id": "toorn-kamus-minangkabau",
+  "judul": "Minangkabausch-Maleisch-Nederlandsch Woordenboek",
+  "penulis": "J.L. van der Toorn",
+  "tahun": 1891,
+  "bahasa": "Melayu",
+  "ket": "Kamus Minangkabau-Melayu-Belanda. Kata Minangkabau ditulis dengan huruf Arab dan Latin, disertai penjelasan berbahasa Belanda.",
+  "sumber": "https://archive.org/details/minangkabauschm00toorgoog",
+  "hak": [
+   {
+    "nama": "Johannes Ludovicus van der Toorn",
+    "peran": "penyusun",
+    "wafat": 1909,
+    "bukti": "https://archive.org/details/minangkabauschm00toorgoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/minangkabauschm00toorgoog/minangkabauschm00toorgoog_text.pdf",
+  "mb": 25.6
+ },
+ {
+  "id": "wilde-belanda-melayu-sunda",
+  "judul": "Nederduitsch-Maleisch en Soendasch Woordenboek",
+  "penulis": "A. de Wilde; T. Roorda (penyunting)",
+  "tahun": 1841,
+  "bahasa": "Melayu",
+  "ket": "Kamus Belanda-Melayu-Sunda dari daerah Priangan, dengan dua bacaan berbahasa Sunda tentang kebun kopi dan adat perkawinan.",
+  "sumber": "https://archive.org/details/nederduitschmal00roorgoog",
+  "hak": [
+   {
+    "nama": "Andries de Wilde",
+    "peran": "penyusun",
+    "wafat": 1865,
+    "bukti": "https://biblio.es/libro/preanger-regentschappen/1196255901"
+   },
+   {
+    "nama": "Taco Roorda",
+    "peran": "penyunting",
+    "wafat": 1874,
+    "bukti": "https://albumacademicum.uva.nl/en/id/id001475"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/nederduitschmal00roorgoog/nederduitschmal00roorgoog.pdf",
+  "mb": 14.5
+ },
+ {
+  "id": "daftar-kitab-1872",
+  "judul": "Daftar Kitab-kitab di Kantor Tjitak Goubernement (1872)",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1872,
+  "bahasa": "Melayu",
+  "ket": "Daftar buku pelajaran dan bacaan berbahasa Melayu, Jawa, Sunda, dan bahasa daerah lain yang dijual percetakan pemerintah di Batavia, lengkap dengan harganya.",
+  "sumber": "https://archive.org/details/Daftarkitabkitab",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku (Lands-Drukkerij Batavia)",
+    "peran": "penyusun",
+    "dasar": "anonim",
+    "terbit": 1872,
+    "bukti": "https://archive.org/details/Daftarkitabkitab"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/Daftarkitabkitab/Daftarkitabkitab.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "kitab-tasaoep-sunda",
+  "judul": "Zedeleer naar Ghazzáli (Kitab Tasaoep)",
+  "penulis": "G.J. Grashuis (penyunting)",
+  "tahun": 1874,
+  "bahasa": "Sunda",
+  "ket": "Kitab tasawuf singkat berbahasa Sunda dalam huruf Arab, ringkasan ajaran akhlak al-Ghazali, dengan pengantar dan catatan berbahasa Belanda.",
+  "sumber": "https://archive.org/details/zedeleernaargha00grasgoog",
+  "hak": [
+   {
+    "nama": "G.J. Grashuis",
+    "peran": "penyunting",
+    "wafat": 1920,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Grashuis%2c%20G%2e%20J%2e%20%28Gerhardus%20Jan%29%2c%201835%2d1920"
+   },
+   {
+    "nama": "Tidak diketahui (dinyatakan penyunting di pengantar)",
+    "peran": "penulis teks Sunda",
+    "dasar": "anonim",
+    "terbit": 1874,
+    "bukti": "https://archive.org/details/zedeleernaargha00grasgoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/zedeleernaargha00grasgoog/zedeleernaargha00grasgoog.pdf",
+  "mb": 1.0
+ },
+ {
+  "id": "wilken-volkenkunde",
+  "judul": "Handleiding voor de vergelijkende volkenkunde van Nederlandsch-Indië",
+  "penulis": "G.A. Wilken; C.M. Pleyte (penyunting)",
+  "tahun": 1893,
+  "bahasa": "Belanda",
+  "ket": "Buku pegangan tentang adat suku-suku di Nusantara: rumah, pakaian, perkawinan, waris, hukum, dan kepercayaan, dari sudut pandang ilmuwan Belanda abad ke-19.",
+  "sumber": "https://archive.org/details/handleidingvoor01pleygoog",
+  "hak": [
+   {
+    "nama": "G.A. Wilken",
+    "peran": "penulis",
+    "wafat": 1891,
+    "bukti": "https://archive.org/details/deverspreidegesc01wilkuoft"
+   },
+   {
+    "nama": "Cornelis Marinus Pleyte",
+    "peran": "penyunting",
+    "wafat": 1917,
+    "bukti": "https://en.wikipedia.org/wiki/Cornelis_Marinus_Pleyte"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/handleidingvoor01pleygoog/handleidingvoor01pleygoog.pdf",
+  "mb": 15.4
+ },
+ {
+  "id": "shellabear-practical-grammar",
+  "judul": "A Practical Malay Grammar",
+  "penulis": "W.G. Shellabear",
+  "tahun": 1912,
+  "bahasa": "Inggris",
+  "ket": "Tata bahasa Melayu dalam 29 pelajaran, dengan kosakata, latihan menerjemahkan, dan kunci jawaban. Cetakan ketiga.",
+  "sumber": "https://archive.org/details/practicalmalaygr00sheliala",
+  "hak": [
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penyusun",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/practicalmalaygr00sheliala/practicalmalaygr00sheliala.pdf",
+  "mb": 5.1
+ },
+ {
+  "id": "maxwell-manual-malay",
+  "judul": "A Manual of the Malay Language",
+  "penulis": "William Edward Maxwell",
+  "tahun": 1914,
+  "bahasa": "Inggris",
+  "ket": "Pelajaran bahasa Melayu untuk penutur Inggris: pengantar tentang kata serapan Sanskerta, tata bahasa, latihan, dan daftar kata. Cetakan kesepuluh.",
+  "sumber": "https://archive.org/details/manualofmalaylan00maxwrich",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis",
+    "wafat": 1897,
+    "bukti": "https://en.wikipedia.org/wiki/William_Edward_Maxwell"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/manualofmalaylan00maxwrich/manualofmalaylan00maxwrich.pdf",
+  "mb": 10.5
+ },
+ {
   "id": "malay-reader-1904",
   "judul": "A Malay Reader (Romanized), Standard 2",
   "penulis": "Tidak disebut di buku",
