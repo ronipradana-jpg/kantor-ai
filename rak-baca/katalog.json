@@ -1,5 +1,251 @@
 [
  {
+  "id": "bunyan-orang-chari-slamat",
+  "judul": "Chrita Orang yang Chari Slamat",
+  "penulis": "John Bunyan; W.G. Shellabear (penerjemah)",
+  "tahun": 1905,
+  "bahasa": "Melayu",
+  "ket": "Terjemahan Melayu Baba dari The Pilgrim's Progress, cerita kiasan Kristen tentang perjalanan si Kristian. Disertai 24 gambar.",
+  "sumber": "https://archive.org/details/Chrita",
+  "hak": [
+   {
+    "nama": "John Bunyan",
+    "peran": "penulis",
+    "wafat": 1688,
+    "bukti": "https://ccel.org/ccel/bunyan"
+   },
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penerjemah",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/Chrita/Chrita.pdf",
+  "mb": 22.9
+ },
+ {
+  "id": "sawatoe-penghantar-1883",
+  "judul": "Sawatoe Penghantar bagi Orang jang Membatja Al-Kitab",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1883,
+  "bahasa": "Melayu",
+  "ket": "Pengantar membaca Alkitab untuk umat Kristen: isi tiap kitab, hari raya, ukuran, dan daftar arti nama. Terbit di Betawi.",
+  "sumber": "https://archive.org/details/SawatoePenghantarbagiorangjangmembatja",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1883,
+    "bukti": "https://archive.org/details/SawatoePenghantarbagiorangjangmembatja"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/SawatoePenghantarbagiorangjangmembatja/SawatoePenghantarbagiorangjangmembatja.pdf",
+  "mb": 4.2
+ },
+ {
+  "id": "tjerita-pentjarian-dosa-1869",
+  "judul": "Tjerita akan Pentjarian dan Hoekoeman Dosa",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1869,
+  "bahasa": "Melayu",
+  "ket": "Cerita kiasan Kristen: dosa digambarkan sebagai maling yang dikejar, ditangkap, lalu diadili. Cetakan kedua, Betawi.",
+  "sumber": "https://archive.org/details/Tjeritaakanpentjariandanhoekoemandosasertapembaroeanhatimanoesiaakanmendapatkahidopankekal",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1869,
+    "bukti": "https://archive.org/details/Tjeritaakanpentjariandanhoekoemandosasertapembaroeanhatimanoesiaakanmendapatkahidopankekal"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/Tjeritaakanpentjariandanhoekoemandosasertapembaroeanhatimanoesiaakanmendapatkahidopankekal/Tjeritaakanpentjariandanhoekoemandosasertapembaroeanhatimanoesiaakanmendapatkahidopankekal.pdf",
+  "mb": 1.8
+ },
+ {
+  "id": "pijnappel-woordenboek-1863",
+  "judul": "Maleisch-Nederduitsch Woordenboek, dengan suplemen Klinkert",
+  "penulis": "J. Pijnappel; H.C. Klinkert (suplemen)",
+  "tahun": 1863,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Belanda yang disusun dari karya William Marsden dan sumber lain, dijilid bersama suplemen H.C. Klinkert.",
+  "sumber": "https://archive.org/details/maleischnederdu00klingoog",
+  "hak": [
+   {
+    "nama": "Jan Pijnappel",
+    "peran": "penulis",
+    "wafat": 1901,
+    "bukti": "https://albumacademicum.uva.nl/en/id/id1614084717086"
+   },
+   {
+    "nama": "William Marsden",
+    "peran": "penulis karya sumber",
+    "wafat": 1836,
+    "bukti": "https://en.wikipedia.org/wiki/William_Marsden_(orientalist)"
+   },
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "penulis suplemen",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/maleischnederdu00klingoog/maleischnederdu00klingoog.pdf",
+  "mb": 21.1
+ },
+ {
+  "id": "clifford-swettenham-dictionary",
+  "judul": "A Dictionary of the Malay Language: Malay-English, huruf A sampai G",
+  "penulis": "Hugh Clifford; Frank Swettenham",
+  "tahun": 1894,
+  "bahasa": "Melayu",
+  "ket": "Kamus Melayu-Inggris dengan contoh kalimat dan peribahasa dalam huruf Latin dan Jawi. Terbit per bagian sejak 1894; pindaian ini memuat huruf A sampai G.",
+  "sumber": "https://archive.org/details/adictionarymala00swetgoog",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   },
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/adictionarymala00swetgoog/adictionarymala00swetgoog.pdf",
+  "mb": 24.4
+ },
+ {
+  "id": "crawfurd-malay-dictionary-2",
+  "judul": "A Grammar and Dictionary of the Malay Language, jilid 2: Kamus",
+  "penulis": "John Crawfurd",
+  "tahun": 1852,
+  "bahasa": "Melayu",
+  "ket": "Kamus dua arah, Melayu-Inggris dan Inggris-Melayu, dengan keterangan asal kata.",
+  "sumber": "https://archive.org/details/grammardictionar02craw",
+  "hak": [
+   {
+    "nama": "John Crawfurd",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://en.wikipedia.org/wiki/John_Crawfurd"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/grammardictionar02craw/grammardictionar02craw.pdf",
+  "mb": 26.9
+ },
+ {
+  "id": "marsden-malayan-grammar",
+  "judul": "A Grammar of the Malayan Language",
+  "penulis": "William Marsden",
+  "tahun": 1812,
+  "bahasa": "Inggris",
+  "ket": "Tata bahasa Melayu dengan pengantar tentang bahasa itu dan contoh bacaan beraksara Jawi.",
+  "sumber": "https://archive.org/details/grammarofmalayan00mars",
+  "hak": [
+   {
+    "nama": "William Marsden",
+    "peran": "penulis",
+    "wafat": 1836,
+    "bukti": "https://en.wikipedia.org/wiki/William_Marsden_(orientalist)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/grammarofmalayan00mars/grammarofmalayan00mars.pdf",
+  "mb": 13.9
+ },
+ {
+  "id": "crawfurd-malay-grammar-1",
+  "judul": "A Grammar and Dictionary of the Malay Language, jilid 1: Pengantar dan Tata Bahasa",
+  "penulis": "John Crawfurd",
+  "tahun": 1852,
+  "bahasa": "Inggris",
+  "ket": "Uraian tentang asal-usul dan persebaran bahasa Melayu, disusul tata bahasanya.",
+  "sumber": "https://archive.org/details/grammardictionar00craw",
+  "hak": [
+   {
+    "nama": "John Crawfurd",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://en.wikipedia.org/wiki/John_Crawfurd"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/grammardictionar00craw/grammardictionar00craw.pdf",
+  "mb": 18.9
+ },
+ {
+  "id": "clifford-malayan-monochromes",
+  "judul": "Malayan Monochromes",
+  "penulis": "Hugh Clifford",
+  "tahun": 1913,
+  "bahasa": "Inggris",
+  "ket": "Dua belas cerita berlatar Semenanjung Melayu, ditulis oleh pejabat kolonial Inggris yang lama bertugas di sana.",
+  "sumber": "https://archive.org/details/malayanmonochro00clifgoog",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/malayanmonochro00clifgoog/malayanmonochro00clifgoog.pdf",
+  "mb": 3.5
+ },
+ {
+  "id": "swettenham-british-malaya",
+  "judul": "British Malaya",
+  "penulis": "Frank Swettenham",
+  "tahun": 1907,
+  "bahasa": "Inggris",
+  "ket": "Sejarah masuk dan tumbuhnya pengaruh Inggris di Semenanjung Melayu, dari Melaka dan Singapura sampai negeri-negeri Melayu bersekutu.",
+  "sumber": "https://archive.org/details/britishmalayaan01swetgoog",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://en.wikipedia.org/wiki/Frank_Swettenham"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-29",
+  "berkas": "https://archive.org/cors/britishmalayaan01swetgoog/britishmalayaan01swetgoog.pdf",
+  "mb": 9.5
+ },
+ {
   "id": "favre-malais-francais-1",
   "judul": "Dictionnaire malais-français, jilid 1",
   "penulis": "P. Favre",

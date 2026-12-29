@@ -56,3 +56,10 @@ Satu baris per calon: ID | judul | sebab.
 - dictionnairefra00favrgoog, afu7933.0001.001.umich.edu, afu7933.0002.001.umich.edu, afu7941.0001.001.umich.edu, aab3248.0001.001.umich.edu | kamus Favre Prancis-Melayu, Klinkert 1916, Shellabear 1916 | PDF utama di atas 40 MB
 - risalah-pada-menjatakan-berkeboun-teh-di-keboen-orang-boemi-poetra | Risalah Berkeboun Teh (1913) | tahun wafat A.H.W. de Kock belum terbukti
 - memoirsamalayan00marsgoog | Memoirs of a Malayan Family (terj. Marsden, 1830) | tahun wafat penulis asli, La-uddin, tidak diketahui
+- handleidingtotd00hollgoog | Handleiding tot de kennis der Maleische taal (De Hollander, 1882) | tepi kanan sebagian halaman terpotong
+- handleidingbijd02eckgoog | Handleiding bij de beoefening der Maleische taal en letterkunde (De Hollander/Van Eck, 1893) | tahun wafat R. van Eck dan asal bahan bacaannya belum diperiksa
+- bloemlezinguitm00niemgoog | Bloemlezing uit Maleische geschriften, bagian 1 (Niemann, 1906) | sebagian halaman terpotong dan rusak
+- bijdragetotdeke00hazegoog | Bijdrage tot de kennis van het Javaansche tooneel (Hazeu, 1897) | penuh catatan tangan orang yang tidak dikenal; tahun wafat Hazeu belum diperiksa
+- WasijatJangBaroe | Wasijat Jang Baroe (1896) | penerjemah tidak disebut di halaman judul dan belum dipastikan
+- jawi1857, aba9802.0001.001.umich.edu | Book of Common Prayer Jawi (1857), Perjanjian Baru Sunda (Coolsma, 1877) | PDF di atas 40 MB
+- Tjerminmata | Tjermin Mata (1866) | tidak ada PDF di Internet Archive
