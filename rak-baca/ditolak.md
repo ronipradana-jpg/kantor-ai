@@ -72,3 +72,15 @@ Satu baris per calon: ID | judul | sebab.
 - cu31924023430691 | English-Malay Dictionary (Song Chong Sin, 1921) | tahun wafat penulis belum terbukti
 - roordaspandjive00roorgoog | Roorda's Pandji-verhalen (peny. J.G.H. Gunning, 1896) | tahun wafat Gunning belum diperiksa
 - soendaneesche-spraakkunst-1904, afu8504.0001.001.umich.edu, aeg2034.0001.001.umich.edu, dictionaryofmala00marsrich, hetnieuwetestame04klin | Coolsma, Wilkinson, Marsden, Klinkert | PDF di atas 40 MB
+- bidasaripomemal00baecgoog | Bidasari: Poème malais (L. de Backer, 1875) | dibuat dari terjemahan Belanda Van Hoëvell, tahun wafatnya belum diperiksa (De Backer wafat 1896, sudah terbukti)
+- jstor-25735910 | Iets over de Pantons (Klinkert, 1868) | pengantarnya sendiri menyebut sebagian pantun berisi ungkapan sangat tidak senonoh
+- maleischnederdu00eysigoog | Maleisch-Nederduitsch Woordenboek (W.A.P. Roorda van Eysinga, 1877) | pindaian baik, tetapi tahun wafat W.A.P. belum terbukti (jangan tertukar dengan P.P., w. 1856)
+- india.history.resource.37706 | Maleisch en Nederduitsch Woordenboek (P.P. Roorda van Eysinga, 1825) | halaman judul tidak ada di pindaian
+- jstor-25733822 | Verhaal van de opstand van Dipå-Nĕgårå (T. Roorda, 1860) | tahun wafat Tjakra-negara dan Winter belum terbukti (Roorda w. 1874)
+- jstor-25733768 | Koffij- en Suiker-cultuur, Melayu dan Jawa (1856) | tahun wafat penulis catatan G.T.H. Henny dan J.D. van Herwerden belum diperiksa
+- gambar-gambar-akan-peladjaran-dan-kasoekaan-anak-anak-dan-iboe-bapanja | Gambar-gambar akan Peladjaran (Kolff) | tahun terbit tidak tercetak, belum terbukti lebih dari 120 tahun
+- werndly-maleische-spraakkunst | Maleische Spraakkunst (Werndly, 1826) | tahun wafat penyunting C. van Angelbeek belum diperiksa
+- dictionaryofmala01howi | A Dictionary of the Malay Tongue (J. Howison, 1801) | tahun wafat penulis belum diperiksa
+- 11009541bsb | Menangkabausch-Maleische Zamenspraken (Si Daoed Radja Medan, 1872) | tahun wafat penulis belum diperiksa
+- overtarikoeratt00steigoog | Over Tarik oerat tidor (L. Steiner, 1901) | membahas menekan urat leher sampai pingsan, berbahaya bila ditiru
+- wasiyatyanglamay11klin, wasiyatyanglamay22klin, wasiyatyanglamay33klin, kitabsoetjiharto00cool, afu7948.0001.001.umich.edu, englishmalaydict00shelrich | Klinkert, Coolsma, Mayer, Shellabear | PDF di atas 40 MB

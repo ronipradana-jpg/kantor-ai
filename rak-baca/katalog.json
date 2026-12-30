@@ -1,5 +1,156 @@
 [
  {
+  "id": "klinkert-conversatie-boek",
+  "judul": "Conversatie-boek voor het Maleisch",
+  "penulis": "H.C. Klinkert",
+  "tahun": 1881,
+  "bahasa": "Melayu",
+  "ket": "Lima ribu kalimat percakapan Belanda dan Melayu yang disusun menurut abjad, ditambah dua percakapan dan ringkasan tata bahasa.",
+  "sumber": "https://archive.org/details/ConversatieboekvoorhetMaleisch",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "penyusun",
+    "wafat": 1913,
+    "bukti": "https://archive.org/details/wasiatjangbeharo00klin"
+   },
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "peran": "penulis percakapan pertama",
+    "wafat": 1854,
+    "bukti": "https://archive.org/details/autobiographyof00abdu"
+   },
+   {
+    "nama": "Penulis percakapan kedua tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1881,
+    "bukti": "https://archive.org/details/ConversatieboekvoorhetMaleisch"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/ConversatieboekvoorhetMaleisch/ConversatieboekvoorhetMaleisch.pdf",
+  "mb": 11.7
+ },
+ {
+  "id": "klinkert-perboewatan-rasoel",
+  "judul": "Kitab Perboewatan Segala Rasoel Tertoelis dari Loekas",
+  "penulis": "H.C. Klinkert (penerjemah)",
+  "tahun": 1893,
+  "bahasa": "Melayu",
+  "ket": "Kitab Kisah Para Rasul dalam bahasa Melayu sehari-hari di Jawa, berhuruf Latin, cetakan London.",
+  "sumber": "https://archive.org/details/kitabperboewatan00klin",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "penerjemah",
+    "wafat": 1913,
+    "bukti": "https://archive.org/details/wasiatjangbeharo00klin"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/kitabperboewatan00klin/kitabperboewatan00klin.pdf",
+  "mb": 6.6
+ },
+ {
+  "id": "klinkert-wasiat-jang-beharoe",
+  "judul": "Wasiat jang Beharoe",
+  "penulis": "H.C. Klinkert (penerjemah)",
+  "tahun": 1902,
+  "bahasa": "Melayu",
+  "ket": "Perjanjian Baru dalam bahasa Melayu berhuruf Latin, cetakan kelima yang diperbaiki, terbitan Amsterdam.",
+  "sumber": "https://archive.org/details/wasiatjangbeharo00klin",
+  "hak": [
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "penerjemah",
+    "wafat": 1913,
+    "bukti": "https://archive.org/details/wasiatjangbeharo00klin"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/wasiatjangbeharo00klin/wasiatjangbeharo00klin.pdf",
+  "mb": 29.6
+ },
+ {
+  "id": "roorda-eysinga-belanda-melayu",
+  "judul": "Nederduitsch en Maleisch Woordenboek",
+  "penulis": "P.P. Roorda van Eysinga",
+  "tahun": 1824,
+  "bahasa": "Melayu",
+  "ket": "Kamus Belanda-Melayu cetakan Batavia. Kata Melayunya ditulis dengan huruf Jawi dan huruf Latin, lengkap dengan lampiran tambahan.",
+  "sumber": "https://archive.org/details/india.history.resource.110580",
+  "hak": [
+   {
+    "nama": "Philippus Pieter Roorda van Eysinga",
+    "peran": "penulis",
+    "wafat": 1856,
+    "bukti": "https://dbnl.org/tekst/molh003nieu10_01/molh003nieu10_01_1232.php"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/india.history.resource.110580/110580.pdf",
+  "mb": 19.7
+ },
+ {
+  "id": "abdullah-pelayaran-mekah",
+  "judul": "Verhaal eener Pelgrimsreis van Singapoera naar Mekah",
+  "penulis": "Abdullah bin Abdul Kadir Munsyi; H.C. Klinkert (penerjemah)",
+  "tahun": 1867,
+  "bahasa": "Belanda",
+  "ket": "Catatan perjalanan haji Abdullah Munsyi dari Singapura menuju Mekah tahun 1854, dalam terjemahan Belanda dengan catatan penjelasan.",
+  "sumber": "https://archive.org/details/jstor-25735887",
+  "hak": [
+   {
+    "nama": "Abdullah bin Abdul Kadir Munsyi",
+    "peran": "penulis",
+    "wafat": 1854,
+    "bukti": "https://archive.org/details/autobiographyof00abdu"
+   },
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "penerjemah",
+    "wafat": 1913,
+    "bukti": "https://archive.org/details/wasiatjangbeharo00klin"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/jstor-25735887/25735887.pdf",
+  "mb": 1.9
+ },
+ {
+  "id": "coolsma-perdjangdjian-anjar",
+  "judul": "Perdjangdjian Anjar",
+  "penulis": "S. Coolsma (penerjemah)",
+  "tahun": 1891,
+  "bahasa": "Sunda",
+  "ket": "Perjanjian Baru dalam bahasa Sunda berhuruf Latin, terbitan Nederlandsch Bijbelgenootschap di Amsterdam.",
+  "sumber": "https://archive.org/details/SUNOLD_DBS_HS",
+  "hak": [
+   {
+    "nama": "S. Coolsma",
+    "peran": "penerjemah",
+    "wafat": 1926,
+    "bukti": "https://archive.org/details/kitabsoetjiharto00cool"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/SUNOLD_DBS_HS/Sunda-%281891%29-New-Testament.pdf",
+  "mb": 26.0
+ },
+ {
   "id": "fokker-gesprekken",
   "judul": "Maleisch-Nederlandsche Gesprekken",
   "penulis": "A.A. Fokker",
