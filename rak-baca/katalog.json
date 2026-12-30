@@ -1,5 +1,237 @@
 [
  {
+  "id": "toorn-babagai-tjoerito",
+  "judul": "Babagai-bagai Tjoeritö nan Dipitjajöi Oerang Melaijoe",
+  "penulis": "J.L. van der Toorn",
+  "tahun": 1879,
+  "bahasa": "Melayu",
+  "ket": "Cerita kepercayaan orang Minangkabau dalam bahasa Minangkabau dan Belanda. Dijilid bersama tiga tulisan lain Van der Toorn tentang keluarga, ungkapan, dan pesta adat.",
+  "sumber": "https://archive.org/details/BabagaiBagaiTjoerito",
+  "hak": [
+   {
+    "nama": "Johannes Ludovicus van der Toorn",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://archive.org/details/minangkabauschm00toorgoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/BabagaiBagaiTjoerito/Babagai-bagai%20Tjoerito.pdf",
+  "mb": 3.4
+ },
+ {
+  "id": "hasselt-talen-midden-sumatra",
+  "judul": "De Talen en Letterkunde van Midden-Sumatra",
+  "penulis": "A.L. van Hasselt; P.J. Veth (penyunting)",
+  "tahun": 1881,
+  "bahasa": "Belanda",
+  "ket": "Bahasa dan sastra Sumatra bagian tengah: aksara rencong, daftar kata, serta kaba, pantun, teka-teki, dan pepatah Minangkabau beserta terjemahan Belandanya.",
+  "sumber": "https://archive.org/details/middensumatradetalenenletterkunde",
+  "hak": [
+   {
+    "nama": "Arend Ludolf van Hasselt",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://en.wikipedia.org/wiki/Arend_Ludolf_van_Hasselt"
+   },
+   {
+    "nama": "Pieter Johannes Veth",
+    "peran": "penyunting",
+    "wafat": 1895,
+    "bukti": "https://en.wikipedia.org/wiki/Pieter_Johannes_Veth"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/middensumatradetalenenletterkunde/Midden-Sumatra%3B%20De%20Talen%20en%20Letterkunde.pdf",
+  "mb": 10.0
+ },
+ {
+  "id": "maxwell-shamanism-perak",
+  "judul": "Shamanism in Perak",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1883,
+  "bahasa": "Inggris",
+  "ket": "Kesaksian penulis tentang upacara pengobatan oleh pawang di Perak, dari pemanggilan roh sampai melepas balai ke sungai.",
+  "sumber": "https://archive.org/details/biostor-176155",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176155/biostor-176155.pdf",
+  "mb": 8.2
+ },
+ {
+  "id": "maxwell-perak-manuscripts",
+  "judul": "Notes on Two Perak Manuscripts",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1878,
+  "bahasa": "Inggris",
+  "ket": "Tulisan jurnal tentang dua naskah Melayu dari Perak, yaitu silsilah raja-raja dan Misa Melayu, dengan ringkasan isi dan kutipannya.",
+  "sumber": "https://archive.org/details/biostor-176441",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176441/biostor-176441.pdf",
+  "mb": 5.4
+ },
+ {
+  "id": "shellabear-malay-spelling",
+  "judul": "The Evolution of Malay Spelling",
+  "penulis": "W.G. Shellabear",
+  "tahun": 1901,
+  "bahasa": "Inggris",
+  "ket": "Kajian perubahan ejaan Jawi dari naskah abad ke-17 sampai awal abad ke-20, dengan contoh teks dan daftar kata Melayu berhuruf Jawi.",
+  "sumber": "https://archive.org/details/biostor-176245",
+  "hak": [
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penulis",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176245/biostor-176245.pdf",
+  "mb": 34.5
+ },
+ {
+  "id": "tuuk-maleische-handschriften",
+  "judul": "Kort verslag der Maleische handschriften, toebehoorende aan de Royal Asiatic Society te Londen",
+  "penulis": "H.N. van der Tuuk",
+  "tahun": 1866,
+  "bahasa": "Belanda",
+  "ket": "Daftar dan ringkasan naskah Melayu koleksi Raffles dan Farquhar di London, dengan banyak kutipan hikayat dan syair dalam huruf Jawi.",
+  "sumber": "https://archive.org/details/jstor-25735856",
+  "hak": [
+   {
+    "nama": "Herman Neubronner van der Tuuk",
+    "peran": "penulis",
+    "wafat": 1894,
+    "bukti": "https://en.wikipedia.org/wiki/Herman_Neubronner_van_der_Tuuk"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/jstor-25735856/25735856.pdf",
+  "mb": 3.8
+ },
+ {
+  "id": "klinkert-maleische-leesboeken",
+  "judul": "Iets over de Maleische school- en volksleesboeken",
+  "penulis": "H.C. Klinkert",
+  "tahun": 1866,
+  "bahasa": "Belanda",
+  "ket": "Tulisan jurnal yang menilai bahasa Melayu dalam buku sekolah dan bacaan rakyat terbitan pemerintah Hindia Belanda, dengan contoh kata dan kalimat.",
+  "sumber": "https://archive.org/details/jstor-25735831",
+  "hak": [
+   {
+    "nama": "Hillebrandus Cornelius Klinkert",
+    "peran": "penulis",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/jstor-25735831/25735831.pdf",
+  "mb": 1.9
+ },
+ {
+  "id": "juynboll-pandrecht",
+  "judul": "De hoofdregelen der Sjafi'itische leer van het pandrecht",
+  "penulis": "Th.W. Juynboll",
+  "tahun": 1893,
+  "bahasa": "Belanda",
+  "ket": "Disertasi hukum tentang aturan gadai (rahn) dalam mazhab Syafii, asal-usulnya, dan pengaruhnya di Hindia Belanda.",
+  "sumber": "https://archive.org/details/dehoofdregelend00juyngoog",
+  "hak": [
+   {
+    "nama": "Theodoor Willem Juynboll",
+    "peran": "penulis",
+    "wafat": 1948,
+    "bukti": "https://archive.org/details/delevietinrichte00juyn"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/dehoofdregelend00juyngoog/dehoofdregelend00juyngoog.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "keijzer-mohammedaansch-regt",
+  "judul": "Handboek voor het Mohammedaansch regt",
+  "penulis": "S. Keijzer; al-Firuzabadi (kitab asal)",
+  "tahun": 1853,
+  "bahasa": "Belanda",
+  "ket": "Buku pegangan fikih mazhab Syafii, disusun menurut kitab Abu Ishaq asy-Syirazi al-Firuzabadi. Mulai dari ibadah sampai jual beli, nikah, waris, dan peradilan.",
+  "sumber": "https://archive.org/details/handboekvoorhetm00keyz",
+  "hak": [
+   {
+    "nama": "Salomo Keyzer",
+    "peran": "penyusun dan penerjemah",
+    "wafat": 1868,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Keyzer%2c%20Salomo%2c%201823%2d1868"
+   },
+   {
+    "nama": "Abu Ishaq asy-Syirazi al-Firuzabadi",
+    "peran": "penulis kitab asal",
+    "wafat": 1083,
+    "bukti": "https://en.wikipedia.org/wiki/Abu_Ishaq_al-Shirazi"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/handboekvoorhetm00keyz/handboekvoorhetm00keyz.pdf",
+  "mb": 21.9
+ },
+ {
+  "id": "furness-folklore-borneo",
+  "judul": "Folk-lore in Borneo: A Sketch",
+  "penulis": "William Henry Furness 3rd",
+  "tahun": 1899,
+  "bahasa": "Inggris",
+  "ket": "Catatan singkat tentang cerita asal-usul dunia, kepercayaan, dan pantangan orang Kayan dan Dayak di Kalimantan, dengan beberapa foto.",
+  "sumber": "https://archive.org/details/folkloreinborneo00furniala",
+  "hak": [
+   {
+    "nama": "William Henry Furness 3rd",
+    "peran": "penulis",
+    "wafat": 1920,
+    "bukti": "https://archive.org/details/folkloreinborneo00furniala"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/folkloreinborneo00furniala/folkloreinborneo00furniala.pdf",
+  "mb": 1.7
+ },
+ {
   "id": "maxwell-malay-proverbs-1",
   "judul": "Malay Proverbs, bagian 1",
   "penulis": "W.E. Maxwell",

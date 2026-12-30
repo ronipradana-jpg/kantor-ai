@@ -89,3 +89,12 @@ Satu baris per calon: ID | judul | sebab.
 - kitbpadameniatk00richgoog | Kitab pada Meniatakan, kamus Prancis-Melayu (Léonce Richard, 1873) | tahun wafat penulis belum diperiksa
 - biostor-176536 | The Law and Customs of the Malays (Maxwell, 1884) | PDF 65 MB
 - biostor-176174 | English, Sulu, and Malay Vocabulary (1885) | tahun wafat T.H. Haynes belum diperiksa
+- india.history.resource.71131 | Inleiding tot de kennis van den Islam (G.K. Niemann, 1861) | pindaian baik, tetapi tahun wafat Niemann tidak ketemu di halaman yang dibuka
+- betreffende-de-godsdienstige-verschijnselen-ter-sumatras-westkust, betreffendedegodsdienstigeverschijnselentersumatraswestkust | Rapport Godsdienstige Verschijnselen (Van Ronkel, 1916) | Van Ronkel w. 1954 (terbukti), tetapi memuat surat D.A. Rinkes yang tahun wafatnya belum dibuktikan dan seruan perang tahun 1912 tanpa nama penulis
+- minangkabau-overzicht-van-land-geschiedenis-en-volk, minangkabau--overzichtvanlandgeschiedenisenvolk | Minangkabau (M. Joustra, 1923) | M. Joustra w. 1926 (terbukti), tetapi peta oleh G.M. Joustra dan foto Oudheidkundige Dienst belum diperiksa
+- minangkabausche-oendang-oendang-d-or.-502_20240320 | Oendang-oendang Minangkabau Or. 502 | salinan tangan yang tidak lengkap, penyalin tidak diketahui, ada catatan modern
+- jr-sunda | Indjil Johannes dan Kitab Rum, Sunda (1891) | hanya potongan, tanpa halaman judul
+- jstor-25735915 | Het criterium voor geschriften in de Maleische taal (N. Graafland, 1868) | tahun wafat penulis belum diperiksa
+- biostor-176296 | Hikayat Saif-al-Yezan (Hose, 1911) | PDF 103 MB
+- biostor-176307, biostor-176487 | Mantra Gajah (W. George Maxwell) | tahun wafat W. George Maxwell belum diperiksa (jangan tertukar dengan W.E. Maxwell, w. 1897)
+- hikayat-nabi-jusuf | Hikayat Nabi Jusuf (J.P. Mead, 1914) | tahun wafat Mead belum diperiksa
