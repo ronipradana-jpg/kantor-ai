@@ -2,7 +2,7 @@
 
 Ambil dari atas. Coret (~~seperti ini~~) setelah dipakai. Setiap ide punya alur yang berbeda.
 
-1. The Shadow Game — pagi hari bayangan Tio panjang sekali, siang jadi pendek. Kenapa? Matahari pindah tempat di langit.
+1. ~~The Shadow Game — pagi hari bayangan Tio panjang sekali, siang jadi pendek. Kenapa? Matahari pindah tempat di langit.~~
 2. One Mango, Three Friends — satu mangga, tiga teman. Nauli membaginya sama besar.
 3. What Made That Sound? — tebak suara: krik-krik, kok-kok, tik-tik hujan. Mendengar baik-baik.
 4. The Slow, Slow Snail — Tio ingin siput cepat; akhirnya ia ikut berjalan pelan dan melihat banyak hal kecil.
