@@ -84,3 +84,8 @@ Satu baris per calon: ID | judul | sebab.
 - 11009541bsb | Menangkabausch-Maleische Zamenspraken (Si Daoed Radja Medan, 1872) | tahun wafat penulis belum diperiksa
 - overtarikoeratt00steigoog | Over Tarik oerat tidor (L. Steiner, 1901) | membahas menekan urat leher sampai pingsan, berbahaya bila ditiru
 - wasiyatyanglamay11klin, wasiyatyanglamay22klin, wasiyatyanglamay33klin, kitabsoetjiharto00cool, afu7948.0001.001.umich.edu, englishmalaydict00shelrich | Klinkert, Coolsma, Mayer, Shellabear | PDF di atas 40 MB
+- biostor-283489 | Raja Haji (W.E. Maxwell, 1890) | memuat terjemahan oleh Mrs. Isemonger, tahun wafatnya belum terbukti
+- biostor-176471 | Aturan Sungei Ujong (R.N. Bland, 1895) | tahun wafat Bland dan Haji Bakar belum diperiksa; isinya berbahasa Inggris
+- kitbpadameniatk00richgoog | Kitab pada Meniatakan, kamus Prancis-Melayu (Léonce Richard, 1873) | tahun wafat penulis belum diperiksa
+- biostor-176536 | The Law and Customs of the Malays (Maxwell, 1884) | PDF 65 MB
+- biostor-176174 | English, Sulu, and Malay Vocabulary (1885) | tahun wafat T.H. Haynes belum diperiksa

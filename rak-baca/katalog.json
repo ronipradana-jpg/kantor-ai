@@ -1,5 +1,250 @@
 [
  {
+  "id": "maxwell-malay-proverbs-1",
+  "judul": "Malay Proverbs, bagian 1",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1878,
+  "bahasa": "Melayu",
+  "ket": "Enam puluh peribahasa Melayu pertama yang dikumpulkan Maxwell, dengan arti dan penjelasan bahasa Inggris serta pengantar.",
+  "sumber": "https://archive.org/details/biostor-283351",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-283351/biostor-283351.pdf",
+  "mb": 8.3
+ },
+ {
+  "id": "maxwell-malay-proverbs-2",
+  "judul": "Malay Proverbs, bagian 2",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1878,
+  "bahasa": "Melayu",
+  "ket": "Lanjutan kumpulan peribahasa Melayu, nomor 61 sampai 197, dengan arti dan penjelasan bahasa Inggris.",
+  "sumber": "https://archive.org/details/biostor-176438",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176438/biostor-176438.pdf",
+  "mb": 11.4
+ },
+ {
+  "id": "maxwell-malay-proverbs-3",
+  "judul": "Malay Proverbs, bagian 3",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1879,
+  "bahasa": "Melayu",
+  "ket": "Lanjutan kumpulan peribahasa Melayu, mulai nomor 198, dengan arti dan penjelasan bahasa Inggris. Ditutup dengan ulasan tentang peribahasa.",
+  "sumber": "https://archive.org/details/biostor-176445",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176445/biostor-176445.pdf",
+  "mb": 15.3
+ },
+ {
+  "id": "maxwell-malay-proverbs-4",
+  "judul": "Malay Proverbs, bagian 4",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1883,
+  "bahasa": "Melayu",
+  "ket": "Peribahasa Melayu yang diambil dari kumpulan Favre dan Klinkert, tersusun menurut abjad, dalam huruf Jawi dan Latin dengan arti bahasa Inggris.",
+  "sumber": "https://archive.org/details/biostor-176149",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   },
+   {
+    "nama": "H.C. Klinkert",
+    "peran": "pengumpul sebagian peribahasa",
+    "wafat": 1913,
+    "bukti": "https://en.wikipedia.org/wiki/H._C._Klinkert"
+   },
+   {
+    "nama": "Pierre-Étienne-Lazare Favre",
+    "peran": "pengumpul sebagian peribahasa",
+    "wafat": 1887,
+    "bukti": "https://whowaswho-indology.info/1905/favre-pierre-etienne-lazare/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176149/biostor-176149.pdf",
+  "mb": 17.4
+ },
+ {
+  "id": "maxwell-malay-slavery-law",
+  "judul": "The Law Relating to Slavery among the Malays",
+  "penulis": "W.E. Maxwell (penyusun dan penerjemah)",
+  "tahun": 1890,
+  "bahasa": "Melayu",
+  "ket": "Petikan undang-undang Melayu lama dari Perak tentang hamba dan orang berutang, dalam huruf Jawi, Latin, dan terjemahan Inggris, ditambah petikan hukum Johor.",
+  "sumber": "https://archive.org/details/biostor-283491",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.royalasiaticarchives.org/index.php/maxwell-william-edward-1846-1897"
+   },
+   {
+    "nama": "Penerjemah petikan hukum Johor, tidak disebut di buku",
+    "peran": "penerjemah",
+    "dasar": "anonim",
+    "terbit": 1855,
+    "bukti": "https://archive.org/details/biostor-283491"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-283491/biostor-283491.pdf",
+  "mb": 26.1
+ },
+ {
+  "id": "shellabear-oldest-malay-mss",
+  "judul": "An Account of Some of the Oldest Malay MSS. Now Extant",
+  "penulis": "W.G. Shellabear",
+  "tahun": 1898,
+  "bahasa": "Melayu",
+  "ket": "Naskah Melayu tua, termasuk surat raja Aceh kepada Raja James I dan petikan Hikayat Sri Rama. Teks Jawi dan Latin; surat-suratnya disertai terjemahan Inggris.",
+  "sumber": "https://archive.org/details/biostor-176520",
+  "hak": [
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penulis",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176520/biostor-176520.pdf",
+  "mb": 20.2
+ },
+ {
+  "id": "shellabear-baba-malay",
+  "judul": "Baba Malay: An Introduction to the Language of the Straits-born Chinese",
+  "penulis": "W.G. Shellabear",
+  "tahun": 1913,
+  "bahasa": "Inggris",
+  "ket": "Tulisan pendek tentang bahasa Melayu orang Tionghoa peranakan di Selat Malaka, dengan daftar kata Baba, Tionghoa, Melayu, dan Inggris.",
+  "sumber": "https://archive.org/details/biostor-176254",
+  "hak": [
+   {
+    "nama": "William Girdlestone Shellabear",
+    "peran": "penulis",
+    "wafat": 1947,
+    "bukti": "https://en.wikipedia.org/wiki/William_Shellabear"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/biostor-176254/biostor-176254.pdf",
+  "mb": 5.9
+ },
+ {
+  "id": "fokker-malay-phonetics",
+  "judul": "Malay Phonetics",
+  "penulis": "A.A. Fokker",
+  "tahun": 1895,
+  "bahasa": "Inggris",
+  "ket": "Disertasi di Leiden tentang bunyi bahasa Melayu: konsonan, vokal, dan tekanan kata, dengan contoh kata Melayu.",
+  "sumber": "https://archive.org/details/cu31924084672934",
+  "hak": [
+   {
+    "nama": "Abraham Anthony Fokker",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Fokker%2c%20Abraham%20Anthony%2c%201862%2d1927"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/cu31924084672934/cu31924084672934.pdf",
+  "mb": 2.1
+ },
+ {
+  "id": "veth-het-paard",
+  "judul": "Het paard onder de volken van het Maleische ras",
+  "penulis": "P.J. Veth; Jan Veth (gambar)",
+  "tahun": 1894,
+  "bahasa": "Belanda",
+  "ket": "Kajian tentang kuda di Nusantara: nama dan jenisnya, cerita kuda ajaib, kepercayaan orang, perawatan, pacuan, dan pemakaiannya dalam perang.",
+  "sumber": "https://archive.org/details/hetpaardonderde01vethgoog",
+  "hak": [
+   {
+    "nama": "Pieter Johannes Veth",
+    "peran": "penulis",
+    "wafat": 1895,
+    "bukti": "https://en.wikipedia.org/wiki/Pieter_Johannes_Veth"
+   },
+   {
+    "nama": "Jan Veth",
+    "peran": "ilustrator",
+    "wafat": 1925,
+    "bukti": "https://en.wikipedia.org/wiki/Jan_Veth"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-30",
+  "berkas": "https://archive.org/cors/hetpaardonderde01vethgoog/hetpaardonderde01vethgoog.pdf",
+  "mb": 2.4
+ },
+ {
+  "id": "couperus-de-stille-kracht",
+  "judul": "De stille kracht",
+  "penulis": "Louis Couperus",
+  "tahun": 1900,
+  "bahasa": "Belanda",
+  "ket": "Roman tentang residen Van Oudijck di Jawa, yang keluarga dan kuasanya goyah oleh hal-hal gaib yang tidak dapat ia jelaskan.",
+  "sumber": "https://www.gutenberg.org/ebooks/67219",
+  "hak": [
+   {
+    "nama": "Louis Couperus",
+    "peran": "penulis",
+    "wafat": 1923,
+    "bukti": "https://dbnl.org/tekst/bork001nede01_01/bork001nede01_01_0300.php"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-30",
+  "kata": 71800,
+  "bab": 33
+ },
+ {
   "id": "klinkert-conversatie-boek",
   "judul": "Conversatie-boek voor het Maleisch",
   "penulis": "H.C. Klinkert",
