@@ -105,3 +105,14 @@ Satu baris per calon: ID | judul | sebab.
 - sabilal_muhtadin, malay-islamic-books, pdf-20_202610 | Sabilal Muhtadin, kumpulan buku Hamka, Hikayat Raja Banjar | PDF di atas 40 MB, atau (Hamka) hak cipta belum dipastikan habis
 - batakschevertel00tuukgoog | Bataksche Vertellingen (C.M. Pleyte, 1894) | Pleyte w. 1917 (terbukti), tetapi beberapa cerita diambil dari tulisan Westenberg dan De Haan, tahun wafatnya belum terbukti
 - rottineeschholl00jonkgoog | Rottineesch-Hollandsch Woordenboek (Jonker, 1908) | Jonker w. 1919 (terbukti), tetapi kata pengantar menyebut dua guru dari Kupang dan Babau berperan besar dalam penyusunan; tahun wafatnya belum terbukti
+- hikajat-tanah-hindia, enambelas-tjeritera-pada-menjatakan-hikajat-tanah-hindia, hikajattanahhindia | Enambelas Tjeritera pada Menjatakan Hikajat Tanah Hindia (G.J.F. Biegman, 1894) | pindaian bagus dan utuh, tetapi tahun wafat Gerard Jacobus Frederik Biegman (lahir Leiden 1856) tidak ketemu di Open Archieven; layak dicoba lagi
+- Kitab_Riwajat_Kepoelauan_Hindia-Timoer_Dikarang_Oleh_L._Van_Rijckevorsel_Directeur_Pada_Normaalschoo | Kitab Riwajat Kepoelauan Hindia-Timoer (1929) | Van Rijckevorsel w. 1955 (terbukti), tetapi penerjemahnya J. Soejana, S. Sadiran dan para pembantunya belum terbukti tahun wafatnya
+- lexilogusofengli00malarich | A Lexilogus of the English, Malay, and Chinese Languages (1841) | kata pengantar menyebut Mr North sebagai penyusun bagian Melayu, tahun wafatnya belum terbukti (S.R. Brown w. 1880 dan D. Abeel w. 1846, terbukti)
+- biostor-176465 | The History of Perak from Native Sources, bagian 2 (Maxwell, 1884) | terjemahan naskah Raja Haji Yahya dari Belanja, tahun wafatnya belum terbukti
+- seratmitraninga00wintgoog, seratmitraninga01wintgoog, seratmitraninga02wintgoog, seratmitraninga03wintgoog, seratmitraninga04wintgoog | Serat Mitraning among Tani (K.F. Holle, terj. F.L. Winter) | tahun wafat F.L. Winter belum terbukti
+- brievenoverdenis00poen | Brieven over den Islam uit de binnenlanden van Java (C. Poensen, 1886) | ada akta wafat Carel Poensen, 82 tahun, Den Haag 1919, tetapi belum terbukti orang yang sama
+- TjindoerMato | Tjindoer Mato (1886) | tidak ada PDF di Internet Archive
+- ZLM1906_DBS_HS | Malay (1906) Job-Malachi | salah katalog, nama berkasnya menunjukkan bahasa Igbo
+- ZLMKEA_DBS_HS | Malay (1893) Luke | sudah ada di rak (klinkert-perboewatan-rasoel)
+- kitab-penanggam-bahasa-jawi-melayu | Kitab Penanggam Bahasa (Sayyid Muhammad bin Uthman, 1936) | diterbitkan ulang Dewan Bahasa dan Pustaka 1995; tahun wafat penulis belum diperiksa
+- biostor-283343 | Hikayat Seri Rama (Maxwell dan Winstedt, 1910) | tahun wafat R.O. Winstedt belum diperiksa

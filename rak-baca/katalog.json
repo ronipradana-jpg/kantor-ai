@@ -1,5 +1,240 @@
 [
  {
+  "id": "puji-pujian-zabur-daud-1836",
+  "judul": "Puji-pujian dan Segala Zabur Daud",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1836,
+  "bahasa": "Melayu",
+  "ket": "Terjemahan Melayu beraksara Jawi dari kitab Mazmur beserta doa pagi dan petang gereja Anglikan. Dicetak di Mission Press, Pulau Pinang.",
+  "sumber": "https://archive.org/details/Pujipujiandansegalazabur",
+  "hak": [
+   {
+    "nama": "Penerjemah tidak disebut di buku",
+    "peran": "penerjemah",
+    "dasar": "anonim",
+    "terbit": 1836,
+    "bukti": "https://archive.org/details/Pujipujiandansegalazabur"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/Pujipujiandansegalazabur/Pujipujiandansegalazabur.pdf",
+  "mb": 11.6
+ },
+ {
+  "id": "maxwell-malay-chiri",
+  "judul": "An Account of the Malay \"Chiri\", a Sanskrit Formula",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1881,
+  "bahasa": "Inggris",
+  "ket": "Teks Chiri, bacaan pelantikan pembesar Melayu di Perak dan Brunei, dalam huruf Jawi dan Latin beserta pembahasannya.",
+  "sumber": "https://archive.org/details/accountofmalaych00maxwrich",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "Penulis naskah Chiri tidak disebut",
+    "peran": "penulis naskah asal",
+    "dasar": "anonim",
+    "terbit": 1881,
+    "bukti": "https://archive.org/details/accountofmalaych00maxwrich"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/accountofmalaych00maxwrich/accountofmalaych00maxwrich.pdf",
+  "mb": 2.0
+ },
+ {
+  "id": "maxwell-history-of-perak",
+  "judul": "The History of Perak from Native Sources",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1882,
+  "bahasa": "Inggris",
+  "ket": "Sejarah raja-raja Perak yang diterjemahkan dari naskah Melayu, antara lain Marong Mahawangsa dan silsilah raja. Tulisan jurnal, 24 halaman.",
+  "sumber": "https://archive.org/details/biostor-176460",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "Penulis naskah Melayu asli tidak disebut",
+    "peran": "penulis naskah asal",
+    "dasar": "anonim",
+    "terbit": 1882,
+    "bukti": "https://archive.org/details/biostor-176460"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/biostor-176460/biostor-176460.pdf",
+  "mb": 11.6
+ },
+ {
+  "id": "maxwell-folklore-malays",
+  "judul": "The Folklore of the Malays",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1881,
+  "bahasa": "Inggris",
+  "ket": "Kepercayaan rakyat Melayu tentang burung, binatang, dan gejala alam. Tulisan jurnal, 19 halaman.",
+  "sumber": "https://archive.org/details/biostor-176453",
+  "hak": [
+   {
+    "nama": "William Edward Maxwell",
+    "peran": "penulis dan penerjemah",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/biostor-176453/biostor-176453.pdf",
+  "mb": 9.1
+ },
+ {
+  "id": "swettenham-about-perak",
+  "judul": "About Perak",
+  "penulis": "Frank Swettenham",
+  "tahun": 1893,
+  "bahasa": "Inggris",
+  "ket": "Keterangan tentang negeri Perak pada akhir abad ke-19: letak dan sejarahnya, pemerintahan residen, dan perkembangannya.",
+  "sumber": "https://archive.org/details/cu31924023141306",
+  "hak": [
+   {
+    "nama": "Frank Athelstane Swettenham",
+    "peran": "penulis",
+    "wafat": 1946,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/cu31924023141306/cu31924023141306.pdf",
+  "mb": 2.8
+ },
+ {
+  "id": "clifford-since-the-beginning",
+  "judul": "Since the Beginning: A Tale of an Eastern Land",
+  "penulis": "Hugh Clifford",
+  "tahun": 1898,
+  "bahasa": "Inggris",
+  "ket": "Novel berlatar Semenanjung Melayu tentang orang Inggris dan orang Melayu di sebuah negeri di tepi sungai.",
+  "sumber": "https://archive.org/details/cu31924023396199",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/cu31924023396199/cu31924023396199.pdf",
+  "mb": 5.4
+ },
+ {
+  "id": "melati-van-java-slaaf-tot-vorst",
+  "judul": "Van Slaaf tot Vorst: Historisch romantische schets uit de geschiedenis van Java",
+  "penulis": "Melati van Java",
+  "tahun": 1887,
+  "bahasa": "Belanda",
+  "ket": "Roman sejarah tentang Untung Surapati, budak yang melawan Kompeni lalu menjadi penguasa di Pasuruan.",
+  "sumber": "https://www.gutenberg.org/ebooks/66167",
+  "hak": [
+   {
+    "nama": "Melati van Java",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-31",
+  "kata": 121866,
+  "bab": 43
+ },
+ {
+  "id": "douwes-dekker-siman-den-javaan",
+  "judul": "Het boek van Siman den Javaan",
+  "penulis": "E.F.E. Douwes Dekker",
+  "tahun": 1908,
+  "bahasa": "Belanda",
+  "ket": "Novel tentang Siman, petani Jawa di tanah partikelir, dan beratnya pungutan padi serta kerja paksa. Tabel dan catatan artinya tidak ikut dimuat.",
+  "sumber": "https://www.gutenberg.org/ebooks/45017",
+  "hak": [
+   {
+    "nama": "Ernest François Eugène Douwes Dekker",
+    "peran": "penulis",
+    "wafat": 1950,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-31",
+  "kata": 91107,
+  "bab": 24
+ },
+ {
+  "id": "daum-goena-goena",
+  "judul": "Goena-Goena: Oorspronkelijke roman",
+  "penulis": "P.A. Daum (Maurits)",
+  "tahun": 1889,
+  "bahasa": "Belanda",
+  "ket": "Novel tentang notaris Bronkhorst di sebuah kota kecil di Jawa, janda muda bernama Betsy, dan kepercayaan pada guna-guna.",
+  "sumber": "https://www.gutenberg.org/ebooks/66666",
+  "hak": [
+   {
+    "nama": "Paul Adriaan Daum (Maurits)",
+    "peran": "penulis",
+    "wafat": 1898,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-31",
+  "kata": 68977,
+  "bab": 15
+ },
+ {
+  "id": "scheltema-monumental-java",
+  "judul": "Monumental Java",
+  "penulis": "J.F. Scheltema",
+  "tahun": 1912,
+  "bahasa": "Inggris",
+  "ket": "Perjalanan melihat candi-candi Jawa: Dieng, Prambanan, Jawa Timur, dan Borobudur, beserta sejarah dan keadaannya waktu itu. Gambar dan catatan kakinya tidak ikut dimuat.",
+  "sumber": "https://www.gutenberg.org/ebooks/42405",
+  "hak": [
+   {
+    "nama": "Johann Friedrich Scheltema",
+    "peran": "penulis dan pembuat gambar",
+    "wafat": 1922,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-31",
+  "kata": 67031,
+  "bab": 11
+ },
+ {
   "id": "haeckel-aus-insulinde",
   "judul": "Aus Insulinde: Malayische Reisebriefe",
   "penulis": "Ernst Haeckel",
