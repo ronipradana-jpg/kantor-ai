@@ -98,3 +98,10 @@ Satu baris per calon: ID | judul | sebab.
 - biostor-176296 | Hikayat Saif-al-Yezan (Hose, 1911) | PDF 103 MB
 - biostor-176307, biostor-176487 | Mantra Gajah (W. George Maxwell) | tahun wafat W. George Maxwell belum diperiksa (jangan tertukar dengan W.E. Maxwell, w. 1897)
 - hikayat-nabi-jusuf | Hikayat Nabi Jusuf (J.P. Mead, 1914) | tahun wafat Mead belum diperiksa
+- SabilAlMuhtadin, sabilalmuhtadinjuzuk2, sabil-al-muhtadin-juzuk-1, sabil-al-muhtadin, 2_20240921_20240921_2255 | Sabilal Muhtadin (Muhammad Arsyad al-Banjari) | penulis w. 1812 (terbukti), tetapi ini cetakan modern Bin Halabi, Pattani; hak atas sampul dan perwajahannya belum pasti habis. Boleh bila ada cetakan lama
+- bughyahtullab, MunyahAlMusolli | Bughyah al-Thullab 1-2, Munyah al-Musolli (Daud al-Fatani) | cetakan modern Bin Halabi (Munyah disusun ulang tahun 1427 H/2006); tahun wafat penulis belum sempat dibuktikan
+- HidayahAlSalikin, SulamAlMubtadi, AlDurrAlNafis, AlDurrAlThamin | Abdul Samad al-Palimbani, Daud al-Fatani, Muhammad Nafis al-Banjari | cetakan modern Bin Halabi, memuat penutup oleh korektor bernama yang tahun wafatnya belum terbukti
+- KifayahAlMuhtaj | Kifayah al-Muhtaj (Daud al-Fatani) | cetakan modern, ada kisah di tepi halaman tanpa nama penyusun dan penutup oleh korektor yang tahun wafatnya belum terbukti
+- sabilal_muhtadin, malay-islamic-books, pdf-20_202610 | Sabilal Muhtadin, kumpulan buku Hamka, Hikayat Raja Banjar | PDF di atas 40 MB, atau (Hamka) hak cipta belum dipastikan habis
+- batakschevertel00tuukgoog | Bataksche Vertellingen (C.M. Pleyte, 1894) | Pleyte w. 1917 (terbukti), tetapi beberapa cerita diambil dari tulisan Westenberg dan De Haan, tahun wafatnya belum terbukti
+- rottineeschholl00jonkgoog | Rottineesch-Hollandsch Woordenboek (Jonker, 1908) | Jonker w. 1919 (terbukti), tetapi kata pengantar menyebut dua guru dari Kupang dan Babau berperan besar dalam penyusunan; tahun wafatnya belum terbukti

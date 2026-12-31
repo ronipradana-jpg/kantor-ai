@@ -1,5 +1,27 @@
 [
  {
+  "id": "haeckel-aus-insulinde",
+  "judul": "Aus Insulinde: Malayische Reisebriefe",
+  "penulis": "Ernst Haeckel",
+  "tahun": 1901,
+  "bahasa": "Jerman",
+  "ket": "Catatan perjalanan ahli hewan Jerman ke Singapura, Jawa, dan Sumatra: Kebun Raya Bogor, Cibodas, Garut, Yogyakarta, dan Padang, dengan gambar dan foto.",
+  "sumber": "https://archive.org/details/insulindemalayisc00haec",
+  "hak": [
+   {
+    "nama": "Ernst Haeckel",
+    "peran": "penulis",
+    "wafat": 1919,
+    "bukti": "https://archive.org/details/insulindemalayisc00haec"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/insulindemalayisc00haec/insulindemalayisc00haec.pdf",
+  "mb": 21.6
+ },
+ {
   "id": "toorn-babagai-tjoerito",
   "judul": "Babagai-bagai Tjoeritö nan Dipitjajöi Oerang Melaijoe",
   "penulis": "J.L. van der Toorn",
