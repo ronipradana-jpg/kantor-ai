@@ -116,3 +116,10 @@ Satu baris per calon: ID | judul | sebab.
 - ZLMKEA_DBS_HS | Malay (1893) Luke | sudah ada di rak (klinkert-perboewatan-rasoel)
 - kitab-penanggam-bahasa-jawi-melayu | Kitab Penanggam Bahasa (Sayyid Muhammad bin Uthman, 1936) | diterbitkan ulang Dewan Bahasa dan Pustaka 1995; tahun wafat penulis belum diperiksa
 - biostor-283343 | Hikayat Seri Rama (Maxwell dan Winstedt, 1910) | tahun wafat R.O. Winstedt belum diperiksa
+- india.history.resource.18536 | Dictionnaire français et malais (P. Boze, 1825) | tahun wafat penulis belum diperiksa
+- vocabulariefran00bouguoft | Vocabulaire français-malais (Ch. Bougourd, 1856) | tahun wafat penulis tidak ketemu di Wikipedia Indonesia
+- 10572424bsb | An Attempt to Elucidate the Principles of Malayan Orthography (W. Robinson, 1823) | pindaian baik (berkas _text 12,7 MB), tetapi tahun wafat penulis belum diperiksa; layak dicoba lagi
+- warnoboso00padm | Warnoboso (Padmasusastra, 1922) | pindaian baik, beraksara Jawa, tetapi tahun wafat penulis tidak ketemu di halaman yang dibuka; layak dicoba lagi
+- jstor-25735913 | Een kort woord naar aanleiding van Klinkert (J.G.F. Riedel, 1868) | tulisan jurnal yang sangat tipis; tahun wafat penulis belum diperiksa
+- bim_eighteenth-century_a-dictionary-english-and_bowrey-thomas_1701, malaiischemarchen, thenewtestamenti00unse_2, paganracesofmal01skea, paganracesofmal02skea | Bowrey, Hambruch, Perjanjian Baru Jawa, Skeat dan Blagden | PDF di atas 40 MB
+- Boekoepeladjaranboewatanak, boe334000, Boekoepeladjaranboewatanak-anakbergoenaakenmengenalletterOlanda | Boekoe Peladjaran (1880) | judul dan tahunnya sama dengan yang sudah ada di rak (boe500)

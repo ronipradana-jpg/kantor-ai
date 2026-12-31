@@ -1,5 +1,247 @@
 [
  {
+  "id": "benson-maxwell-malay-conquests",
+  "judul": "Our Malay Conquests",
+  "penulis": "P. Benson Maxwell",
+  "tahun": 1878,
+  "bahasa": "Inggris",
+  "ket": "Kritik mantan hakim ketua Negeri-negeri Selat terhadap campur tangan Inggris di Perak, Selangor, dan Sungai Ujong.",
+  "sumber": "https://archive.org/details/india.history.resource.86924",
+  "hak": [
+   {
+    "nama": "Peter Benson Maxwell",
+    "peran": "penulis",
+    "wafat": 1893,
+    "bukti": "https://en.wikipedia.org/wiki/Peter_Benson_Maxwell"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/india.history.resource.86924/86924.pdf",
+  "mb": 5.5
+ },
+ {
+  "id": "clifford-in-a-corner-of-asia",
+  "judul": "In a Corner of Asia: Tales and Impressions of the Malay Peninsula",
+  "penulis": "Hugh Clifford",
+  "tahun": 1899,
+  "bahasa": "Inggris",
+  "ket": "Delapan kisah dan catatan tentang orang dan kejadian di Semenanjung Melayu pada akhir abad ke-19.",
+  "sumber": "https://archive.org/details/39020024847074-inacornerofasia",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   },
+   {
+    "nama": "Edward Garnett (tertulis E. G.)",
+    "peran": "penulis kata pengantar seri",
+    "wafat": 1937,
+    "bukti": "https://en.wikipedia.org/wiki/Edward_Garnett"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/39020024847074-inacornerofasia/HighRes_39020024847074.pdf",
+  "mb": 12.0
+ },
+ {
+  "id": "clifford-further-india",
+  "judul": "Further India: The Story of Exploration in Burma, Malaya, Siam and Indo-China",
+  "penulis": "Hugh Clifford; J.G. Bartholomew (peta)",
+  "tahun": 1904,
+  "bahasa": "Inggris",
+  "ket": "Sejarah penjelajahan Asia Tenggara daratan dan Semenanjung Melayu, dari zaman kuno sampai abad ke-19.",
+  "sumber": "https://archive.org/details/furtherindiabei00clifgoog",
+  "hak": [
+   {
+    "nama": "Hugh Clifford",
+    "peran": "penulis",
+    "wafat": 1941,
+    "bukti": "https://en.wikipedia.org/wiki/Hugh_Clifford_(colonial_administrator)"
+   },
+   {
+    "nama": "J.G. Bartholomew",
+    "peran": "pembuat peta",
+    "wafat": 1920,
+    "bukti": "https://en.wikipedia.org/wiki/John_George_Bartholomew"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/furtherindiabei00clifgoog/furtherindiabei00clifgoog.pdf",
+  "mb": 8.7
+ },
+ {
+  "id": "newbold-straits-malacca-2",
+  "judul": "Political and Statistical Account of the British Settlements in the Straits of Malacca, jilid 2",
+  "penulis": "T.J. Newbold",
+  "tahun": 1839,
+  "bahasa": "Inggris",
+  "ket": "Uraian tentang negeri-negeri Melayu di Semenanjung, adat, undang-undang, bahasa, dan sastranya, dengan lampiran naskah perjanjian.",
+  "sumber": "https://archive.org/details/politicalandsta02newbgoog",
+  "hak": [
+   {
+    "nama": "Thomas John Newbold",
+    "peran": "penulis",
+    "wafat": 1850,
+    "bukti": "https://en.wikipedia.org/wiki/Thomas_John_Newbold"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/politicalandsta02newbgoog/politicalandsta02newbgoog.pdf",
+  "mb": 9.5
+ },
+ {
+  "id": "newbold-straits-malacca-1",
+  "judul": "Political and Statistical Account of the British Settlements in the Straits of Malacca, jilid 1",
+  "penulis": "T.J. Newbold",
+  "tahun": 1839,
+  "bahasa": "Inggris",
+  "ket": "Laporan tentang Pulau Pinang, Melaka, dan Singapura: pemerintahan, penduduk, hasil bumi, dan perdagangannya.",
+  "sumber": "https://archive.org/details/politicalandsta03newbgoog",
+  "hak": [
+   {
+    "nama": "Thomas John Newbold",
+    "peran": "penulis",
+    "wafat": 1850,
+    "bukti": "https://en.wikipedia.org/wiki/Thomas_John_Newbold"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/politicalandsta03newbgoog/politicalandsta03newbgoog.pdf",
+  "mb": 10.8
+ },
+ {
+  "id": "serat-katuranggan-kucing-1871",
+  "judul": "Serat Katuranggan Kucing",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1871,
+  "bahasa": "Jawa",
+  "ket": "Buku tipis beraksara Jawa tentang ciri-ciri kucing dan pertanda baik atau buruknya menurut kepercayaan Jawa. Dicetak di Semarang.",
+  "sumber": "https://archive.org/details/serat-katuranggan-kucing",
+  "hak": [
+   {
+    "nama": "Penulis tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1871,
+    "bukti": "https://archive.org/details/serat-katuranggan-kucing"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/serat-katuranggan-kucing/Serat%20Katuranggan%20Kucing%20%281871%29.pdf",
+  "mb": 0.7
+ },
+ {
+  "id": "javaansch-rekenboek-1875",
+  "judul": "Javaansch Rekenboek over den Regel van Drieën",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1875,
+  "bahasa": "Jawa",
+  "ket": "Buku pelajaran berhitung perbandingan (aturan tiga) dalam bahasa dan aksara Jawa, terbitan pemerintah Hindia Belanda. Cetakan ketiga, Semarang.",
+  "sumber": "https://archive.org/details/javaanschrekenb00unkngoog",
+  "hak": [
+   {
+    "nama": "Penulis tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1875,
+    "bukti": "https://archive.org/details/javaanschrekenb00unkngoog"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/javaanschrekenb00unkngoog/javaanschrekenb00unkngoog.pdf",
+  "mb": 3.8
+ },
+ {
+  "id": "gericke-perjanjian-lama-jawa-1",
+  "judul": "De Boeken des Ouden Verbonds in de Javaansche taal, jilid 1",
+  "penulis": "J.F.C. Gericke (penerjemah); T. Roorda (penyunting)",
+  "tahun": 1854,
+  "bahasa": "Jawa",
+  "ket": "Perjanjian Lama dalam bahasa Jawa beraksara Jawa, dari Kitab Kejadian sampai Hakim-hakim. Dicetak di Den Haag.",
+  "sumber": "https://archive.org/details/deboekendesoude00roorgoog",
+  "hak": [
+   {
+    "nama": "J.F.C. Gericke",
+    "peran": "penerjemah",
+    "wafat": 1857,
+    "bukti": "https://id.wikipedia.org/wiki/J.F.C._Gericke"
+   },
+   {
+    "nama": "Taco Roorda",
+    "peran": "penyunting",
+    "wafat": 1874,
+    "bukti": "https://albumacademicum.uva.nl/en/id/id001475"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/deboekendesoude00roorgoog/deboekendesoude00roorgoog.pdf",
+  "mb": 33.3
+ },
+ {
+  "id": "grammar-rules-malayo-1798",
+  "judul": "Grammar Rules for the Attainment of the Malayo Language",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1798,
+  "bahasa": "Inggris",
+  "ket": "Aturan ringkas tata bahasa Melayu untuk penutur Inggris, dengan daftar kata Inggris-Melayu dan contoh percakapan. Dicetak di Kalkuta.",
+  "sumber": "https://archive.org/details/10572427bsb",
+  "hak": [
+   {
+    "nama": "Penulis tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1798,
+    "bukti": "https://archive.org/details/10572427bsb"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/10572427bsb/10572427bsb_text.pdf",
+  "mb": 2.1
+ },
+ {
+  "id": "elkhawlu-idjadid-1814",
+  "judul": "Elkhawlu-lDjadid, ija itu Segala Surat Perdjandjian Baharuw",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1814,
+  "bahasa": "Melayu",
+  "ket": "Perjanjian Baru dalam bahasa Melayu berhuruf Latin dengan ejaan lama. Cetak ulang di Serampore, India, dari terbitan Amsterdam tahun 1731.",
+  "sumber": "https://archive.org/details/india.history.resource.73935",
+  "hak": [
+   {
+    "nama": "Penerjemah tidak disebut di buku",
+    "peran": "penerjemah",
+    "dasar": "anonim",
+    "terbit": 1814,
+    "bukti": "https://archive.org/details/india.history.resource.73935"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2026-12-31",
+  "berkas": "https://archive.org/cors/india.history.resource.73935/73935.pdf",
+  "mb": 31.3
+ },
+ {
   "id": "puji-pujian-zabur-daud-1836",
   "judul": "Puji-pujian dan Segala Zabur Daud",
   "penulis": "Tidak disebut di buku",
