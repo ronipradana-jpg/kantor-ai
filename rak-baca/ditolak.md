@@ -2,7 +2,6 @@
 
 Satu baris per calon: ID | judul | sebab.
 
-- hal-verjaring-dalam-perkara-civiel-dan-perkara-hoekoem-jang-terpake-boeat-orang- | Hal Verjaring (F. Wiggers, 1903) | tahun wafat penulis belum terbukti
 - kutara-agama-tr-djlantik-1918-ocr | Koetara Agama (1918) | tahun wafat Djlantik dan Schwartz belum terbukti
 - dari-tanah-hindia-berkeliling-boemi-1 | Dari Tanah Hindia Berkeliling Boemi (1904) | PDF 59 MB, dan tahun wafat W. van Gelder belum terbukti
 - 1922-tanah-air-m.-jamin-mohammad-yamin | Tanah Air (Muhammad Yamin) | wafat 1962, masih dilindungi
@@ -12,13 +11,10 @@ Satu baris per calon: ID | judul | sebab.
 - handleidingvoord00wilk, mekka01snou, b29350839_0001 | PDF di atas 40 MB
 - kewadjiban-dan-hak-hadji-a-salim | Kewadjiban dan Hak (1917) | Agus Salim wafat 1954, tetapi penulis kedua 'Abdoe'llah gelar Soetan Indera belum terbukti tahun wafatnya
 - akj9492.0001.001.umich.edu | Kamus Kecil (Sayid Usman, 1890) | pengantarnya menyebut nama lain untuk bagian bahasa Sunda, tahun wafatnya belum terbukti
-- hikayatsimiskin00unkngoog | Hikayat Si-Miskin (1897) | tahun wafat penyunting J.S.A. van Dissel belum terbukti
 - introductoryske00unkngoog | Papers on Malay Subjects: Law (Wilkinson, 1908) | dijilid dengan bagian 2, penulis bagian itu belum diperiksa
 - maktaradjardjao00marrgoog | Makôta Radja-Râdja (terj. Aristide Marre, 1878) | tahun wafat penulis asli, Bukhari dari Johor, tidak diketahui
 - biostor-176311 | Hikayat Sri Rama (Shellabear, 1917) | isinya hanya pengantar berbahasa Inggris, bukan teks hikayatnya
 - lestroisphasesdu00voll | Les trois phases du droit des gens (Van Vollenhoven, 1919) | terjemahan, nama penerjemahnya tidak disebut
-- HikajatSinbad, HikajatAladdin, Boengarampai | A.F. von de Wall dkk. | tahun wafat A.F. von de Wall belum terbukti (jangan tertukar dengan ayahnya, Hermann, w. 1873)
-- Saratoestjeritera | J.R.P.F. Gonggrijp (1869) | tahun wafat belum terbukti
 - Kitab_sariboe_pantoen | Dja Endar Moeda (1900) | tahun wafat belum terbukti
 - Roekoen, Boekoewet, AtoeranhakpoesakaorangTjinadanhalmengangkatanak, PeratoeranhoekoemanPolicie, Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie | Collard, D.E. van den Berg, J.W. Young, L.Th. Mayer | buku hukum bagus, tetapi tahun wafat penulisnya belum terbukti
 - KesahpelajaranAbdoellah, Kitabpengadjaranjangbergoena, kitabpembatjaanb00tiem | Brons Middel, Harmsen, Tiemersma/Albers | tahun wafat belum terbukti
@@ -36,7 +32,6 @@ Satu baris per calon: ID | judul | sebab.
 - sjairkntamboeha00mustgoog | Sjair Ken Tamboehan (1856) | kata pengantar menyebut nama penulis, tahun wafatnya belum terbukti
 - kasakit-pest-di-poelo-djawa | Kasakit Pest di Poelo Djawa (1915) | tahun wafat Dr. De Raadt belum terbukti
 - apf8192.0001.001.umich.edu | Nog-eens: Vrye-Arbeid (Multatuli, 1870) | pindaian terpotong di halaman 110
-- afh0364.0003.001.umich.edu | Maleisch-Nederlandsch Woordenboek jilid 3 | dijilid bersama Aanhangsel 1897 karya A.F. von de Wall, tahun wafatnya belum terbukti
 - maleischnederla00tuukgoog, maleischnederla02tuukgoog | Maleisch-Nederlandsch Woordenboek jilid 1 | sudah ada di rak (kamus-melayu-belanda-1)
 - sjairsicmidahtj00biragoog | Sja'ir Midah Tjoemboewan (1890) | tahun wafat penyunting Alex Regensburg belum diperiksa/terbukti
 - pengadjaranagam00herrgoog | Pengadjaran Agama Mesehhij (K.T. Herrmann, 1848) | tahun wafat belum terbukti
@@ -89,7 +84,6 @@ Satu baris per calon: ID | judul | sebab.
 - kitbpadameniatk00richgoog | Kitab pada Meniatakan, kamus Prancis-Melayu (Léonce Richard, 1873) | tahun wafat penulis belum diperiksa
 - biostor-176536 | The Law and Customs of the Malays (Maxwell, 1884) | PDF 65 MB
 - biostor-176174 | English, Sulu, and Malay Vocabulary (1885) | tahun wafat T.H. Haynes belum diperiksa
-- india.history.resource.71131 | Inleiding tot de kennis van den Islam (G.K. Niemann, 1861) | pindaian baik, tetapi tahun wafat Niemann tidak ketemu di halaman yang dibuka
 - betreffende-de-godsdienstige-verschijnselen-ter-sumatras-westkust, betreffendedegodsdienstigeverschijnselentersumatraswestkust | Rapport Godsdienstige Verschijnselen (Van Ronkel, 1916) | Van Ronkel w. 1954 (terbukti), tetapi memuat surat D.A. Rinkes yang tahun wafatnya belum dibuktikan dan seruan perang tahun 1912 tanpa nama penulis
 - minangkabau-overzicht-van-land-geschiedenis-en-volk, minangkabau--overzichtvanlandgeschiedenisenvolk | Minangkabau (M. Joustra, 1923) | M. Joustra w. 1926 (terbukti), tetapi peta oleh G.M. Joustra dan foto Oudheidkundige Dienst belum diperiksa
 - minangkabausche-oendang-oendang-d-or.-502_20240320 | Oendang-oendang Minangkabau Or. 502 | salinan tangan yang tidak lengkap, penyalin tidak diketahui, ada catatan modern
@@ -123,7 +117,6 @@ Satu baris per calon: ID | judul | sebab.
 - jstor-25735913 | Een kort woord naar aanleiding van Klinkert (J.G.F. Riedel, 1868) | tulisan jurnal yang sangat tipis; tahun wafat penulis belum diperiksa
 - bim_eighteenth-century_a-dictionary-english-and_bowrey-thomas_1701, malaiischemarchen, thenewtestamenti00unse_2, paganracesofmal01skea, paganracesofmal02skea | Bowrey, Hambruch, Perjanjian Baru Jawa, Skeat dan Blagden | PDF di atas 40 MB
 - Boekoepeladjaranboewatanak, boe334000, Boekoepeladjaranboewatanak-anakbergoenaakenmengenalletterOlanda | Boekoe Peladjaran (1880) | judul dan tahunnya sama dengan yang sudah ada di rak (boe500)
-- hetfamilieenkam00jacogoog, hetfamilieenkam01jacogoog | Het familie- en kampongleven op Groot-Atjeh jilid 1 (Jacobs, 1894) | Jacobs w. 1895 (terbukti), tetapi kata pengantarnya ditulis K.F.H. van Langen, tahun wafatnya belum terbukti; layak dicoba lagi
 - volksdichtungau00bezegoog, bub_gb_KKAuYXD2AkkC | Volksdichtung aus Indonesien (T.J. Bezemer, 1904) | Bezemer w. 1944 (terbukti), tetapi banyak cerita diambil dari terjemahan Belanda orang lain yang tahun wafatnya belum diperiksa
 - listmalayplantn00unkngoog, biostor-176482 | List of Malay Plant Names (Ridley, 1897) | sudah ada di rak dari b28096265; yang pertama berupa satu nomor jurnal utuh, yang kedua 79 MB
 - dli.bengal.10689.17757, b33520185 | A Dictionary of the Malayan Language (Marsden, 1812) | PDF di atas 40 MB
@@ -133,3 +126,6 @@ Satu baris per calon: ID | judul | sebab.
 - apasukatuanmalay00cookiala | Apa, Suka, Tuan (J.A.B. Cook) | tahun wafat penulis belum diperiksa
 - serat-lelampahan-nipoen-robinson-crusoe | Serat Lelampahanipun Robinson Crusoe (1881) | beraksara Jawa; nama penerjemahnya belum diperiksa
 - sunda-john-book | Yohanes, Sunda (1891) | bagian dari Perjanjian Baru Sunda 1891 yang tampaknya sudah ada di rak
+- Boengarampai | Boenga Rampai (A.F. von de Wall) | Von de Wall w. 1909 (terbukti), tetapi dijilid bersama Elmoe Alam karya D. Gerth van Wijk, tahun wafatnya belum terbukti
+- hetfamilieenkam01jacogoog | Het familie- en kampongleven op Groot-Atjeh jilid 1 | salinan lain; jilid 1 sudah ada di rak dari hetfamilieenkam00jacogoog
+- bloemlezinguitj00poengoog | Bloemlezing uit Javaansche Proza-geschriften (C. Poensen, 1893) | Poensen w. 1919 (terbukti), tetapi penulis naskah-naskah Jawanya tidak semua diketahui

@@ -1,5 +1,250 @@
 [
  {
+  "id": "wall-hikajat-sinbad",
+  "judul": "Hikajat Sinbad",
+  "penulis": "A.F. von de Wall",
+  "tahun": 1876,
+  "bahasa": "Melayu",
+  "ket": "Cerita pelayaran Sinbad si pelaut dalam bahasa Melayu, disusun dengan mengikuti karangan berbahasa Belanda. Bukunya tipis, sekitar 24 halaman isi.",
+  "sumber": "https://archive.org/details/HikajatSinbad",
+  "hak": [
+   {
+    "nama": "A.F. von de Wall",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://dspace.library.uu.nl/handle/1874/316968"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/HikajatSinbad/HikajatSinbad.pdf",
+  "mb": 1.0
+ },
+ {
+  "id": "wall-hikajat-aladdin",
+  "judul": "Hikajat Aladdin",
+  "penulis": "A.F. von de Wall",
+  "tahun": 1879,
+  "bahasa": "Melayu",
+  "ket": "Cerita Aladdin dan pelita ajaib dalam bahasa Melayu, dengan halaman-halaman bergambar warna.",
+  "sumber": "https://archive.org/details/HikajatAladdin",
+  "hak": [
+   {
+    "nama": "A.F. von de Wall",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://dspace.library.uu.nl/handle/1874/316968"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/HikajatAladdin/HikajatAladdin.pdf",
+  "mb": 10.9
+ },
+ {
+  "id": "gonggrijp-saratoes-tjeritera",
+  "judul": "Saratoes Tjeritera",
+  "penulis": "J.R.P.F. Gonggrijp",
+  "tahun": 1869,
+  "bahasa": "Melayu",
+  "ket": "Seratus cerita pendek, dongeng binatang, dan pantun berbahasa Melayu untuk bacaan anak-anak dan pelajar, dengan pelajaran budi pekerti.",
+  "sumber": "https://archive.org/details/Saratoestjeritera",
+  "hak": [
+   {
+    "nama": "Justus Rinia Petrus François Gonggrijp",
+    "peran": "penulis",
+    "wafat": 1909,
+    "bukti": "https://nl.wikipedia.org/wiki/Justus_Rinia_Petrus_Fran%C3%A7ois_Gonggrijp"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/Saratoestjeritera/Saratoestjeritera.pdf",
+  "mb": 6.0
+ },
+ {
+  "id": "hikayat-si-miskin",
+  "judul": "Hikayat Si-Miskin",
+  "penulis": "Penulis asli tidak disebut; J.S.A. van Dissel (penyunting)",
+  "tahun": 1897,
+  "bahasa": "Melayu",
+  "ket": "Hikayat Melayu lama tentang Si Miskin dan anaknya Marakarma. Teksnya berhuruf Jawi, dengan kata pengantar berbahasa Belanda.",
+  "sumber": "https://archive.org/details/hikayatsimiskin00unkngoog",
+  "hak": [
+   {
+    "nama": "Penulis asli tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1897,
+    "bukti": "https://archive.org/details/hikayatsimiskin00unkngoog"
+   },
+   {
+    "nama": "J.S.A. van Dissel",
+    "peran": "penyunting",
+    "wafat": 1936,
+    "bukti": "https://www.wikidata.org/wiki/Q84593329"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/hikayatsimiskin00unkngoog/hikayatsimiskin00unkngoog.pdf",
+  "mb": 3.3
+ },
+ {
+  "id": "wiggers-hal-verjaring",
+  "judul": "Hal Verjaring dalem Perkara Civiel dan Perkara Hoekoem",
+  "penulis": "F. Wiggers",
+  "tahun": 1903,
+  "bahasa": "Melayu",
+  "ket": "Penjelasan hukum tentang verjaring (daluwarsa) dalam perkara utang dan perkara pidana di Hindia Belanda, ditulis dalam bahasa Melayu sehari-hari. Aturan lama, bukan hukum yang berlaku sekarang.",
+  "sumber": "https://archive.org/details/hal-verjaring-dalam-perkara-civiel-dan-perkara-hoekoem-jang-terpake-boeat-orang-",
+  "hak": [
+   {
+    "nama": "Ferdinand Wiggers",
+    "peran": "penulis",
+    "wafat": 1912,
+    "bukti": "https://id.wikipedia.org/wiki/Ferdinand_Wiggers"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/hal-verjaring-dalam-perkara-civiel-dan-perkara-hoekoem-jang-terpake-boeat-orang-/Hal%20verjaring%20dalam%20perkara%20civiel%20dan%20perkara%20hoekoem%2C%20jang%20terpake%20boeat%20orang%20bangsa%20Tjina%2C%20Arab%20dan%20L.L.%20dan%20bangsa%20Boemipoetra_text.pdf",
+  "mb": 5.7
+ },
+ {
+  "id": "kamus-melayu-belanda-3",
+  "judul": "Maleisch-Nederlandsch Woordenboek, jilid 3 dan Aanhangsel",
+  "penulis": "H. von de Wall, H.N. van der Tuuk; Ph.S. van Ronkel (penyunting lampiran)",
+  "tahun": 1897,
+  "bahasa": "Melayu",
+  "ket": "Jilid terakhir kamus Melayu-Belanda susunan Von de Wall, dijilid bersama lampiran tambahan kata terbitan 1897. Kata Melayu ditulis dalam huruf Arab dan Latin.",
+  "sumber": "https://archive.org/details/afh0364.0003.001.umich.edu",
+  "hak": [
+   {
+    "nama": "Hermann von de Wall",
+    "peran": "penyusun",
+    "wafat": 1873,
+    "bukti": "https://onlinebooks.library.upenn.edu/webbin/who/Wall%2c%20Hermann%20Theodor%20Friedrich%20Karl%20Emil%20Wilhelm%20August%20Casimir%20von%20de%2c%201807%2d1873"
+   },
+   {
+    "nama": "Herman Neubronner van der Tuuk",
+    "peran": "penyunting",
+    "wafat": 1894,
+    "bukti": "https://nl.wikipedia.org/wiki/Herman_Neubronner_van_der_Tuuk"
+   },
+   {
+    "nama": "Philippus Samuel van Ronkel",
+    "peran": "penyunting lampiran",
+    "wafat": 1954,
+    "bukti": "https://www.wikidata.org/wiki/Q65850929"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/afh0364.0003.001.umich.edu/afh0364.0003.001.umich.edu.pdf",
+  "mb": 20.0
+ },
+ {
+  "id": "leyden-barma-malayu-thai",
+  "judul": "A Comparative Vocabulary of the Barma, Maláyu and Thái Languages",
+  "penulis": "John Leyden",
+  "tahun": 1810,
+  "bahasa": "Melayu",
+  "ket": "Daftar kata bahasa Burma, Melayu, dan Thai berdampingan, dengan arti dalam bahasa Inggris. Kata Melayunya ditulis dengan huruf Jawi.",
+  "sumber": "https://archive.org/details/10571698bsb",
+  "hak": [
+   {
+    "nama": "John Leyden",
+    "peran": "penyusun",
+    "wafat": 1811,
+    "bukti": "https://www.wikidata.org/wiki/Q4257427"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/10571698bsb/10571698bsb_text.pdf",
+  "mb": 9.3
+ },
+ {
+  "id": "favre-javanais-francais",
+  "judul": "Dictionnaire javanais-français",
+  "penulis": "P. Favre",
+  "tahun": 1870,
+  "bahasa": "Jawa",
+  "ket": "Kamus Jawa-Prancis. Kata Jawa ditulis dalam aksara Jawa, artinya dalam bahasa Prancis.",
+  "sumber": "https://archive.org/details/bub_gb_ZbPz5e734HYC",
+  "hak": [
+   {
+    "nama": "Pierre-Étienne-Lazare Favre",
+    "peran": "penulis",
+    "wafat": 1887,
+    "bukti": "https://www.wikidata.org/wiki/Q18214726"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/bub_gb_ZbPz5e734HYC/bub_gb_ZbPz5e734HYC.pdf",
+  "mb": 16.7
+ },
+ {
+  "id": "jacobs-groot-atjeh-1",
+  "judul": "Het familie- en kampongleven op Groot-Atjeh, jilid 1",
+  "penulis": "Julius Jacobs",
+  "tahun": 1894,
+  "bahasa": "Belanda",
+  "ket": "Jilid pertama uraian seorang dokter Belanda tentang kehidupan keluarga di Aceh Besar: perkawinan, kelahiran, anak, dan pemakaman. Ditulis pada masa Perang Aceh, dari sudut pandang penjajah.",
+  "sumber": "https://archive.org/details/hetfamilieenkam00jacogoog",
+  "hak": [
+   {
+    "nama": "Julius Karel Jacobs",
+    "peran": "penulis",
+    "wafat": 1895,
+    "bukti": "https://nl.wikipedia.org/wiki/Julius_Karel_Jacobs"
+   },
+   {
+    "nama": "K.F.H. van Langen",
+    "peran": "penulis kata pengantar",
+    "wafat": 1915,
+    "bukti": "https://www.wikidata.org/wiki/Q106744135"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/hetfamilieenkam00jacogoog/hetfamilieenkam00jacogoog.pdf",
+  "mb": 8.3
+ },
+ {
+  "id": "niemann-kennis-van-den-islam",
+  "judul": "Inleiding tot de kennis van den Islam, ook met betrekking tot den Indischen Archipel",
+  "penulis": "G.K. Niemann",
+  "tahun": 1861,
+  "bahasa": "Belanda",
+  "ket": "Pengantar tentang Islam dari sudut pandang sarjana Belanda: riwayat Nabi, Al-Quran, dan sejarah Islam, dengan lampiran khusus tentang Islam di Nusantara.",
+  "sumber": "https://archive.org/details/india.history.resource.71131",
+  "hak": [
+   {
+    "nama": "George Karel Niemann",
+    "peran": "penulis",
+    "wafat": 1905,
+    "bukti": "https://www.wikidata.org/wiki/Q55674976"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/india.history.resource.71131/71131.pdf",
+  "mb": 20.0
+ },
+ {
   "id": "puji-pujian-tahlil-1846",
   "judul": "Puji Pujian dan Tahlil, yang Dilagukan pada Kutika Sambahyang",
   "penulis": "Tidak disebut di buku",
