@@ -129,3 +129,18 @@ Satu baris per calon: ID | judul | sebab.
 - Boengarampai | Boenga Rampai (A.F. von de Wall) | Von de Wall w. 1909 (terbukti), tetapi dijilid bersama Elmoe Alam karya D. Gerth van Wijk, tahun wafatnya belum terbukti
 - hetfamilieenkam01jacogoog | Het familie- en kampongleven op Groot-Atjeh jilid 1 | salinan lain; jilid 1 sudah ada di rak dari hetfamilieenkam00jacogoog
 - bloemlezinguitj00poengoog | Bloemlezing uit Javaansche Proza-geschriften (C. Poensen, 1893) | Poensen w. 1919 (terbukti), tetapi penulis naskah-naskah Jawanya tidak semua diketahui
+- maleischegramma00tendgoog | Maleische Grammatica (Tendeloo, 1901) | Tendeloo w. 1903 (terbukti), tetapi pindaiannya melompati belasan halaman, misalnya halaman 50-51
+- eenigentijdonde00jacogoog | Eenigen tijd onder de Baliërs (Jacobs, 1883) | Jacobs w. 1895 (terbukti), tetapi pindaiannya kehilangan puluhan halaman
+- achehnese01wilkgoog | The Achehnese jilid 2 (1906) | sekitar 4 halaman hilang; dipakai salinan lain (achehnes02hurg)
+- grammairejavana00favrgoog | Grammaire javanaise (Favre, 1866) | tabel lipatnya terpotong; salinan lain belum diperiksa
+- t.-malacca-naar-de-republiek-indonesia-april-1925 | Naar de Republiek-Indonesia (Tan Malaka, 1925) | cetakan asli, tetapi separuh bawah halaman 47 sobek dan hilang
+- notes-on-the-malay-archipelago, supplementary-jottings-malay-archipelago | Notes on the Malay Archipelago and Malacca (Groeneveldt, 1876 dan 1896) | Groeneveldt w. 1915 (terbukti) dan pindaian 1876 utuh, tetapi tambah.py menolak karena judulnya memuat "Malay Archipelago" (daftar SUDAH_ADA untuk buku Wallace). Judul tidak diakali; perlu keputusan Pak Roni
+- biostor-176514 | Some Records of Malay Magic (Skeat, 1898) | memuat awal tulisan A. Hale yang terpotong, tahun wafatnya belum terbukti
+- biostor-283430 | The "Rejang" in Malay Pantuns (Overbeck, 1914) | hanya 2 halaman
+- purva-agama-tr-djlantik-1918-ocr | Poerwa-Agama, Bali dan Melayu (1918) | tahun wafat I Goesti Poetoe Djlantik dan H.J.E.F. Schwartz tidak ketemu di Wikidata
+- agrarisch-reglement-lampongsche-districhten | Agrarisch Reglement Lampongsche Districten | peraturan tahun 1925, belum 120 tahun (katalog salah menulis 1900)
+- bub_gb_C4sCAAAAQAAJ | Malay, Achinese, French, and English Vocabulary (Bikkers, 1882) | tahun wafat Bikkers tidak ketemu
+- brievenoverdenis00poen | Brieven over den Islam (Poensen, 1886) | tahun wafat kini terbukti (Poensen w. 1919, Wikidata Q82574369), tetapi halaman 50 merendahkan Islam; ditahan, perlu keputusan Pak Roni
+- jstor-25735740 | De twee eerste Soera's van den Javaanschen Koran (1863) | penulis hanya ditulis "S.K."; belum dipastikan S. Keijzer
+- batjaan-hal-bintang-timoer | Batjaan Hal Bintang Timoer (Partowirojo, 1915) | tahun wafat penulis belum diperiksa
+- dari-tanah-hindia-berkeliling-boemi-1 | Dari Tanah Hindia Berkeliling Boemi (1904) | tahun wafat W. van Gelder kini ketemu (1929, Wikidata Q109939098), tetapi satu-satunya PDF tetap 59 MB

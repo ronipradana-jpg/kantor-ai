@@ -1,5 +1,255 @@
 [
  {
+  "id": "brandstetter-gruendung-von-wadjo",
+  "judul": "Die Gründung von Wadjo (Paupau Rikadong)",
+  "penulis": "Renward Brandstetter (penerjemah)",
+  "tahun": 1896,
+  "bahasa": "Jerman",
+  "ket": "Cerita Bugis tentang putri Luwu yang sakit, sembuh di rantau, lalu menikah dengan pangeran Bone, dan asal mula kerajaan Wajo. Terjemahan Jerman.",
+  "sumber": "https://archive.org/details/malaiopolynesisc05branuoft",
+  "hak": [
+   {
+    "nama": "Renward Brandstetter",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q117875",
+    "peran": "penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/malaiopolynesisc05branuoft/malaiopolynesisc05branuoft.pdf",
+  "mb": 1.7
+ },
+ {
+  "id": "nicholson-mystics-of-islam",
+  "judul": "The Mystics of Islam",
+  "penulis": "Reynold A. Nicholson",
+  "tahun": 1914,
+  "bahasa": "Inggris",
+  "ket": "Pengantar tentang tasawuf: jalan spiritual, makrifat, cinta ilahi, para wali, dan penyatuan dengan Tuhan, dengan banyak kutipan dari para sufi.",
+  "sumber": "https://www.gutenberg.org/ebooks/67388",
+  "hak": [
+   {
+    "nama": "Reynold Alleyne Nicholson",
+    "peran": "penulis",
+    "wafat": 1945,
+    "bukti": "https://www.wikidata.org/wiki/Q2265889"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "kata": 35336,
+  "bab": 7
+ },
+ {
+  "id": "overbeck-malay-pantun",
+  "judul": "The Malay Pantun",
+  "penulis": "H. Overbeck",
+  "tahun": 1922,
+  "bahasa": "Inggris",
+  "ket": "Tulisan tentang asal dan bentuk pantun Melayu, dibandingkan dengan puisi Sunda, India, dan Tiongkok. Memuat banyak pantun dalam bahasa Melayu.",
+  "sumber": "https://archive.org/details/biostor-176400",
+  "hak": [
+   {
+    "nama": "Hans Overbeck",
+    "peran": "penulis",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q17352813"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/biostor-176400/biostor-176400.pdf",
+  "mb": 10.9
+ },
+ {
+  "id": "brandstetter-koenig-indjilai",
+  "judul": "Die Geschichte von König Indjilai",
+  "penulis": "Renward Brandstetter (penerjemah)",
+  "tahun": 1895,
+  "bahasa": "Jerman",
+  "ket": "Cerita Bugis tentang Raja Injilai dan burung tekukur, dalam terjemahan Jerman dengan catatan kata dan tata bahasa Bugis.",
+  "sumber": "https://archive.org/details/malaiopolynesisc04branuoft",
+  "hak": [
+   {
+    "nama": "Renward Brandstetter",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q117875",
+    "peran": "penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/malaiopolynesisc04branuoft/malaiopolynesisc04branuoft.pdf",
+  "mb": 2.5
+ },
+ {
+  "id": "brandstetter-hang-tuwah",
+  "judul": "Die Geschichte von Hang Tuwah",
+  "penulis": "Renward Brandstetter (penerjemah)",
+  "tahun": 1894,
+  "bahasa": "Jerman",
+  "ket": "Terjemahan Jerman bagian Hikayat Hang Tuah: masa kecil Hang Tuah, pengabdiannya kepada raja, sampai pertarungannya dengan Hang Jebat.",
+  "sumber": "https://archive.org/details/malaiopolynesisc03branuoft",
+  "hak": [
+   {
+    "nama": "Renward Brandstetter",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q117875",
+    "peran": "penerjemah"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/malaiopolynesisc03branuoft/malaiopolynesisc03branuoft.pdf",
+  "mb": 4.9
+ },
+ {
+  "id": "brandstetter-epik-der-malaien",
+  "judul": "Charakterisirung der Epik der Malaien",
+  "penulis": "Renward Brandstetter",
+  "tahun": 1891,
+  "bahasa": "Jerman",
+  "ket": "Kajian tiga syair Melayu: Bidasari, Ken Tambuhan, dan Jatim Nustapa. Banyak bait Melayu dimuat berdampingan dengan terjemahan Jermannya.",
+  "sumber": "https://archive.org/details/charakterisirung00bran",
+  "hak": [
+   {
+    "nama": "Renward Brandstetter",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q117875",
+    "peran": "penulis"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/charakterisirung00bran/charakterisirung00bran.pdf",
+  "mb": 5.2
+ },
+ {
+  "id": "backer-bidasari",
+  "judul": "Bidasari: Poème malais",
+  "penulis": "Louis de Backer (penerjemah)",
+  "tahun": 1875,
+  "bahasa": "Prancis",
+  "ket": "Syair Melayu tentang Bidasari, putri yang dibuang lalu dibesarkan saudagar, dalam prosa Prancis. Didahului uraian tentang tradisi puisi Timur dan Barat.",
+  "sumber": "https://archive.org/details/bidasaripomemal00baecgoog",
+  "hak": [
+   {
+    "nama": "Louis de Backer",
+    "peran": "penerjemah dan penulis pengantar",
+    "wafat": 1896,
+    "bukti": "https://www.wikidata.org/wiki/Q3263369"
+   },
+   {
+    "nama": "Wolter Robert van Hoëvell",
+    "peran": "penerjemah Belanda yang dipakai sebagai dasar",
+    "wafat": 1879,
+    "bukti": "https://www.wikidata.org/wiki/Q2007084"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/bidasaripomemal00baecgoog/bidasaripomemal00baecgoog.pdf",
+  "mb": 3.8
+ },
+ {
+  "id": "dulaurier-langues-malaye-javanaise",
+  "judul": "Mémoire, lettres et rapports relatifs au cours de langues malaye et javanaise",
+  "penulis": "Édouard Dulaurier",
+  "tahun": 1843,
+  "bahasa": "Prancis",
+  "ket": "Tulisan, surat, dan laporan tentang pelajaran bahasa Melayu dan Jawa di Paris, termasuk uraian naskah undang-undang Melayu yang tersimpan di London.",
+  "sumber": "https://archive.org/details/mmoirelettreset00dulagoog",
+  "hak": [
+   {
+    "nama": "Édouard Dulaurier",
+    "peran": "penulis",
+    "wafat": 1881,
+    "bukti": "https://www.wikidata.org/wiki/Q8078114"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/mmoirelettreset00dulagoog/mmoirelettreset00dulagoog.pdf",
+  "mb": 7.2
+ },
+ {
+  "id": "snouck-the-achehnese-2",
+  "judul": "The Achehnese, jilid 2",
+  "penulis": "C. Snouck Hurgronje; A.W.S. O'Sullivan (penerjemah)",
+  "tahun": 1906,
+  "bahasa": "Inggris",
+  "ket": "Terjemahan Inggris De Atjèhers. Jilid kedua membahas pelajaran agama dan ilmu, kesusastraan, permainan, serta kehidupan beragama orang Aceh.",
+  "sumber": "https://archive.org/details/achehnes02hurg",
+  "hak": [
+   {
+    "nama": "Christiaan Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://www.wikidata.org/wiki/Q731829"
+   },
+   {
+    "nama": "A.W.S. O'Sullivan",
+    "peran": "penerjemah",
+    "wafat": 1903,
+    "bukti": "https://www.wikidata.org/wiki/Q115659869"
+   },
+   {
+    "nama": "Richard James Wilkinson",
+    "peran": "penyusun indeks",
+    "wafat": 1941,
+    "bukti": "https://www.wikidata.org/wiki/Q4120852"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/achehnes02hurg/achehnes02hurg.pdf",
+  "mb": 19.4
+ },
+ {
+  "id": "snouck-the-achehnese-1",
+  "judul": "The Achehnese, jilid 1",
+  "penulis": "C. Snouck Hurgronje; A.W.S. O'Sullivan (penerjemah)",
+  "tahun": 1906,
+  "bahasa": "Inggris",
+  "ket": "Terjemahan Inggris De Atjèhers. Jilid pertama membahas pembagian penduduk Aceh, pemerintahan dan peradilan, kalender, pertanian, serta adat perkawinan dan keluarga.",
+  "sumber": "https://archive.org/details/achehnes01hurg",
+  "hak": [
+   {
+    "nama": "Christiaan Snouck Hurgronje",
+    "peran": "penulis",
+    "wafat": 1936,
+    "bukti": "https://www.wikidata.org/wiki/Q731829"
+   },
+   {
+    "nama": "A.W.S. O'Sullivan",
+    "peran": "penerjemah",
+    "wafat": 1903,
+    "bukti": "https://www.wikidata.org/wiki/Q115659869"
+   },
+   {
+    "nama": "Richard James Wilkinson",
+    "peran": "penyusun indeks",
+    "wafat": 1941,
+    "bukti": "https://www.wikidata.org/wiki/Q4120852"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/achehnes01hurg/achehnes01hurg.pdf",
+  "mb": 24.8
+ },
+ {
   "id": "wall-hikajat-sinbad",
   "judul": "Hikajat Sinbad",
   "penulis": "A.F. von de Wall",
