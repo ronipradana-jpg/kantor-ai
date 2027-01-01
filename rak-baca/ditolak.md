@@ -123,3 +123,13 @@ Satu baris per calon: ID | judul | sebab.
 - jstor-25735913 | Een kort woord naar aanleiding van Klinkert (J.G.F. Riedel, 1868) | tulisan jurnal yang sangat tipis; tahun wafat penulis belum diperiksa
 - bim_eighteenth-century_a-dictionary-english-and_bowrey-thomas_1701, malaiischemarchen, thenewtestamenti00unse_2, paganracesofmal01skea, paganracesofmal02skea | Bowrey, Hambruch, Perjanjian Baru Jawa, Skeat dan Blagden | PDF di atas 40 MB
 - Boekoepeladjaranboewatanak, boe334000, Boekoepeladjaranboewatanak-anakbergoenaakenmengenalletterOlanda | Boekoe Peladjaran (1880) | judul dan tahunnya sama dengan yang sudah ada di rak (boe500)
+- hetfamilieenkam00jacogoog, hetfamilieenkam01jacogoog | Het familie- en kampongleven op Groot-Atjeh jilid 1 (Jacobs, 1894) | Jacobs w. 1895 (terbukti), tetapi kata pengantarnya ditulis K.F.H. van Langen, tahun wafatnya belum terbukti; layak dicoba lagi
+- volksdichtungau00bezegoog, bub_gb_KKAuYXD2AkkC | Volksdichtung aus Indonesien (T.J. Bezemer, 1904) | Bezemer w. 1944 (terbukti), tetapi banyak cerita diambil dari terjemahan Belanda orang lain yang tahun wafatnya belum diperiksa
+- listmalayplantn00unkngoog, biostor-176482 | List of Malay Plant Names (Ridley, 1897) | sudah ada di rak dari b28096265; yang pertama berupa satu nomor jurnal utuh, yang kedua 79 MB
+- dli.bengal.10689.17757, b33520185 | A Dictionary of the Malayan Language (Marsden, 1812) | PDF di atas 40 MB
+- biostor-176315 | Hikayat Marong Maha Wangsa (A.J. Sturrock, 1916) | PDF 57 MB, dan tahun wafat Sturrock belum diperiksa
+- englishsulumalay00cowirich | English-Sulu-Malay Vocabulary (Cowie, 1893) | tahun wafat Andson Cowie belum diperiksa
+- buku-peringatan | Boekoe Peringatan Staatsspoor (Reitsma, 1925) | tahun wafat Reitsma dan penerjemahnya belum diperiksa
+- apasukatuanmalay00cookiala | Apa, Suka, Tuan (J.A.B. Cook) | tahun wafat penulis belum diperiksa
+- serat-lelampahan-nipoen-robinson-crusoe | Serat Lelampahanipun Robinson Crusoe (1881) | beraksara Jawa; nama penerjemahnya belum diperiksa
+- sunda-john-book | Yohanes, Sunda (1891) | bagian dari Perjanjian Baru Sunda 1891 yang tampaknya sudah ada di rak

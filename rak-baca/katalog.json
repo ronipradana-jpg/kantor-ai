@@ -1,5 +1,253 @@
 [
  {
+  "id": "puji-pujian-tahlil-1846",
+  "judul": "Puji Pujian dan Tahlil, yang Dilagukan pada Kutika Sambahyang",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1846,
+  "bahasa": "Melayu",
+  "ket": "Kumpulan 116 nyanyian rohani Kristen berbahasa Melayu untuk ibadah, dicetak dengan huruf Latin di Mission Press, Singapura.",
+  "sumber": "https://archive.org/details/10250477bsb",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1846,
+    "bukti": "https://archive.org/details/10250477bsb"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/10250477bsb/10250477bsb_text.pdf",
+  "mb": 2.6
+ },
+ {
+  "id": "vocabulary-inggris-melayu-1820",
+  "judul": "A Vocabulary of the English and Malay Languages (Malaka, 1820)",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1820,
+  "bahasa": "Melayu",
+  "ket": "Daftar lebih dari 2.000 kata Inggris dengan padanan Melayu dalam huruf Latin dan Jawi, disusun menurut pokok bahasan. Dicetak di Malaka.",
+  "sumber": "https://archive.org/details/10572430bsb",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1820,
+    "bukti": "https://archive.org/details/10572430bsb"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/10572430bsb/10572430bsb_text.pdf",
+  "mb": 3.0
+ },
+ {
+  "id": "ridley-malay-plant-names",
+  "judul": "Malay Materia Medica dan Malay Plant Names",
+  "penulis": "H.N. Ridley",
+  "tahun": 1897,
+  "bahasa": "Melayu",
+  "ket": "Dua tulisan yang dijilid bersama: uraian obat tradisional Melayu, lalu daftar nama tumbuhan dalam bahasa Melayu dengan nama ilmiah dan keterangan berbahasa Inggris. Ini catatan sejarah, bukan petunjuk pengobatan.",
+  "sumber": "https://archive.org/details/b28096265",
+  "hak": [
+   {
+    "nama": "Henry Nicholas Ridley",
+    "peran": "penulis",
+    "wafat": 1956,
+    "bukti": "https://en.wikipedia.org/wiki/Henry_Nicholas_Ridley"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/b28096265/b28096265.pdf",
+  "mb": 10.8
+ },
+ {
+  "id": "gerrard-malay-medical-terms",
+  "judul": "A Vocabulary of Malay Medical Terms",
+  "penulis": "P.N. Gerrard",
+  "tahun": 1905,
+  "bahasa": "Melayu",
+  "ket": "Kamus kecil istilah kedokteran Inggris-Melayu, dengan contoh percakapan dokter dan pasien, untuk dokter di Semenanjung Melayu. Isinya ilmu kedokteran tahun 1905, bukan petunjuk pengobatan.",
+  "sumber": "https://archive.org/details/vocabularyofmala00gerrrich",
+  "hak": [
+   {
+    "nama": "Percy Netterville Gerrard",
+    "peran": "penulis",
+    "wafat": 1915,
+    "bukti": "https://test-v17.cwgc.org/find-records/find-war-dead/casualty-details/426827/percy-netterville-gerrard/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/vocabularyofmala00gerrrich/vocabularyofmala00gerrrich.pdf",
+  "mb": 4.9
+ },
+ {
+  "id": "grammar-malay-tongue-1800",
+  "judul": "A Grammar of the Malay Tongue",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1800,
+  "bahasa": "Inggris",
+  "ket": "Tata bahasa Melayu ringkas berbahasa Inggris, disusun dari kamus Thomas Bowrey dan sumber lain, dengan peta, contoh terjemahan, dan dua halaman contoh kamus.",
+  "sumber": "https://archive.org/details/bim_eighteenth-century_a-grammar-of-the-malay-t_1800",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1800,
+    "bukti": "https://archive.org/details/bim_eighteenth-century_a-grammar-of-the-malay-t_1800"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/bim_eighteenth-century_a-grammar-of-the-malay-t_1800/bim_eighteenth-century_a-grammar-of-the-malay-t_1800.pdf",
+  "mb": 25.5
+ },
+ {
+  "id": "kinderen-regtspleging-atjeh-1881",
+  "judul": "De Ordonnantie van 14 Maart 1881 betrekkelijk de Regtspleging onder de Inheemsche Bevolking van Groot-Atjeh",
+  "penulis": "T.H. der Kinderen",
+  "tahun": 1881,
+  "bahasa": "Belanda",
+  "ket": "Peraturan Hindia Belanda tentang peradilan bagi penduduk Aceh Besar (Staatsblad 1881 No. 83), lengkap dengan penjelasan pasal dan uraian tentang lembaga adat serta hukum Islam di Aceh.",
+  "sumber": "https://archive.org/details/deordonnantievan14maart1881betrekk",
+  "hak": [
+   {
+    "nama": "T.H. der Kinderen",
+    "peran": "penulis",
+    "wafat": 1898,
+    "bukti": "https://dbnl.org/auteurs/auteur.php?id=kind007"
+   },
+   {
+    "nama": "Pemerintah Hindia Belanda",
+    "peran": "pembuat peraturan",
+    "dasar": "peraturan",
+    "terbit": 1881,
+    "bukti": "https://archive.org/details/deordonnantievan14maart1881betrekk"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/deordonnantievan14maart1881betrekk/De_Ordonnantie_van_14_Maart_1881_betrekk.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "ghazzali-confessions",
+  "judul": "The Confessions of Al Ghazzali",
+  "penulis": "Imam al-Ghazali; Claud Field (penerjemah)",
+  "tahun": 1909,
+  "bahasa": "Inggris",
+  "ket": "Terjemahan Inggris riwayat pencarian kebenaran Imam al-Ghazali, dari ilmu kalam dan filsafat sampai tasawuf. Catatan kaki tidak ikut.",
+  "sumber": "https://www.gutenberg.org/ebooks/58977",
+  "hak": [
+   {
+    "nama": "Imam al-Ghazali",
+    "peran": "penulis",
+    "wafat": 1111,
+    "bukti": "https://www.gutenberg.org/ebooks/58977"
+   },
+   {
+    "nama": "Claud Field",
+    "peran": "penerjemah",
+    "wafat": 1941,
+    "bukti": "https://www.gutenberg.org/ebooks/58977"
+   },
+   {
+    "nama": "L. Cranmer-Byng",
+    "peran": "penyunting",
+    "wafat": 1945,
+    "bukti": "https://www.gutenberg.org/ebooks/58977"
+   },
+   {
+    "nama": "S.A. Kapadia",
+    "peran": "penyunting",
+    "wafat": 1941,
+    "bukti": "https://www.gutenberg.org/ebooks/58977"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-01",
+  "kata": 12327,
+  "bab": 10
+ },
+ {
+  "id": "daum-aboe-bakar",
+  "judul": "Aboe Bakar: Indische roman",
+  "penulis": "P.A. Daum (Maurits)",
+  "tahun": 1894,
+  "bahasa": "Belanda",
+  "ket": "Novel tentang Adam Silver, anak angkat keluarga Eropa di Hindia Belanda, yang kemudian hidup sebagai Aboe Bakar.",
+  "sumber": "https://www.gutenberg.org/ebooks/67307",
+  "hak": [
+   {
+    "nama": "P.A. Daum",
+    "peran": "penulis",
+    "wafat": 1898,
+    "bukti": "https://www.gutenberg.org/ebooks/67307"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-01",
+  "kata": 62240,
+  "bab": 47
+ },
+ {
+  "id": "conrad-almayers-folly",
+  "judul": "Almayer’s Folly: A Story of an Eastern River",
+  "penulis": "Joseph Conrad",
+  "tahun": 1895,
+  "bahasa": "Inggris",
+  "ket": "Novel pertama Joseph Conrad, tentang pedagang Belanda Almayer dan putrinya Nina di tepi sungai di Kalimantan.",
+  "sumber": "https://www.gutenberg.org/ebooks/720",
+  "hak": [
+   {
+    "nama": "Joseph Conrad",
+    "peran": "penulis",
+    "wafat": 1924,
+    "bukti": "https://www.gutenberg.org/ebooks/720"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-01",
+  "kata": 62629,
+  "bab": 12
+ },
+ {
+  "id": "jacobs-groot-atjeh-2",
+  "judul": "Het familie- en kampongleven op Groot-Atjeh, jilid 2",
+  "penulis": "Julius Jacobs",
+  "tahun": 1894,
+  "bahasa": "Belanda",
+  "ket": "Jilid kedua uraian seorang dokter Belanda tentang kampung di Aceh Besar: rumah, masjid, pasar, perikanan, pertanian, kerajinan, dan permainan. Ditulis pada masa Perang Aceh, dari sudut pandang penjajah.",
+  "sumber": "https://archive.org/details/hetfamilieenkam02jacogoog",
+  "hak": [
+   {
+    "nama": "Julius Karel Jacobs",
+    "peran": "penulis",
+    "wafat": 1895,
+    "bukti": "https://www.dbnl.org/tekst/molh003nieu03_01/molh003nieu01_01_1876.php"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-01",
+  "berkas": "https://archive.org/cors/hetfamilieenkam02jacogoog/hetfamilieenkam02jacogoog.pdf",
+  "mb": 6.5
+ },
+ {
   "id": "benson-maxwell-malay-conquests",
   "judul": "Our Malay Conquests",
   "penulis": "P. Benson Maxwell",
