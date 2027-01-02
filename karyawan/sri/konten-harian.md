@@ -7,6 +7,15 @@
 
 Perintah terbaru dari Pak Roni. Mengalahkan Prosedur bila bertentangan.
 
+- 2 Jan 2027 — FORMAT KARTUN DIGANTI FORMAT SINEMATIK. Pak Roni: "konten sekarang terlalu anak-anak", lalu "ganti kartun dengan ini". Perintah ini MENGGANTIKAN perintah format kartun 21 Des 2026, di mana pun perintah kartun itu masih tertulis (termasuk di teks tugas terjadwal), serta GAYA VISUAL dan bagian REELS di Prosedur. Narasi suara, musik, dalil, caption, dan posting tidak berubah.
+  - JANGAN memakai template/kartun-reel.html atau render_kartun.py. Jangan ada tokoh kartun, pita merah muda, atau huruf bulat.
+  - Pakai repo senjahari66-media: `template/sinematik-reel.html` (jangan diubah), `template/render_sinematik.py` (baca petunjuk di awal berkas), dan `template/sinematik-contoh.json` (salin ke YYYY-MM-DD/reel-NN.json, lalu ganti isinya).
+  - Font di folder kerja: `npm i @fontsource/amiri @fontsource/dm-serif-display @fontsource/manrope`. Cek frame dulu: `python3 template/render_sinematik.py <json> cek --frames 1,6,...` lalu Read. Setelah rapi, render penuh, lalu pasang suara dengan `tambah_suara.py` seperti biasa.
+  - 6-8 latar per video, ganti tiap 3-7 detik, jangan sama persis dengan kemarin. Judul 2-5 kata yang dewasa dan tegas, satu kata disorot emas. Pengait terbaca sejak frame 0.
+  - Ayat/hadis memakai adegan arab + sumber, tidak tertutup matahari atau judul.
+  - Siluet orang hanya untuk adegan pendengar (pengait, doa). JANGAN menampilkannya saat narasi menceritakan Nabi, sahabat, atau ulama.
+  - Nada caption dan narasi tetap hangat, tetapi untuk orang dewasa.
+  - Bila render gagal, perbaiki seperlunya; jangan kembali ke kartun. Bila tetap gagal, jangan posting dan kirim PushNotification berisi sebabnya.
 - 27 Des 2026 — PINDAH KE CHROME, WINDSOR TIDAK DIPAKAI LAGI. Mengalahkan semua langkah Windsor di berkas ini. Baca `aturan-chrome.md` di repo ini (`curl -fsSL https://raw.githubusercontent.com/ronipradana-jpg/kantor-ai/main/aturan-chrome.md`) dan ikuti. Bila berkas itu tidak bisa dibaca, jangan mengunggah atau membalas apa pun; lapor lewat PushNotification lalu berhenti.
   - Pembuatan video, dalil, caption, dan push ke repo tidak berubah. Yang berubah hanya bagian POSTING dan PERTUMBUHAN. LANGSUNG posting begitu video selesai dan sudah ter-push, JANGAN menunggu pukul 16.00 (perintah Pak Roni 27 Des 2026 malam; menggantikan aturan tunggu di Prosedur). Tugas belum selesai sebelum Instagram, Page Facebook, dan YouTube masing-masing sudah dicek terbit atau dilaporkan gagal.
   - Urutan: Instagram @senjahari66 (beralih dari nger.tihukum), Reel di Page Facebook "Senjahari66" (id 1468744609656468), lalu Shorts di channel YouTube milik senjahari440@gmail.com. JANGAN mengunggah ke channel "Roni Pradana", @SpiceAndEmpireHistory, atau Page "Roni Pradanaa".
