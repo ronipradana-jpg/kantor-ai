@@ -149,3 +149,14 @@ Satu baris per calon: ID | judul | sebab.
 - tan-malaka-1948-islam-dalam-tinjauan-madilog | Islam dalam Tinjauan Madilog (Tan Malaka) | dari ukuran berkasnya (0,3 MB) tampaknya ketikan ulang modern, bukan cetakan asli
 - babad-tanah-djawi-rijckevorsel | Babad Tanah Djawi (L. van Rijckevorsel, 1925) | Van Rijckevorsel w. 1955 (terbukti), tetapi nama berkas PDF-nya belum ketemu dan pembantu penulisnya belum diperiksa; layak dicoba lagi
 - opstellenterver00gonggoog | Opstellen ter vertaling in 't Maleisch en Soendaneesch (Gonggrijp, 1882) | belum diperiksa; PDF 1,4 MB, 53 halaman, Gonggrijp w. 1909 (terbukti)
+- opstellenterver00gonggoog | Opstellen ter vertaling (Gonggrijp, 1882) | sudah diperiksa: dua halaman isi terakhir hampir tidak terbaca
+- de-soendanesche-tolk.-hollandsch-soendanesche-woordenlijst-by-g.-j.-grashuis | De Soendanesche Tolk (Grashuis, 1879) | PDF 45 MB
+- abiseenjavaansc00hummgoog | Abiåså, lakon wayang (peny. H.C. Humme, 1878) | tahun wafat Humme tidak ketemu di Wikidata
+- eenigeproevenva00mattgoog | Eenige proeven van Boegineesche en Makassaarsche poëzie (Matthes, 1883) | Matthes w. 1908 (terbukti, Wikidata Q384661), tetapi pindaiannya putus di tengah kalimat pada halaman 61
+- deinlandscheran00berggoog | De inlandsche rangen en titels op Java en Madoera (Van den Berg, 1887) | Van den Berg w. 1927 (terbukti) dan isinya utuh, tetapi halaman terakhir daftar kata (sesudah huruf R) hilang; cari salinan lain
+- jstor-25733762 | Proeve eener Makassaarsche vertaling des Korans (Matthes, 1856) | pengantarnya merendahkan Islam, dan tahun wafat penulis pengantar H.C. Millies belum diperiksa
+- bub_gb_4BVXAAAAcAAJ | Geographie van Nederlandsch-Indië (Pijnappel, 1863) | Pijnappel w. 1901 (terbukti), tetapi pindaiannya terlalu kabur
+- incidentsmalayl00statgoog | Papers on Malay Subjects: Life and Customs 1-3 (1908-1910) | bagian 2 ditulis R.O. Winstedt, tahun wafatnya belum terbukti habis masa lindungnya (katalog: 1966)
+- Gutenberg 65660, 65681 | De millioenen uit Deli dan Nog eens: de millioenen uit Deli (J. van den Brand) | memuat pidato, surat, dan kesaksian utuh orang lain (De Coningh, Lefèbre, Deman M. Tagor) yang tahun wafatnya belum terbukti
+- Gutenberg 64987 | Vrouwenleven in de Dessa (M.C.E. Ovink-Soer) | penulis w. 1937 (terbukti, shewrote.rich.ru.nl), tetapi tahun terbitnya tidak ketemu
+- Gutenberg 70744 | The Revolt in Arabia (Snouck Hurgronje, 1917) | terjemahan, nama penerjemahnya tidak disebut jelas

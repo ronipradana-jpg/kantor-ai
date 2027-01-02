@@ -1,5 +1,249 @@
 [
  {
+  "id": "berg-hadhramout-colonies-arabes",
+  "judul": "Le Hadhramout et les Colonies Arabes dans l'Archipel Indien",
+  "penulis": "L.W.C. van den Berg",
+  "tahun": 1886,
+  "bahasa": "Prancis",
+  "ket": "Laporan tentang negeri Hadramaut dan masyarakat Arab di Hindia Belanda: asal-usul, pekerjaan, agama, dan pendidikan. Dengan peta dan gambar.",
+  "sumber": "https://archive.org/details/lehadhramoutetle00berg",
+  "hak": [
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://www.wikidata.org/wiki/Q17308801"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/lehadhramoutetle00berg/lehadhramoutetle00berg.pdf",
+  "mb": 14.6
+ },
+ {
+  "id": "raffles-maritime-code-malays-1",
+  "judul": "The Maritime Code of the Malays, bagian 1",
+  "penulis": "T.S. Raffles (penerjemah)",
+  "tahun": 1879,
+  "bahasa": "Inggris",
+  "ket": "Terjemahan undang-undang laut Malaka: tugas nakhoda dan awak perahu, muatan, tabrakan, perkelahian, dan pencurian di kapal.",
+  "sumber": "https://archive.org/details/biostor-176447",
+  "hak": [
+   {
+    "nama": "T.S. Raffles",
+    "peran": "penerjemah dan penulis ulasan",
+    "wafat": 1826,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "W.E. Maxwell",
+    "peran": "penulis catatan",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "D.F.A. Hervey",
+    "peran": "penulis catatan",
+    "wafat": 1911,
+    "bukti": "https://www.wikidata.org/wiki/Q60367339"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/biostor-176447/biostor-176447.pdf",
+  "mb": 18.7
+ },
+ {
+  "id": "raffles-maritime-code-malays-2",
+  "judul": "The Maritime Code of the Malays, bagian 2",
+  "penulis": "T.S. Raffles",
+  "tahun": 1879,
+  "bahasa": "Inggris",
+  "ket": "Lanjutan undang-undang laut Melayu: ulasan Raffles tentang asal-usul bangsa Melayu, naskah hukumnya, dan kerajaan Johor.",
+  "sumber": "https://archive.org/details/biostor-283552",
+  "hak": [
+   {
+    "nama": "T.S. Raffles",
+    "peran": "penerjemah dan penulis ulasan",
+    "wafat": 1826,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "W.E. Maxwell",
+    "peran": "penulis catatan",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   },
+   {
+    "nama": "D.F.A. Hervey",
+    "peran": "penulis catatan",
+    "wafat": 1911,
+    "bukti": "https://www.wikidata.org/wiki/Q60367339"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/biostor-283552/biostor-283552.pdf",
+  "mb": 9.9
+ },
+ {
+  "id": "berg-contract-al-bai",
+  "judul": "Over het Contract al-Bai' in het Mohammedaansche Recht",
+  "penulis": "L.W.C. van den Berg",
+  "tahun": 1869,
+  "bahasa": "Belanda",
+  "ket": "Uraian hukum jual beli dalam fikih Islam: syarat akad, barang, harga, hak membatalkan, dan akibat hukumnya.",
+  "sumber": "https://archive.org/details/jstor-25735942",
+  "hak": [
+   {
+    "nama": "L.W.C. van den Berg",
+    "peran": "penulis",
+    "wafat": 1927,
+    "bukti": "https://www.wikidata.org/wiki/Q17308801"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/jstor-25735942/25735942.pdf",
+  "mb": 7.0
+ },
+ {
+  "id": "keijzer-regt-der-inlanders",
+  "judul": "De Hulpmiddelen tot Beoefening van het Regt der Inlanders in den Archipel",
+  "penulis": "S. Keijzer",
+  "tahun": 1859,
+  "bahasa": "Belanda",
+  "ket": "Panduan buku sumber untuk mempelajari hukum yang dipakai penduduk Nusantara, terutama hukum Hindu dan hukum Islam.",
+  "sumber": "https://archive.org/details/jstor-25733794",
+  "hak": [
+   {
+    "nama": "S. Keijzer",
+    "peran": "penulis",
+    "wafat": 1868,
+    "bukti": "https://www.wikidata.org/wiki/Q65589282"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/jstor-25733794/25733794.pdf",
+  "mb": 9.0
+ },
+ {
+  "id": "maxwell-patani-frontier-1876",
+  "judul": "A Journey on Foot to the Patani Frontier in 1876",
+  "penulis": "W.E. Maxwell",
+  "tahun": 1882,
+  "bahasa": "Inggris",
+  "ket": "Catatan harian perjalanan di Perak dan Kedah saat pasukan Inggris memburu Datuk Maharaja Lela, ditulis dari sudut pandang pejabat Inggris.",
+  "sumber": "https://archive.org/details/biostor-176458",
+  "hak": [
+   {
+    "nama": "W.E. Maxwell",
+    "peran": "penulis",
+    "wafat": 1897,
+    "bukti": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/biostor-176458/biostor-176458.pdf",
+  "mb": 29.1
+ },
+ {
+  "id": "roorda-raden-pandji",
+  "judul": "De Lotgevallen van Raden Pandji, volgens de Javaansche Wajangverhalen",
+  "penulis": "T. Roorda",
+  "tahun": 1864,
+  "bahasa": "Belanda",
+  "ket": "Kisah Raden Panji dari lakon wayang Jawa, diceritakan ulang dalam bahasa Belanda dari naskah milik Bupati Gresik tahun 1860.",
+  "sumber": "https://archive.org/details/jstor-25735764",
+  "hak": [
+   {
+    "nama": "T. Roorda",
+    "peran": "penulis",
+    "wafat": 1874,
+    "bukti": "https://www.wikidata.org/wiki/Q13138262"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/jstor-25735764/25735764.pdf",
+  "mb": 4.8
+ },
+ {
+  "id": "pijnappel-arabisch-maleische-alphabet",
+  "judul": "Over het Arabisch-Maleische Alphabet",
+  "penulis": "J. Pijnappel",
+  "tahun": 1860,
+  "bahasa": "Belanda",
+  "ket": "Tulisan jurnal tentang huruf Jawi: bentuk dan bunyi hurufnya, serta aturan mengeja kata Melayu. 14 halaman.",
+  "sumber": "https://archive.org/details/jstor-25733823",
+  "hak": [
+   {
+    "nama": "J. Pijnappel",
+    "peran": "penulis",
+    "wafat": 1901,
+    "bukti": "https://albumacademicum.uva.nl/en/id/id1614084717086"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/jstor-25733823/25733823.pdf",
+  "mb": 1.0
+ },
+ {
+  "id": "iqbal-metaphysics-persia",
+  "judul": "The Development of Metaphysics in Persia",
+  "penulis": "Muhammad Iqbal",
+  "tahun": 1908,
+  "bahasa": "Inggris",
+  "ket": "Sejarah filsafat di Persia, dari Zoroaster, Ibnu Sina, dan kaum Asy'ariyah sampai tasawuf. Disertasi Muhammad Iqbal. Catatan kaki tidak ikut.",
+  "sumber": "https://www.gutenberg.org/ebooks/41707",
+  "hak": [
+   {
+    "nama": "Muhammad Iqbal",
+    "peran": "penulis",
+    "wafat": 1938,
+    "bukti": "https://www.wikidata.org/wiki/Q484141"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-02",
+  "kata": 32635,
+  "bab": 15
+ },
+ {
+  "id": "foore-bogoriana",
+  "judul": "Bogoriana: Roman uit Indië",
+  "penulis": "Annie Foore (Francisca Junius-IJzerman)",
+  "tahun": 1908,
+  "bahasa": "Belanda",
+  "ket": "Novel tentang kehidupan pejabat Belanda dan keluarganya di Bogor, di sekitar istana gubernur jenderal. Cetakan ketiga.",
+  "sumber": "https://www.gutenberg.org/ebooks/65829",
+  "hak": [
+   {
+    "nama": "Annie Foore (Francisca Junius-IJzerman)",
+    "peran": "penulis",
+    "wafat": 1890,
+    "bukti": "https://shewrote.rich.ru.nl/persons/f713adfa-6a64-41dc-8f7b-4aa83cbbabb5"
+   }
+  ],
+  "jenis": "teks",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-02",
+  "kata": 105848,
+  "bab": 41
+ },
+ {
   "id": "mayer-soerat-kandoengan",
   "judul": "Soerat Kandoengan boeat Goenanja Segala Prijajie-prijajie",
   "penulis": "L.Th. Mayer",
