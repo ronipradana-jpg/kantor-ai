@@ -6,7 +6,7 @@ Satu baris per calon: ID | judul | sebab.
 - dari-tanah-hindia-berkeliling-boemi-1 | Dari Tanah Hindia Berkeliling Boemi (1904) | PDF 59 MB, dan tahun wafat W. van Gelder belum terbukti
 - 1922-tanah-air-m.-jamin-mohammad-yamin | Tanah Air (Muhammad Yamin) | wafat 1962, masih dilindungi
 - marah-rusli-siti-nurbaya-kasih-tak-sampai | Siti Nurbaya (Marah Rusli) | wafat 1968, masih dilindungi
-- atchinenzijnebe00vethgoog | Atchin en zijne betrekkingen tot Nederland (P.J. Veth, 1873) | tahun wafat pembuat peta W.F. Versteeg belum terbukti
+- atchinenzijnebe00vethgoog | Atchin en zijne betrekkingen tot Nederland (P.J. Veth, 1873) | W.F. Versteeg w. 1913 (terbukti, Wikidata Q133746857), tetapi pindaiannya putus di tengah kalimat pada halaman 135; cari salinan lain
 - in.ernet.dli.2015.532549 | History of the Indian Archipelago Vol. 2 | cetak ulang 1985; sudah dipakai pindaian asli 1820
 - handleidingvoord00wilk, mekka01snou, b29350839_0001 | PDF di atas 40 MB
 - kewadjiban-dan-hak-hadji-a-salim | Kewadjiban dan Hak (1917) | Agus Salim wafat 1954, tetapi penulis kedua 'Abdoe'llah gelar Soetan Indera belum terbukti tahun wafatnya
@@ -16,7 +16,7 @@ Satu baris per calon: ID | judul | sebab.
 - biostor-176311 | Hikayat Sri Rama (Shellabear, 1917) | isinya hanya pengantar berbahasa Inggris, bukan teks hikayatnya
 - lestroisphasesdu00voll | Les trois phases du droit des gens (Van Vollenhoven, 1919) | terjemahan, nama penerjemahnya tidak disebut
 - Kitab_sariboe_pantoen | Dja Endar Moeda (1900) | tahun wafat belum terbukti
-- Roekoen, Boekoewet, AtoeranhakpoesakaorangTjinadanhalmengangkatanak, PeratoeranhoekoemanPolicie, Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie | Collard, D.E. van den Berg, J.W. Young, L.Th. Mayer | buku hukum bagus, tetapi tahun wafat penulisnya belum terbukti
+- Roekoen, Boekoewet, AtoeranhakpoesakaorangTjinadanhalmengangkatanak, PeratoeranhoekoemanPolicie | Collard, D.E. van den Berg, J.W. Young (PeratoeranhoekoemanPolicie adalah salinan peratoeran-hoekoeman-policie-1872 yang sudah di rak) | buku hukum bagus, tetapi tahun wafat penulisnya belum terbukti
 - KesahpelajaranAbdoellah, Kitabpengadjaranjangbergoena, kitabpembatjaanb00tiem | Brons Middel, Harmsen, Tiemersma/Albers | tahun wafat belum terbukti
 - Hikajat_1001_malam_ja-itoe_tjeritera-tjeritera_Arab, BarangrahsiadariastanaKonstantinopel | terjemahan (1899, 1892) | penerjemah tidak disebut dan hanya sebagian jilid
 - BoekoetjeritaGraafdeMonteChristo, massa-actie-tan-malaka, menudju-republik-indonesia-edisi-1962, siti-novaliani-ocr, boedi-oetomo, afh0364.0002.001.umich.edu | - | lebih dari 40 MB
@@ -26,7 +26,6 @@ Satu baris per calon: ID | judul | sebab.
 - soerat12 | Pacht Apioen (Albrecht, 1890) | isinya hampir sama dengan pacht-apioen-1890
 - bloemlezinguitm01niemgoog | Bloemlezing uit Maleische geschriften (Niemann, 1878) | memuat tulisan Syekh Jalaluddin Ahmad Koto Tuo, tahun wafatnya belum terbukti
 - testabcdeanmol, TestWassanAnmol1 | Dari hal Djinis-djinis Elmoe Kepandajan (1866) | cetakan ulang dari buku yang sudah ada (elmoe-kapandajan-airopa)
-- eratoeranhoekoemanPoliciejangoemoematasorangb | Peratoeran Hoekoeman Policie (1872) | ada keterangan oleh L.Th.M. (Mayer), tahun wafat belum terbukti
 - reglement-dari-perhimpoenan-berlomba-koeda-di-soemedang | Reglement Berlomba Koeda (1891) | halaman 3 hilang
 - sair-ikan-disalinken-dari-hoeroep-arab-tan-tjhan-hie-1897 | Sair Ikan (1897) | tahun wafat Mohamad Hasan dan Tan Tjhan Hie belum terbukti
 - sjairkntamboeha00mustgoog | Sjair Ken Tamboehan (1856) | kata pengantar menyebut nama penulis, tahun wafatnya belum terbukti
@@ -52,7 +51,7 @@ Satu baris per calon: ID | judul | sebab.
 - risalah-pada-menjatakan-berkeboun-teh-di-keboen-orang-boemi-poetra | Risalah Berkeboun Teh (1913) | tahun wafat A.H.W. de Kock belum terbukti
 - memoirsamalayan00marsgoog | Memoirs of a Malayan Family (terj. Marsden, 1830) | tahun wafat penulis asli, La-uddin, tidak diketahui
 - handleidingtotd00hollgoog | Handleiding tot de kennis der Maleische taal (De Hollander, 1882) | tepi kanan sebagian halaman terpotong
-- handleidingbijd02eckgoog | Handleiding bij de beoefening der Maleische taal en letterkunde (De Hollander/Van Eck, 1893) | tahun wafat R. van Eck dan asal bahan bacaannya belum diperiksa
+- handleidingbijd02eckgoog | Handleiding bij de beoefening der Maleische taal en letterkunde (De Hollander/Van Eck, 1893) | R. van Eck w. 1901 (terbukti, Wikidata Q109858664); tahun wafat De Hollander dan asal bahan bacaannya belum diperiksa
 - bloemlezinguitm00niemgoog | Bloemlezing uit Maleische geschriften, bagian 1 (Niemann, 1906) | sebagian halaman terpotong dan rusak
 - bijdragetotdeke00hazegoog | Bijdrage tot de kennis van het Javaansche tooneel (Hazeu, 1897) | penuh catatan tangan orang yang tidak dikenal; tahun wafat Hazeu belum diperiksa
 - WasijatJangBaroe | Wasijat Jang Baroe (1896) | penerjemah tidak disebut di halaman judul dan belum dipastikan
@@ -61,7 +60,6 @@ Satu baris per calon: ID | judul | sebab.
 - nederduitschenm00eysigoog | Nederduitsch en Maleisch Woordenboek (Roorda van Eysinga, 1824) | pindaian terpotong, lampirannya berhenti di kata Vorm
 - vocabularyofengl00keas | Vocabulary of the English and Malay Languages (Keasberry, 1837) | halaman judul tidak ada di pindaian
 - DjoeroeBahasaMelajoeOlanda | Djoeroe Bahasa Melajoe-Olanda (R. Brons Middel, 1891) | tahun wafat penulis belum terbukti
-- ikyatsulnibrhmib00lent | Geschiedenis van Sulthan Ibrahiem (peny. D. Lenting, 1846) | tahun wafat penyunting tidak ketemu
 - legendesettradi00dulagoog | Légendes et traditions historiques (terj. L. Marcel Devic, 1878) | halaman V pengantar hilang; tahun wafat Devic belum diperiksa
 - handleidingbijd00coolgoog | Handleiding Soendaneesche taal (Coolsma, 1873) | halaman 1-2 hilang
 - cu31924023430691 | English-Malay Dictionary (Song Chong Sin, 1921) | tahun wafat penulis belum terbukti
@@ -112,7 +110,6 @@ Satu baris per calon: ID | judul | sebab.
 - biostor-283343 | Hikayat Seri Rama (Maxwell dan Winstedt, 1910) | tahun wafat R.O. Winstedt belum diperiksa
 - india.history.resource.18536 | Dictionnaire français et malais (P. Boze, 1825) | tahun wafat penulis belum diperiksa
 - vocabulariefran00bouguoft | Vocabulaire français-malais (Ch. Bougourd, 1856) | tahun wafat penulis tidak ketemu di Wikipedia Indonesia
-- 10572424bsb | An Attempt to Elucidate the Principles of Malayan Orthography (W. Robinson, 1823) | pindaian baik (berkas _text 12,7 MB), tetapi tahun wafat penulis belum diperiksa; layak dicoba lagi
 - warnoboso00padm | Warnoboso (Padmasusastra, 1922) | pindaian baik, beraksara Jawa, tetapi tahun wafat penulis tidak ketemu di halaman yang dibuka; layak dicoba lagi
 - jstor-25735913 | Een kort woord naar aanleiding van Klinkert (J.G.F. Riedel, 1868) | tulisan jurnal yang sangat tipis; tahun wafat penulis belum diperiksa
 - bim_eighteenth-century_a-dictionary-english-and_bowrey-thomas_1701, malaiischemarchen, thenewtestamenti00unse_2, paganracesofmal01skea, paganracesofmal02skea | Bowrey, Hambruch, Perjanjian Baru Jawa, Skeat dan Blagden | PDF di atas 40 MB
@@ -144,3 +141,11 @@ Satu baris per calon: ID | judul | sebab.
 - jstor-25735740 | De twee eerste Soera's van den Javaanschen Koran (1863) | penulis hanya ditulis "S.K."; belum dipastikan S. Keijzer
 - batjaan-hal-bintang-timoer | Batjaan Hal Bintang Timoer (Partowirojo, 1915) | tahun wafat penulis belum diperiksa
 - dari-tanah-hindia-berkeliling-boemi-1 | Dari Tanah Hindia Berkeliling Boemi (1904) | tahun wafat W. van Gelder kini ketemu (1929, Wikidata Q109939098), tetapi satu-satunya PDF tetap 59 MB
+- javaanscheverte00broegoog | Javaansche Vertellingen: Kantjil (peny. W. Palmer van den Broek, 1878) | penyunting w. 1881 (terbukti, Wikidata Q112458019), tetapi beberapa halaman hilang (misalnya 28 dan 38) dan sebagian terpindai dua kali; cari salinan lain
+- javaanschhollan00mayegoog | Javaansch-Hollandsche Samenspraken (L.Th. Mayer, 1894) | Mayer w. 1914 (terbukti, Wikidata Q122492709), tetapi halaman 207-208 hilang; salinan javaanschhollan00maijgoog belum diperiksa
+- deminahassa00unkngoog, deminahassahaar00unkngoog | De Minahassa jilid 1-2 (N. Graafland, 1867 dan 1869) | Graafland w. 1898 (terbukti, Wikidata Q50361534) dan pindaian utuh, tetapi akhir jilid 2 merendahkan Islam dan memuat penutup J.C. Neurdenburg yang tahun wafatnya belum terbukti; perlu keputusan Pak Roni
+- beknoptehandlei00unkngoog | Beknopte Handleiding Balineesche taal (R. van Eck, 1876) | Van Eck w. 1901 (terbukti), pindaian utuh, tetapi bahan bacaannya berupa surat orang Bali yang penulisnya belum diperiksa
+- bim_early-english-books-1641-1700_jang-ampat-evangelia-_bible-malayan_1677 | Jang Ampat Evangelia (Oxford, 1677) | PDF 159 MB
+- tan-malaka-1948-islam-dalam-tinjauan-madilog | Islam dalam Tinjauan Madilog (Tan Malaka) | dari ukuran berkasnya (0,3 MB) tampaknya ketikan ulang modern, bukan cetakan asli
+- babad-tanah-djawi-rijckevorsel | Babad Tanah Djawi (L. van Rijckevorsel, 1925) | Van Rijckevorsel w. 1955 (terbukti), tetapi nama berkas PDF-nya belum ketemu dan pembantu penulisnya belum diperiksa; layak dicoba lagi
+- opstellenterver00gonggoog | Opstellen ter vertaling in 't Maleisch en Soendaneesch (Gonggrijp, 1882) | belum diperiksa; PDF 1,4 MB, 53 halaman, Gonggrijp w. 1909 (terbukti)

@@ -1,5 +1,246 @@
 [
  {
+  "id": "mayer-soerat-kandoengan",
+  "judul": "Soerat Kandoengan boeat Goenanja Segala Prijajie-prijajie",
+  "penulis": "L.Th. Mayer",
+  "tahun": 1893,
+  "bahasa": "Melayu",
+  "ket": "Buku pegangan pegawai pribumi di Jawa dan Madura: aturan jabatan, tanah, tanaman, pajak, polisi, dan pengadilan, dalam bahasa Melayu sehari-hari.",
+  "sumber": "https://archive.org/details/Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie",
+  "hak": [
+   {
+    "nama": "L.Th. Mayer",
+    "peran": "penulis",
+    "wafat": 1914,
+    "bukti": "https://www.wikidata.org/wiki/Q122492709"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie/Soeratkandoenganboeatgoenanjasegalaprijajie-prijajie.pdf",
+  "mb": 30.9
+ },
+ {
+  "id": "peratoeran-hoekoeman-policie-1872",
+  "judul": "Peratoeran Hoekoeman Policie jang Oemoem atas Orang Bangsa Djawa dan Sebrang",
+  "penulis": "Pemerintah Hindia Belanda; L.Th. Mayer (keterangan)",
+  "tahun": 1872,
+  "bahasa": "Melayu",
+  "ket": "Aturan pelanggaran umum bagi penduduk pribumi Hindia Belanda, berlaku mulai 1873: daftar larangan dan hukumannya, dengan keterangan.",
+  "sumber": "https://archive.org/details/eratoeranhoekoemanPoliciejangoemoematasorangb",
+  "hak": [
+   {
+    "nama": "Pemerintah Hindia Belanda",
+    "peran": "pembuat peraturan",
+    "dasar": "peraturan",
+    "terbit": 1872,
+    "bukti": "https://archive.org/details/eratoeranhoekoemanPoliciejangoemoematasorangb"
+   },
+   {
+    "nama": "L.Th. Mayer",
+    "peran": "penulis keterangan",
+    "wafat": 1914,
+    "bukti": "https://www.wikidata.org/wiki/Q122492709"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/eratoeranhoekoemanPoliciejangoemoematasorangb/eratoeranhoekoemanPoliciejangoemoematasorangb.pdf",
+  "mb": 1.6
+ },
+ {
+  "id": "taju-s-salatin-pilihan",
+  "judul": "Selections from a Malay Version of the Taju's-Salatin",
+  "penulis": "Tidak disebut di buku",
+  "tahun": 1840,
+  "bahasa": "Melayu",
+  "ket": "Petikan Mahkota Segala Raja: nasihat tentang raja yang adil, menteri, rakyat, dan akal budi. Cetakan Bengkulu, huruf Jawi; bacanya dari halaman belakang. Tahun cetak menurut perkiraan perpustakaan.",
+  "sumber": "https://archive.org/details/10219486bsb",
+  "hak": [
+   {
+    "nama": "Tidak disebut di buku",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1840,
+    "bukti": "https://archive.org/details/10219486bsb"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/10219486bsb/10219486bsb_text.pdf",
+  "mb": 7.0
+ },
+ {
+  "id": "hikayat-sultan-ibrahim-1846",
+  "judul": "Hikayat Sultan Ibrahim ibn Adham (Geschiedenis van Sulthan Ibrahiem)",
+  "penulis": "Penulis asli tidak diketahui; D. Lenting (penyunting)",
+  "tahun": 1846,
+  "bahasa": "Melayu",
+  "ket": "Kisah Raja Irak yang meninggalkan takhta untuk beribadah. Teks Melayu huruf Jawi, dibaca dari halaman belakang; pengantar dan catatan berbahasa Belanda.",
+  "sumber": "https://archive.org/details/ikyatsulnibrhmib00lent",
+  "hak": [
+   {
+    "nama": "Penulis asli tidak diketahui",
+    "peran": "penulis",
+    "dasar": "anonim",
+    "terbit": 1846,
+    "bukti": "https://archive.org/details/ikyatsulnibrhmib00lent"
+   },
+   {
+    "nama": "Dirk Lenting",
+    "peran": "penyunting",
+    "wafat": 1877,
+    "bukti": "https://www.wikidata.org/wiki/Q98556511"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/ikyatsulnibrhmib00lent/ikyatsulnibrhmib00lent.pdf",
+  "mb": 4.5
+ },
+ {
+  "id": "robinson-malayan-orthography",
+  "judul": "An Attempt to Elucidate the Principles of Malayan Orthography",
+  "penulis": "W. Robinson",
+  "tahun": 1823,
+  "bahasa": "Inggris",
+  "ket": "Penjelasan cara menulis bahasa Melayu dengan huruf Jawi beserta imbuhannya. Dicetak di Bengkulu (Fort Marlborough) dan ditujukan kepada Raffles.",
+  "sumber": "https://archive.org/details/10572424bsb",
+  "hak": [
+   {
+    "nama": "William Robinson",
+    "peran": "penulis",
+    "wafat": 1853,
+    "bukti": "https://whowaswho-indology.info/20279/robinson-william/"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/10572424bsb/10572424bsb_text.pdf",
+  "mb": 12.1
+ },
+ {
+  "id": "ronkel-roman-amir-hamza",
+  "judul": "De Roman van Amir Hamza",
+  "penulis": "Ph.S. van Ronkel",
+  "tahun": 1895,
+  "bahasa": "Belanda",
+  "ket": "Kajian tentang Hikayat Amir Hamzah: asal ceritanya dari Persia dan perbandingannya dengan versi Melayu, Jawa, dan Arab.",
+  "sumber": "https://archive.org/details/deromanvanamirh00ronkgoog",
+  "hak": [
+   {
+    "nama": "Ph.S. van Ronkel",
+    "peran": "penulis",
+    "wafat": 1954,
+    "bukti": "https://www.wikidata.org/wiki/Q65850929"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#5b6b2f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/deromanvanamirh00ronkgoog/deromanvanamirh00ronkgoog.pdf",
+  "mb": 4.8
+ },
+ {
+  "id": "mayer-javaansche-volksleven-1",
+  "judul": "Een Blik in het Javaansche Volksleven, jilid 1",
+  "penulis": "L.Th. Mayer",
+  "tahun": 1897,
+  "bahasa": "Belanda",
+  "ket": "Gambaran kehidupan desa di Jawa Tengah akhir abad ke-19: rumah, alat kerja, pakaian, wayang, obat, dan selamatan. Disertai gambar dan foto.",
+  "sumber": "https://archive.org/details/eenblikinhetjav00mayegoog",
+  "hak": [
+   {
+    "nama": "L.Th. Mayer",
+    "peran": "penulis",
+    "wafat": 1914,
+    "bukti": "https://www.wikidata.org/wiki/Q122492709"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#c9452b",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/eenblikinhetjav00mayegoog/eenblikinhetjav00mayegoog.pdf",
+  "mb": 9.1
+ },
+ {
+  "id": "mayer-javaansche-volksleven-2",
+  "judul": "Een Blik in het Javaansche Volksleven, jilid 2",
+  "penulis": "L.Th. Mayer",
+  "tahun": 1897,
+  "bahasa": "Belanda",
+  "ket": "Lanjutan gambaran kehidupan desa di Jawa: permainan anak, pernikahan, menanam padi, pasar, kerajinan, puasa, sampai adat kematian. Banyak gambar dan foto.",
+  "sumber": "https://archive.org/details/afj1926.0001.002.umich.edu",
+  "hak": [
+   {
+    "nama": "L.Th. Mayer",
+    "peran": "penulis",
+    "wafat": 1914,
+    "bukti": "https://www.wikidata.org/wiki/Q122492709"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#3c2a68",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/afj1926.0001.002.umich.edu/afj1926.0001.002.umich.edu.pdf",
+  "mb": 18.4
+ },
+ {
+  "id": "eck-luctor-et-emergo",
+  "judul": "Luctor et Emergo: De Geschiedenis der Nederlanders in den Oost-Indischen Archipel",
+  "penulis": "R. van Eck",
+  "tahun": 1899,
+  "bahasa": "Belanda",
+  "ket": "Sejarah Belanda di Nusantara dari 1594 sampai akhir abad ke-19, ditulis dari sudut pandang penjajah. Dua bagian dalam satu buku.",
+  "sumber": "https://archive.org/details/luctoretemergoo00eckgoog",
+  "hak": [
+   {
+    "nama": "Rutger van Eck",
+    "peran": "penulis",
+    "wafat": 1901,
+    "bukti": "https://www.wikidata.org/wiki/Q109858664"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#0f7a6c",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/luctoretemergoo00eckgoog/luctoretemergoo00eckgoog.pdf",
+  "mb": 14.8
+ },
+ {
+  "id": "brandstetter-indonesian-linguistics",
+  "judul": "An Introduction to Indonesian Linguistics",
+  "penulis": "Renward Brandstetter; C.O. Blagden (penerjemah)",
+  "tahun": 1916,
+  "bahasa": "Inggris",
+  "ket": "Empat karangan yang membandingkan bahasa-bahasa di Nusantara: akar kata, bunyi, kata kerja, dan kesamaan antara bahasa Melayu, Jawa, Bugis, dan lainnya.",
+  "sumber": "https://archive.org/details/introductiontoin00branrich",
+  "hak": [
+   {
+    "nama": "Renward Brandstetter",
+    "peran": "penulis",
+    "wafat": 1942,
+    "bukti": "https://www.wikidata.org/wiki/Q117875"
+   },
+   {
+    "nama": "C.O. Blagden",
+    "peran": "penerjemah",
+    "wafat": 1949,
+    "bukti": "https://www.wikidata.org/wiki/Q5578574"
+   }
+  ],
+  "jenis": "pdf",
+  "warna": "#1f4e5f",
+  "tanggal": "2027-01-02",
+  "berkas": "https://archive.org/cors/introductiontoin00branrich/introductiontoin00branrich.pdf",
+  "mb": 17.9
+ },
+ {
   "id": "brandstetter-gruendung-von-wadjo",
   "judul": "Die Gründung von Wadjo (Paupau Rikadong)",
   "penulis": "Renward Brandstetter (penerjemah)",
